@@ -256,19 +256,10 @@ async function copyImage(i, btn){
   try{
     if(!navigator.clipboard || !window.ClipboardItem) throw new Error('nocb');
     const blob = b64blob(p.b64);
+    // เขียนอย่างเดียว ไม่เรียก clipboard.read() เพราะ Chrome จะเด้งกล่องขออนุญาตอ่าน clipboard
+    // ซึ่งทำให้ผู้ใช้สับสน (write ไม่ต้องขออนุญาต) — ถ้า write ไม่ผ่านจะตกไปที่ catch ด้านล่าง
     await navigator.clipboard.write([ new ClipboardItem({'image/png': toPng(blob)}) ]);
-    // ยืนยันของจริง: อ่าน clipboard กลับมาดูว่ามี image/png อยู่จริง
-    let verified = false;
-    try{
-      const items = await navigator.clipboard.read();
-      verified = items.some(it => it.types.includes('image/png'));
-    }catch(e){ verified = true; }   // read ถูกบล็อกก็ไม่เป็นไร ถือว่าเขียนผ่าน
-    if(verified){
-      toast('คัดลอกรูปแล้ว — ไปวางใน Facebook (Ctrl+V)');
-    }else{
-      showBlockedHint(i);
-      toast('เขียน clipboard ผ่านแต่ระบบอ่านกลับไม่พบรูป — ใช้คลิกขวาแทน', true);
-    }
+    toast('คัดลอกรูปแล้ว ไปวางใน Facebook ได้เลย (Ctrl+V)');
   }catch(e){
     // NotAllowedError = หน้านี้อยู่ในกรอบ (iframe) ที่ไม่ได้รับสิทธิ์ clipboard-write
     // ไม่ใช่ความผิดของผู้ใช้ -> แสดงวิธีที่ใช้ได้จริงแทน
