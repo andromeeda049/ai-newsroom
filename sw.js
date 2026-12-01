@@ -1,6 +1,6 @@
 const CACHE = 'ai-newsroom-v2';
 const FILES = ['./', './index.html', './posts.html', './queue.html', './manifest.json',
-               './icon-192.png', './icon-512.png'];
+               './icon-192.png', './icon-512.png', './deeprepo.html'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
