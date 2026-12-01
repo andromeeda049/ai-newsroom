@@ -1,0 +1,42 @@
+{
+  "name": "AI Newsroom — คิวข่าวพร้อมโพสต์",
+  "short_name": "AI Newsroom",
+  "description": "คิวข่าว AI ภาษาไทย พร้อมแคปชันและรูปสำหรับโพสต์ Facebook",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0f13",
+  "theme_color": "#0d0f13",
+  "orientation": "portrait-primary",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "โพสต์พร้อมก๊อป",
+      "url": "./posts.html"
+    },
+    {
+      "name": "คิวทั้งหมด",
+      "url": "./queue.html"
+    }
+  ]
+}

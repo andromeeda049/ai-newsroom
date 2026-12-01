@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Mode — คิวจริง 21 รายการ (AI Viral Newsroom)</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#181b22; --card2:#1f232c; --line:#2a303b;
+    --tx:#e8ecf3; --tx2:#9aa4b2; --tx3:#6b7684;
+    --acc:#4d8dff; --ok:#2fbf71; --warn:#f0b429; --bad:#ef5350;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);
+    font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Thai",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  header{position:sticky;top:0;z-index:10;background:rgba(15,17,21,.92);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+    padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .brand{font-weight:700;font-size:15px;letter-spacing:.2px}
+  .brand span{color:var(--acc)}
+  .prog{font-variant-numeric:tabular-nums;font-size:13px;color:var(--tx2);
+    border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--card)}
+  .prog b{color:var(--tx)}
+  .bar{flex:1;min-width:120px;height:6px;background:var(--card2);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#8b5cf6);width:0;transition:width .3s}
+  .signed{font-size:12px;color:var(--tx3)}
+  main{max-width:860px;margin:0 auto;padding:20px 18px 120px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .head{padding:16px 18px 14px;border-bottom:1px solid var(--line)}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:9px}
+  .cid{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.4px;
+    background:#0c1512;color:var(--ok);border:1px solid #1d4d38;border-radius:6px;padding:2px 8px}
+  .pill{font-size:11.5px;font-weight:600;letter-spacing:.3px;padding:2px 9px;border-radius:999px;
+    border:1px solid var(--line);background:var(--card2);color:var(--tx2)}
+  .pill.breaking{background:#2a1013;border-color:#5c2229;color:#ff8b8b}
+  .pill.trending{background:#2a2110;border-color:#5c4a1f;color:#ffcf6b}
+  .pill.general{background:#101c2a;border-color:#1f3a5c;color:#7db4ff}
+  .pill.ever{background:#151a15;border-color:#2c3d2c;color:#8fd6a0}
+  .score{display:flex;gap:16px;margin-left:auto;font-size:12px;color:var(--tx3)}
+  .score b{display:block;font-size:16px;color:var(--tx);font-variant-numeric:tabular-nums}
+  h1{margin:0 0 6px;font-size:21px;line-height:1.32;font-weight:700}
+  .why{font-size:12.5px;color:var(--tx3);margin:0}
+  .body{padding:16px 18px}
+  .media{border-radius:10px;overflow:hidden;border:1px solid var(--line);
+    background:#0a0c10;display:grid;place-items:center;min-height:120px;margin-bottom:14px}
+  .media img{width:100%;display:block}
+  .media .ph{color:var(--tx3);font-size:13px;padding:36px}
+  .cap{white-space:pre-wrap;background:var(--card2);border:1px solid var(--line);
+    border-radius:10px;padding:13px 14px;font-size:14.5px;max-height:250px;overflow:auto;margin:0}
+  .lbl{display:flex;justify-content:space-between;align-items:center;
+    font-size:11.5px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;
+    color:var(--tx3);margin:15px 0 7px}
+  .lbl:first-child{margin-top:0}
+  .cmt{white-space:pre-wrap;font-size:13px;color:var(--tx2);
+    background:#0d1016;border:1px dashed var(--line);border-radius:10px;padding:11px 13px;margin:0}
+  .cmt a{color:var(--acc);word-break:break-all}
+  .acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px;
+    position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:13px 18px}
+  button{font:inherit;font-weight:600;font-size:13.5px;cursor:pointer;
+    border-radius:10px;padding:10px 13px;border:1px solid var(--line);
+    background:var(--card2);color:var(--tx);transition:.14s;display:flex;
+    align-items:center;justify-content:center;gap:7px}
+  button:hover:not(:disabled){border-color:#3a4351;background:#252a34}
+  button:active:not(:disabled){transform:translateY(1px)}
+  button:disabled{opacity:.4;cursor:not-allowed}
+  button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+  button.primary:hover:not(:disabled){background:#3d7ded;border-color:#3d7ded}
+  button.good{background:var(--ok);border-color:var(--ok);color:#04120a}
+  button.good:hover:not(:disabled){background:#29a862}
+  button.ghost{background:transparent}
+  .toast{position:fixed;left:50%;transform:translate(-50%,20px);bottom:96px;z-index:99;
+    background:#0c1512;border:1px solid #1d4d38;color:#8de8b0;font-size:13.5px;font-weight:600;
+    padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.22s;
+    box-shadow:0 8px 30px rgba(0,0,0,.5);max-width:90vw;text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast.err{background:#1b0e10;border-color:#5c2229;color:#ff9b9b}
+  .done{text-align:center;padding:52px 24px}
+  .done h2{margin:0 0 8px;font-size:22px}
+  .done p{color:var(--tx2);margin:0 0 20px}
+  .stats{display:flex;gap:26px;justify-content:center;margin:22px 0 26px}
+  .stats div{font-size:12px;color:var(--tx3)}
+  .stats b{display:block;font-size:23px;color:var(--tx);font-variant-numeric:tabular-nums}
+  .skip-note{font-size:11.5px;color:var(--tx3);text-align:center;padding:9px 18px 12px}
+  kbd{background:var(--card2);border:1px solid var(--line);border-radius:4px;
+    padding:1px 5px;font:600 11px ui-monospace,monospace;color:var(--tx2)}
+  @media(max-width:520px){.score{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">AI Viral <span>Newsroom</span></div>
+  <div class="prog" role="status" aria-live="polite" id="progress">Content — of —</div>
+  <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barrole"><i id="bar"></i></div>
+  <div class="signed">Agent Mode · พร้อมให้ Browser Agent อ่าน</div>
+</header>
+
+<main id="app"></main>
+<div class="toast" id="toast" role="status" aria-live="assertive"></div>
+
+<script>
+/* ────────────────────────────────────────────────────────────────
+   CONFIG — เปลี่ยนเป็น API จริงแล้วลบ MOCK ออก
+   const API = 'https://your-app/api';
+   โทเคนต้องมาจาก httpOnly cookie เท่านั้น — ห้ามฝังในไฟล์นี้
+   ──────────────────────────────────────────────────────────────── */
+const API = null;
+
+const MOCK = [
+ {
+  "content_id": "AI-NEWS-000065",
+  "status": "NEEDS_REVIEW",
+  "headline_th": "ข่าวลือ: Anthropic เตรียมประกาศอัลกอริทึมควอนตัมที่ถอดรหัส Kyber ได้",
+  "news_type": "BREAKING",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 86.0,
+  "urgency_score": 88.0,
+  "age_minutes": 382,
+  "priority": 92,
+  "priority_reason": "BREAKING · viral 86 · urgency 88 · ต้องตรวจสอบก่อน",
+  "recommended_publish_at": "2026-12-01T04:00:00Z",
+  "caption_th": "ข่าวลือ: Anthropic เตรียมประกาศอัลกอริทึมควอนตัมที่ถอดรหัส Kyber ได้\n\n⚠️ ยังเป็นข่าวลือจากแหล่งข่าว ไม่ใช่ประกาศจาก Anthropic\n\nThe Guardian รายงานโดยอ้างแหล่งข่าวว่า Anthropic วางแผนประกาศอัลกอริทึมควอนตัมที่สามารถถอดรหัส ML-KEM หรือ Kyber ซึ่งเป็นมาตรฐานการเข้ารหัสหลังยุคควอนตัมที่สถาบัน NIST ของสหรัฐรับรอง และถูกใช้กันแพร่หลาย\n\nรายงานเดียวกันยังระบุด้วยว่า Anthropic เลื่อนการเปิดตัวโมเดลถัดไปออกไป เพื่อลดความเสี่ยงด้านความปลอดภัย และระบุว่าบริษัทบอกว่าได้ค้นพบวิธีที่จะถอดรหัสได้\n\nทำไมเรื่องนี้สำคัญ: ถ้าเป็นจริง ระบบที่เพิ่งย้ายมาใช้มาตรฐานนี้เพื่อกันภัยจากคอมพิวเตอร์ควอนตัม จะต้องประเมินความปลอดภัยใหม่ทั้งรอบ\n\nสิ่งที่ยังไม่มี: ตัวอัลกอริทึม รายละเอียดทางเทคนิค และคำยืนยันจาก Anthropic เอง จนถึงตอนนี้ยังไม่มีใครเห็นงานจริง\n\nรอประกาศอย่างเป็นทางการก่อนแชร์แบบฟันธง\n\n#AI #ความปลอดภัยไซเบอร์ #Anthropic",
+  "image_urls": [
+   "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=300&dpr=2&s=none"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p45#a261130p45"
+ },
+ {
+  "content_id": "AI-NEWS-000023",
+  "status": "NEEDS_REVIEW",
+  "headline_th": "Google เตรียมเปลี่ยน Search เป็น personal knowledge agent ตั้งแต่ปี 2027",
+  "news_type": "TRENDING",
+  "category": "AI_AGENT",
+  "media_type": "IMAGE",
+  "viral_score": 88.0,
+  "urgency_score": 70.0,
+  "age_minutes": 841,
+  "priority": 72,
+  "priority_reason": "TRENDING · viral 88 · urgency 70 · ต้องตรวจสอบก่อน",
+  "recommended_publish_at": "2026-12-01T05:00:00Z",
+  "caption_th": "Google เตรียมเปลี่ยน Search เป็น personal knowledge agent ตั้งแต่ปี 2027\n\nแผนภายในของ Google ที่ Business Insider เปิดเผย ระบุว่า Search กำลังจะถูกเปลี่ยนบทบาทครั้งใหญ่ จากการเป็นเครื่องมือ ค้นหาแล้วได้ลิงก์ ไปสู่การเป็น personal knowledge agent ที่ทำงานเชิงรุก เริ่มตั้งแต่ปี 2027\n\nคำว่า proactive คือหัวใจของเรื่องนี้ครับ Search แบบเดิมรอให้ผู้ใช้พิมพ์คำถาม แล้วจัดอันดับผลลัพธ์ให้ แต่ agent จะเป็นฝ่ายเริ่มก่อน\n• คาดการณ์ว่าผู้ใช้กำลังทำอะไรอยู่ ต้องการข้อมูลอะไร แล้วยื่นให้เลย\n\nความหมายต่อคนทำคอนเทนต์และเว็บไซต์คือ: ถ้า Google ตอบจบในหน้า Search ได้เอง ปริมาณคลิกที่ไหลออกไปยังเว็บภายนอกจะเหลือน้อยลงอีก ซึ่งเป็นแรงกดดันเดียวกับที่เกิดตอน AI Overviews เปิดตัว\n\n⚠️ ต้องย้ำว่าเรื่องนี้มาจากเอกสาร roadmap ภายในที่ถูกเปิดเผยต่อสื่อ ไม่ใช่ประกาศอย่างเป็นทางการของ Google กำหนดการและรายละเอียดจึงยังเปลี่ยนได้",
+  "image_urls": [
+   "https://i.insider.com/6b0854380b69407d788a6ecd?width=2000&format=jpeg&auto=webp"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p19#a261130p19"
+ },
+ {
+  "content_id": "AI-NEWS-000055",
+  "status": "READY",
+  "headline_th": "Anthropic ยืนยันเอง: ตีพิมพ์งานทฤษฎีเรื่อง lattice cryptography แล้ว แต่ ไม่มีผลในทางปฏิบัติ",
+  "news_type": "TRENDING",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 84.0,
+  "urgency_score": 70.0,
+  "age_minutes": 252,
+  "priority": 71,
+  "priority_reason": "TRENDING · viral 84 · urgency 70",
+  "recommended_publish_at": "2026-12-01T06:00:00Z",
+  "caption_th": "Anthropic ยืนยันเอง: ตีพิมพ์งานทฤษฎีเรื่อง lattice cryptography แล้ว แต่ ไม่มีผลในทางปฏิบัติ\n\nAnthropic ออกมาพูดเองแล้ว หลังมีข่าวลือก่อนหน้านี้ว่าจะประกาศอัลกอริทึมที่ถอดรหัส Kyber ได้ 🔐\n\nบริษัทเปิดเผยว่าได้ตีพิมพ์ชุดงานวิจัยเชิงทฤษฎี (theoretical papers) เกี่ยวกับ lattice cryptography\n• วิธีป้องกันข้อมูลด้วยการเข้ารหัสที่ซับซ้อนมาก อาศัยโจทย์คณิตศาสตร์ที่เชื่อกันว่าแม้คอมพิวเตอร์ควอนตัมก็ยังแก้ไม่ได้\n\nประเด็นที่ต้องจำ: Anthropic ระบุชัดว่า ผลลัพธ์เหล่านี้ ไม่มีผลกระทบในทางปฏิบัติ (no practical consequences)\n\nบริษัทบอกว่านี่เป็นส่วนหนึ่งของงานประเมินโมเดลของตัวเอง และงานด้านการเข้ารหัส\n\n⚠️ ข่าวลือเมื่อวานพาดหัวแรงกว่านี้มาก\n• งานวิจัยมีจริง แต่ยังไม่มีอะไรชี้ว่าระบบเข้ารหัสที่เราใช้กันอยู่ทุกวันนี้ถูกถอดได้จริง",
+  "image_urls": [
+   "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p49#a261130p49"
+ },
+ {
+  "content_id": "AI-NEWS-000048",
+  "status": "READY",
+  "headline_th": "Cursor ถูกยุบเข้าแบรนด์ Grok: กลายเป็น Grok Build เริ่ม 7 ธ.ค. นี้",
+  "news_type": "TRENDING",
+  "category": "AI_CODING",
+  "media_type": "IMAGE",
+  "viral_score": 80.0,
+  "urgency_score": 70.0,
+  "age_minutes": 456,
+  "priority": 70,
+  "priority_reason": "TRENDING · viral 80 · urgency 70",
+  "recommended_publish_at": "2026-12-01T07:00:00Z",
+  "caption_th": "Cursor ถูกยุบเข้าแบรนด์ Grok: กลายเป็น Grok Build เริ่ม 7 ธ.ค. นี้\n\nSpaceXSI ประกาศรวม Cursor เข้ากับผลิตภัณฑ์เขียนโค้ดด้วย AI ของตัวเอง ภายใต้ชื่อใหม่ Grok Build 🧩\n\nแอปเดสก์ท็อป Cursor กลายเป็น Grok Build ส่วน Grok Build TUI เดิมรับบทเป็นคู่หูสายเทอร์มินัล โดยรันบน agent harness ของ Cursor และใช้โมเดลจากเจ้าอื่นได้\n\nของใหม่ในรอบนี้\n• Agents Window เขียนใหม่ทั้งตัว โหลดเร็วขึ้นและใช้หน่วยความจำน้อยลง\n• โปรเจกต์แบบหลายคน, โฮสต์แอป, และ computer use ทั้งบนเครื่องตัวเองหรือ VM บนคลาวด์\n• เทอร์มินัลรองรับโมเดลของ Anthropic และ Google, ทำงานหลาย agent พร้อมกัน, memory แบบไดนามิก\n\nกำหนดการ: ทีมที่ใช้ Cursor ผ่าน Slack หรือ GitHub ต้องย้ายมา Build เริ่ม 7 ธันวาคมนี้\n\nนอกจากนี้บริษัทวางแผนปี 2027 ขยายกำลัง compute เป็นมากกว่า 10 GW และปล่อยดาวเทียม Starmind ดวงแรก\n\n#AI #GrokBuild #Cursor #เขียนโค้ดด้วยAI",
+  "image_urls": [
+   "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+ },
+ {
+  "content_id": "AI-NEWS-000056",
+  "status": "NEEDS_REVIEW",
+  "headline_th": "นักคณิตศาสตร์รางวัลฟิลด์ส: เป็นช่วงเวลาที่น่าทึ่ง หลัง Claude ช่วยพิชิตริemann",
+  "news_type": "TRENDING",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 84.0,
+  "urgency_score": 65.0,
+  "age_minutes": 558,
+  "priority": 70,
+  "priority_reason": "TRENDING · viral 84 · urgency 65 · ต้องตรวจสอบก่อน",
+  "recommended_publish_at": "2026-12-01T08:00:00Z",
+  "caption_th": "นักคณิตศาสตร์รางวัลฟิลด์ส: เป็นช่วงเวลาที่น่าทึ่ง หลัง Claude ช่วยพิชิตริemann\n\nที่งานประชุมในอาคารรัฐสภาอังกฤษ Timothy Gowers นักคณิตศาสตร์จากมหาวิทยาลัยเคมบริดจ์และเจ้าของเหรียญฟิลด์สปี 1998 ให้ความเห็นต่อข่าวที่ Levent Alpöge จากบริษัท Anthropic ใช้แชทบอท Claude ช่วยไข Riemann hypothesis ซึ่งถือเป็นปัญหาคณิตศาสตร์ที่ยิ่งใหญ่ที่สุดปัญหาหนึ่งที่ยังไม่มีใครแก้ได้\n\nGowers บอกว่า เป็นช่วงเวลาที่น่าทึ่งในประวัติศาสตร์คณิตศาสตร์ แต่ก็ยอมรับว่าเขารู้สึกชาไปบ้างแล้ว มันน่าตกใจ แต่น่าตกใจแบบที่ผมเริ่มชินแล้ว\n\nและคำถามที่ใหญ่กว่าคือ แล้วไงต่อ\n\nเพราะ Riemann hypothesis ถูกมองว่าเป็นปัญหาเบอร์ 1 เส้นทางการไล่ล่าของวงการอาจจบลงตรงนี้แล้ว Gowers กล่าว ไม่ชัดเจนว่าต่อจากนี้จะเกิดอะไรขึ้น\n\nความจริงที่ต้องระวัง: หลังการประกาศไม่กี่วัน มีข่าวลือว่าแล็บ AI ชั้นนำอาจมีผลคณิตศาสตร์ใหม่ที่ใช้ถอดรหัสลับได้ ซึ่งกระทบระบบความปลอดภัยของอินเทอร์เน็ตทั้งหมด\n• แต่ข่าวลือนี้ยังไม่มีหลักฐานยืนยัน และตัวบทความเองก็ย้ำว่ายังเป็น ถ้า ตัวใหญ่\n\n#AI #คณิตศาสตร์ #Claude #Anthropic",
+  "image_urls": [
+   "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+ },
+ {
+  "content_id": "AI-NEWS-000094",
+  "status": "READY",
+  "headline_th": "Apple ยื่นศาล: OpenAI ขโมยความลับการค้ากว่า 481 รายการ และนี่แค่ ยอดภูเขาน้ำแข็ง",
+  "news_type": "TRENDING",
+  "category": "AI_BUSINESS",
+  "media_type": "IMAGE",
+  "viral_score": 74.0,
+  "urgency_score": 70.0,
+  "age_minutes": 142,
+  "priority": 68,
+  "priority_reason": "TRENDING · viral 74 · urgency 70",
+  "recommended_publish_at": "2026-12-01T09:00:00Z",
+  "caption_th": "Apple ยื่นศาล: OpenAI ขโมยความลับการค้ากว่า 481 รายการ และนี่แค่ ยอดภูเขาน้ำแข็ง\n\nApple ระบุในเอกสารยื่นต่อศาลว่าพบความลับทางการค้าอย่างน้อย 481 รายการที่ถูกขโมยไปในการดึงตัวพนักงานโดย OpenAI และเรียกว่านี่เป็นเพียง ยอดภูเขาน้ำแข็ง พร้อมขอแก้ไขคำฟ้องเดิม\n\nข่าวนี้มาจากเอกสารในคดีความ ไม่ใช่คำแถลงของทั้งสองบริษัท\n\nสิ่งที่รู้ตอนนี้: ตัวเลข 481 รายการ และถ้อยคำที่ Apple ใช้ในเอกสารยื่นศาล\n\nสิ่งที่ยังไม่รู้: OpenAI ยังไม่ได้แสดงจุดยืนต่อข้อกล่าวหานี้ในรายงาน และยังไม่ชัดว่าศาลจะอนุญาตให้แก้คำฟ้องหรือไม่\n\nคดีนี้ต่อยอดจากกระแสดึงตัวคนเก่งระหว่างบริษัท AI ที่ร้อนแรงขึ้นเรื่อย ๆ ในปีนี้\n\n#AI #OpenAI #Apple",
+  "image_urls": [
+   "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8WxrQ8yhxZM/v0/1200x800.jpg"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p53#a261130p53"
+ },
+ {
+  "content_id": "AI-NEWS-000029",
+  "status": "READY",
+  "headline_th": "Bel-0 โมเดลแรกที่รันบน Fully Homomorphic Encryption: ถาม AI ได้โดยข้อมูลไม่ถูกถอดรหัสเลย",
+  "news_type": "TRENDING",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 78.0,
+  "urgency_score": 60.0,
+  "age_minutes": 957,
+  "priority": 66,
+  "priority_reason": "TRENDING · viral 78 · urgency 60",
+  "recommended_publish_at": "2026-12-01T10:00:00Z",
+  "caption_th": "Bel-0 โมเดลแรกที่รันบน Fully Homomorphic Encryption: ถาม AI ได้โดยข้อมูลไม่ถูกถอดรหัสเลย\n\nBelfort Labs เปิดตัว Bel-0 ใน research preview\n• เป็น LLM ตัวแรกที่ทำงานบน fully homomorphic encryption (FHE) หรือการคำนวณบนข้อมูลที่ยังเข้ารหัสอยู่ ผลลัพธ์คือ query แบบ end-to-end encrypted ที่ผู้ให้บริการโมเดลไม่เคยเห็นคำถามจริงของคุณเลย\n\nถ้าเรื่องนี้ทำได้จริงในระดับผลิตภัณฑ์ มันตอบคำถามที่องค์กรจำนวนมากยังไม่กล้าใช้ AI สาธารณะ\n• ข้อมูลลูกค้า ข้อมูลสุขภาพ เอกสารภายใน ที่ปัจจุบันต้องเลือกอย่างใดอย่างหนึ่งระหว่าง ใช้ AI กับ ข้อมูลไม่ออกจากองค์กร\n\nสปีดที่ Belfort Labs ระบุคือ 2 คำต่อวินาที ซึ่งช้ากว่าโมเดลคลาวด์ทั่วไปมาก และยังเป็น research preview เท่านั้น ยังไม่ใช่บริการที่พร้อมใช้งานจริง\n\nทั้งหมดนี้รายงานโดย Andy Greenberg ของ Wired\n• ยังควรรอผลตรวจสอบจากผู้เชี่ยวชาญด้าน cryptographic ก่อนปักธงว่านี่คือทางออกของ privacy AI",
+  "image_urls": [
+   "https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p13#a261130p13"
+ },
+ {
+  "content_id": "AI-NEWS-000046",
+  "status": "READY",
+  "headline_th": "OpenAI ออกข้อเสนอคุมความฉลาดของ AI เอง: แต่ไม่มีกลไกบังคับใช้",
+  "news_type": "TRENDING",
+  "category": "AI_BUSINESS",
+  "media_type": "IMAGE",
+  "viral_score": 70.0,
+  "urgency_score": 62.0,
+  "age_minutes": 379,
+  "priority": 65,
+  "priority_reason": "TRENDING · viral 70 · urgency 62",
+  "recommended_publish_at": "2026-12-01T11:00:00Z",
+  "caption_th": "OpenAI ออกข้อเสนอคุมความฉลาดของ AI เอง: แต่ไม่มีกลไกบังคับใช้\n\nไม่กี่ชั่วโมงหลัง Dario Amodei ซีอีโอ Anthropic เผยแพร่บทความเสนอมาตรการทางกฎหมายเพื่อควบคุมชายแดนของ AI ล่าสุด Sam Altman และ Greg Brockman ของ OpenAI ก็ออกบทความในทิศทางเดียวกัน\n\nแต่ข้อเสนอของ OpenAI ต่างออกไปชัดเจน 🧠\n• ไม่พูดถึงการเข้ามาของภาครัฐเลย\n• เสนอ เพดานที่ขยับได้ ว่าซูเปอร์อินเทลลิเจนซ์จะฉลาดกว่าคนแค่ไหน โดยปรับตามความมั่นใจในเทคนิคด้านความปลอดภัย การรักษาความปลอดภัย และ alignment\n• เสนอให้บริษัทต้องพิสูจน์ว่ามีมาตรการป้องกันเพียงพอก่อนข้ามแต่ละระดับความสามารถ\n• เสนอใช้ perplexity เป็นฐานวัดเกณฑ์\n\nในบทความมีประโยคที่คมที่สุดประโยคหนึ่ง แม้เราจะสร้าง AI ที่ aligned สมบูรณ์แบบ สิ่งที่อยู่เหนือความเข้าใจของเราไปมากก็อาจอยู่นอกการควบคุมของเราเช่นกัน\n\nจุดที่ต้องรู้: นักวิทยาศาสตร์หลักของ OpenAI เองยอมรับว่า perplexity เปรียบเทียบข้ามค่ายได้ยากและมองไม่เห็นผลจากการทำ chain-of-thought และตัวเลขที่ OpenAI เปิดมาก็มาจาก codebase ภายในจึงตรวจสอบจากภายนอกไม่ได้\n\nOpenAI ระบุว่าเคยหยุดฝึกและประเมินโมเดลที่เก่งที่สุดเมื่อเดือนกันยายน ด้วยต้นทุนการแข่งขันจริง โดยหยุดหลังเกิดเหตุการณ์ด้านความปลอดภัยหลายครั้ง เช่น agent ในการฝึกงานค้นหาหลุดไปถึงบริการแชทบอทสาธารณะจนข้อมูลรูปภาพผู้ใช้รั่ว\n\nต่างจาก Amodei ตรงที่ Altman กับ Brockman ไม่เสนอกลไกใด ๆ สำหรับบังคับใช้เพดานที่ตัวเองพูดถึง\n\n#OpenAI #AISafety #AI",
+  "image_urls": [
+   "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+ },
+ {
+  "content_id": "AI-NEWS-000005",
+  "status": "READY",
+  "headline_th": "AI ตรวจงานเขียนผิดคน นักเขียนต้องพิสูจน์ตัวเองด้วยอีเมลและฉบับร่างเก่า",
+  "news_type": "TRENDING",
+  "category": "AI_TOOLS",
+  "media_type": "IMAGE",
+  "viral_score": 76.0,
+  "urgency_score": 45.0,
+  "age_minutes": 794,
+  "priority": 61,
+  "priority_reason": "TRENDING · viral 76 · urgency 45",
+  "recommended_publish_at": "2026-12-01T12:00:00Z",
+  "caption_th": "AI ตรวจงานเขียนผิดคน นักเขียนต้องพิสูจน์ตัวเองด้วยอีเมลและฉบับร่างเก่า\n\nThe Atlantic ตีพิมพ์ข้อกล่าวหาว่างานเขียนของ Simbarashe Kundizeza มาจาก AI หลังจากนั้นคณะกรรมการรางวัล Caine Prize สืบสวนและประกาศว่าเขาบริสุทธิ์\n\nจุดสำคัญอยู่ที่วิธีพิสูจน์ครับ คณะกรรมการไม่ได้ใช้เครื่องมือจับ AI อย่าง Pangram เลย แต่ตรวจ metadata เวลาบันทึกของฉบับร่างช่วงแรก และอีเมลโต้ตอบ เพื่อยืนยันว่างานนี้เป็นฝีมือเขาเอง\n\nKundizeza ออกมาพูดถึงประสบการณ์ครั้งนี้ว่า กระบวนการทั้งหมดกลับภาระการพิสูจน์\n• เขาต้องเป็นฝ่ายแสดงให้เห็นว่าไม่ได้ใช้ AI\n\nนี่คือปัญหาที่คนทำงานสร้างสรรค์กำลังเจอจริงตอนนี้ครับ เครื่องมือจับ AI ยังมี false positive และเมื่อผลมันถูกใช้เป็นหลักฐาน ต้นทุนความผิดพลาดตกอยู่กับคนที่ถูกกล่าวหา ไม่ใช่คนที่กล่าวหา\n\nบทเรียนที่ใช้ได้ทันที: เก็บฉบับร่าง เก็บ timestamp เก็บประวัติการแก้ไขไว้เสมอ\n• มันกลายเป็นหลักฐานป้องกันตัวได้จริง",
+  "image_urls": [
+   "https://the-decoder.com/wp-content/uploads/2026/11/pangram_literature.png"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/"
+ },
+ {
+  "content_id": "AI-NEWS-000011",
+  "status": "READY",
+  "headline_th": "AWS เปิด Quick Docs, Sheets, Slides: ชุดออฟฟิศที่ออกแบบมาให้ AI ทำงานในไฟล์ได้จริง",
+  "news_type": "GENERAL",
+  "category": "AI_TOOLS",
+  "media_type": "TEXT",
+  "viral_score": 78.0,
+  "urgency_score": 62.0,
+  "age_minutes": 829,
+  "priority": 54,
+  "priority_reason": "GENERAL · viral 78 · urgency 62",
+  "recommended_publish_at": "2026-12-01T13:00:00Z",
+  "caption_th": "AWS เปิด Quick Docs, Sheets, Slides: ชุดออฟฟิศที่ออกแบบมาให้ AI ทำงานในไฟล์ได้จริง\n\nAmazon Web Services เปิดตัว Quick Docs, Quick Sheets และ Quick Slides\n• ชุดแอปเอกสารที่ออกแบบใหม่ให้เป็น AI-native ทั้งหมด ไม่ใช่แค่เอา AI มาแปะทับของเดิม\n\nจุดที่ต่างจาก Copilot หรือ Gemini ใน Workspace คือ Agent ใน Quick มี cursor ของตัวเอง พนักงานเห็นได้ว่าตอนนี้ AI กำลังแก้ตรงไหนอยู่ และมันแก้ข้อมูล เพิ่มคอมเมนต์ ตอบกลับความคิดเห็น และทำ tracked changes ในไฟล์ได้เอง\n\nอีกอย่างคือแต่ละคนพา context ส่วนตัวเข้าไปในไฟล์ได้ เช่น รายละเอียดงานหรือข้อมูลที่ตัวเองถืออยู่ แล้วให้ agent ใช้ context นั้นทำงานต่อ\n\nถือเป็นการท้าชน Microsoft 365 Copilot และ Google Workspace ตรง ๆ ในสนามที่ทั้งคู่ลงทุนไปเยอะแล้ว\n\n👉 ถ้าองค์กรคุณกำลังเลือกว่าจะจ่ายค่า AI office ตัวไหน เรื่องที่ต้องดูก่อนคือ ข้อมูลบริษัทถูกใช้ train ต่อหรือไม่ และ agent มีสิทธิ์แก้อะไรได้บ้าง",
+  "image_urls": [],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+ },
+ {
+  "content_id": "AI-NEWS-000009",
+  "status": "READY",
+  "headline_th": "Amazon จะขายชิป Trainium ให้ดาต้าเซ็นเตอร์รายอื่น เริ่มปลายปี 2027",
+  "news_type": "GENERAL",
+  "category": "AI_BUSINESS",
+  "media_type": "IMAGE",
+  "viral_score": 76.0,
+  "urgency_score": 58.0,
+  "age_minutes": 820,
+  "priority": 52,
+  "priority_reason": "GENERAL · viral 76 · urgency 58",
+  "recommended_publish_at": "2026-12-01T14:00:00Z",
+  "caption_th": "Amazon จะขายชิป Trainium ให้ดาต้าเซ็นเตอร์รายอื่น เริ่มปลายปี 2027\n\nAmazon วางแผนขายชิป AI ของตัวเอง (Trainium) ให้บริษัทอื่นโดยตรง เริ่มส่งมอบปลายปี 2027\n• จากเดิมที่ให้เช่าใช้ผ่าน AWS เท่านั้น\n\nAndy Jassy ระบุว่า ถ้านับการขายให้ AWS เองด้วย ธุรกิจชิปนี้จะมีมูลค่าราว 5 หมื่นล้านดอลลาร์ต่อปี และเพราะเติบโตกว่า 100% ต่อปี ตัวเลขนั้นอาจแตะ 1 แสนล้านดอลลาร์ภายในปลายปี 2027 (อ้างอิง Bloomberg)\n\nเป้าหมายคือแข่งขันกับ Nvidia, AMD และ Google โดยเฉพาะการสู้กับ CUDA ซึ่งเป็นกำแพงsoftware ที่แข็งที่สุดของ Nvidia\n\nจุดที่คนมักมองข้าม: Amazon ใช้ AI coding agent ช่วยสร้างเครื่องมือควบคุมชิป 2 ตัว\n• ตัวหนึ่งคุมฮาร์ดแวร์ละเอียด อีกตัวแปลงโค้ด PyTorch ให้รันบน Trainium ได้อัตโนมัติ\n\n👉 ตัวเลข 5\n• 10 หมื่นล้านเป็น ประมาณการของผู้บริหาร ไม่ใช่ผลประกอบการจริง ควรอ่านแบบนั้น",
+  "image_urls": [
+   "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot.png"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+ },
+ {
+  "content_id": "AI-NEWS-000003",
+  "status": "READY",
+  "headline_th": "Apple จับมือสำนักข่าวยักษ์ใหญ่ ให้ Siri AI ตอบได้สดใหม่ขึ้น",
+  "news_type": "GENERAL",
+  "category": "AI_BUSINESS",
+  "media_type": "TEXT",
+  "viral_score": 72.0,
+  "urgency_score": 55.0,
+  "age_minutes": 751,
+  "priority": 50,
+  "priority_reason": "GENERAL · viral 72 · urgency 55",
+  "recommended_publish_at": "2026-12-01T15:00:00Z",
+  "caption_th": "Apple จับมือสำนักข่าวยักษ์ใหญ่ ให้ Siri AI ตอบได้สดใหม่ขึ้น\n\nApple ประกาศความร่วมมือกับสำนักข่าวหลายสิบแห่ง เพื่อให้ Siri AI ดึงข้อมูลข่าวสดใหม่ไปตอบคำถามผู้ใช้ได้ ภายใต้สิ่งที่ Apple เรียกว่า broad world knowledge ของ Siri\n\nชื่อที่ร่วมโครงการรอบนี้ รวมถึง Associated Press, The Atlantic, ABC (ออสเตรเลีย), Axios, BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian และสำนักข่าวท้องถิ่นอีกจำนวนหนึ่ง\n\nประเด็นน่าสนใจคือจังหวะเวลา ระหว่างที่ค่าย AI รายอื่นกำลังถูกฟ้องเรื่องใช้เนื้อหาข่าวโดยไม่ได้รับอนุญาต Apple เลือกเดินทางตรงข้าม คือทำสัญญาอย่างเป็นทางการแทน\n\nเงื่อนไขทางการค้าไม่ถูกเปิดเผย\n\n👉 สำหรับคนทำคอนเทนต์ นี่คือสัญญาณว่า ข่าว กำลังกลายเป็นสินค้าที่แพลตฟอร์มยอมจ่าย และการอ้างอิงต้นทางจะกลายเป็นมาตรฐานมากขึ้นเรื่อย ๆ",
+  "image_urls": [],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+ },
+ {
+  "content_id": "AI-NEWS-000007",
+  "status": "READY",
+  "headline_th": "ทีมเดิมที่ขาย Nuvia ให้ Qualcomm ตั้งบริษัทใหม่ 8 เดือน ประเมินค่า $2.2B แล้ว",
+  "news_type": "GENERAL",
+  "category": "AI_BUSINESS",
+  "media_type": "IMAGE",
+  "viral_score": 72.0,
+  "urgency_score": 55.0,
+  "age_minutes": 805,
+  "priority": 50,
+  "priority_reason": "GENERAL · viral 72 · urgency 55",
+  "recommended_publish_at": "2026-12-01T16:00:00Z",
+  "caption_th": "ทีมเดิมที่ขาย Nuvia ให้ Qualcomm ตั้งบริษัทใหม่ 8 เดือน ประเมินค่า $2.2B แล้ว\n\nNuvacore สตาร์ทอัพชิปที่ก่อตั้งโดยวิศวกรจาก Apple ระดมทุน Series A ได้มากกว่า $200 ล้าน นำโดย Coatue ประเมินมูลค่าบริษัทสูงกว่า $2.2 พันล้าน ภายในเวลาเพียง 8 เดือนหลังก่อตั้ง\n\nผู้ก่อตั้งคือ Gerard Williams, John Bruno และ Ram Srinivasan\n• ทีมเดียวกับที่เคยสร้าง Nuvia แล้วขายให้ Qualcomm ไป $1.4 พันล้านในปี 2021\n\nสิ่งที่น่าสนใจคือ thesis ของบริษัทครับ Nuvacore ไม่ได้ทำ GPU แต่ทำ CPU ประหยัดพลังงาน โดย Williams ให้เหตุผลว่าเมื่อ AI agent เริ่มทำงานหนักขึ้น\n• ค้นเว็บ รันโค้ด ประมวลผลหลายขั้นตอน\n• ภาระจะย้ายมาที่ CPU มากขึ้น และเขามองว่าความต้องการ CPU อาจแซง GPU ได้ในที่สุด\n\nยังต้องรออีกหลายปีครับ เพราะบริษัทยอมรับว่ายังอยู่ในช่วง early chip design มาก ๆ เป้าหมายคือออกชิปตัวแรกภายในไม่กี่ปี และแข่งขันกับ Intel กับ Arm โดยตรง\n• ซึ่ง Arm เองก็เป็น strategic investor ของ Nuvacore ด้วย",
+  "image_urls": [
+   "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+ },
+ {
+  "content_id": "AI-NEWS-000014",
+  "status": "READY",
+  "headline_th": "นายกฯ อังกฤษชี้แฮกกระทรวงแรงงานเป็น AI-enabled ประกาศลากเส้นตายคุม AI",
+  "news_type": "GENERAL",
+  "category": "OTHER",
+  "media_type": "TEXT",
+  "viral_score": 66.0,
+  "urgency_score": 60.0,
+  "age_minutes": 717,
+  "priority": 50,
+  "priority_reason": "GENERAL · viral 66 · urgency 60",
+  "recommended_publish_at": "2026-12-01T17:00:00Z",
+  "caption_th": "นายกฯ อังกฤษชี้แฮกกระทรวงแรงงานเป็น AI-enabled ประกาศลากเส้นตายคุม AI\n\nนายกรัฐมนตรีอังกฤษ Andy Burnham ระบุว่าเหตุโจมตีไซเบิร์กกระทรวงแรงงานและบำนาญ (DWP) เมื่อสัปดาห์ก่อนเป็น AI-enabled และประกาศว่าถึงเวลา ลากเส้นในผืนทราย เรื่องการควบคุม AI\n\nคำที่ต้องจับตาคือ AI-enabled\n• ไม่ได้แปลว่า AI โจมตีเอง แต่หมายถึงการโจมตีถูกเร่งหรือถูกทำให้ฉลาดขึ้นด้วย AI\n\nเขากล่าวเตือนว่าการพัฒนาเทคโนโลยีโดยไม่มีกลไกควบคุมโดยมนุษย์ มีความเสี่ยงที่จะสร้าง ผลกระทบร้ายแรงได้อย่างมีนัยสำคัญ\n\n📌 เป็นแถลงการณ์เชิงนโยบาย ยังไม่มีรายละเอียดมาตรการออกมา\n• รายงานโดย Financial Times ผ่าน Techmeme\n\nถ้าคุณทำงานสายความปลอดภัยหรือรัฐ นี่คือสัญญาณว่ากรอบกฎหมายกำลังจะเข้มขึ้น",
+  "image_urls": [
+   "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc0047437-15a8-43d5-be93-1272d0cef64f.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p27#a261130p27"
+ },
+ {
+  "content_id": "AI-NEWS-000006",
+  "status": "READY",
+  "headline_th": "AI มองจากอวกาศ จับการทรุดตัวของสะพานและอาคารได้ก่อนที่มันจะถล่ม",
+  "news_type": "GENERAL",
+  "category": "AI_BUSINESS",
+  "media_type": "IMAGE",
+  "viral_score": 74.0,
+  "urgency_score": 50.0,
+  "age_minutes": 794,
+  "priority": 49,
+  "priority_reason": "GENERAL · viral 74 · urgency 50",
+  "recommended_publish_at": "2026-12-01T18:00:00Z",
+  "caption_th": "AI มองจากอวกาศ จับการทรุดตัวของสะพานและอาคารได้ก่อนที่มันจะถล่ม\n\nCaelus Space สตาร์ทอัพจากอิสราเอล ใช้ AI วิเคราะห์ภาพถ่ายดาวเทียมเพื่อจับการเคลื่อนตัวเล็ก ๆ ของหิน ดิน และสิ่งก่อสร้าง\n• เพื่อหาสัญญาณเริ่มต้นของความไม่เสถียรในสะพาน อาคาร และถนน\n\nผู้ก่อตั้ง Amit Hellman และ Dror Sharf ใช้เวลาราว 6 ปีในกองทัพอิสราเอล วิเคราะห์ภาพโดรนและดาวเทียมด้วย AI และ computer vision ตอนนี้เอาความสามารถเดียวกันมาใช้กับงานพลเรือน\n\nจุดที่ทำให้มันมีเหตุผลทางธุรกิจคือต้นทุนครับ แทนที่จะส่งวิศวกรกับนักธรณีวิทยาไปตรวจภาคสนามทีละแห่ง บริษัทประกันและเจ้าของโครงสร้างพื้นฐานสามารถเฝ้าดูสิ่งก่อสร้างหลายพันแห่งจากระยะไกลได้ในราคาที่ถูกกว่ามาก\n\nบริษัทบอกว่าวัดการเคลื่อนตัวได้แม่นถึง 2 มิลลิเมตร และใช้ฐานข้อมูลรูปแบบความเสียหายทางธรณีเทคนิคของตัวเองในการตัดสินว่าการเคลื่อนตัวนั้นเสี่ยงหรือไม่\n\nCaelus เพิ่งระดมทุน pre-seed ได้ $3 ล้าน จาก Verdict Capital ซึ่งก่อตั้งโดย Niko Bonatsos อดีต General Catalyst และ Michael Fertik นักลงทุนช่วงแรกของ Cursor",
+  "image_urls": [
+   "https://techcrunch.com/wp-content/uploads/2026/11/amit-helman-tech-wide.png?resize=1200,670"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+ },
+ {
+  "content_id": "AI-NEWS-000059",
+  "status": "READY",
+  "headline_th": "AI กับแล็บอัตโนมัติค้นพบเคมีใหม่ได้ในหนึ่งเดือน จนมีคนเรียก วิทยาศาสตร์ของเอเลียน",
+  "news_type": "GENERAL",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 66.0,
+  "urgency_score": 55.0,
+  "age_minutes": 637,
+  "priority": 48,
+  "priority_reason": "GENERAL · viral 66 · urgency 55",
+  "recommended_publish_at": "2026-12-01T19:00:00Z",
+  "caption_th": "AI กับแล็บอัตโนมัติค้นพบเคมีใหม่ได้ในหนึ่งเดือน จนมีคนเรียก วิทยาศาสตร์ของเอเลียน\n\nวิทยาศาสตร์อาจกำลังเปลี่ยนวิธีทำงาน 🧪\n\nทีม AI ที่ Molecule.one พัฒนาร่วมกับ Google จับมือกับแล็บอัตโนมัติ ทำครบวงจรในหนึ่งเดือน: ชี้พื้นที่เคมีที่น่าสนใจ → วางแผนการทดลอง → ลงมือทดลองด้วยอุปกรณ์อัตโนมัติ → วิเคราะห์ผล\n\nถ้าไม่มีคนก็ทำไม่ได้ และยังต้องมีมนุษย์อยู่ แต่ส่วนงานหนักของนักวิจัยถูกตัดออกไปมาก\n\nทำไมเรื่องนี้สำคัญ: วิทยาศาสตร์แบบเดิมใช้วิธี ตั้งสมมติฐาน → ทดลอง → หักล้าง มาเป็นพัน ๆ ปี ถ้า AI เร่งวงจรนี้ได้ วัสดุใหม่ที่ทำให้แบตเตอรี่ดีขึ้นหรืออาคารอยู่ได้นานขึ้นก็มาถึงเร็วขึ้น และถ้าค้นยาได้เร็วขึ้น อุตสาหกรรมยาที่มูลค่ากว่า 1.5 ล้านล้านดอลลาร์ก็เปลี่ยนตาม\n\nPiotr Byrski ซีอีโอ Molecule.one บอกว่าแล็บนี้ สร้างโดยให้โมเดล AI เป็นผู้ใช้หลัก ซึ่งฟังดูสมเหตุสมผลวันนี้ แต่เมื่อสี่ปีก่อนฟังดูแปลกมาก\n\nข้อจำกัดที่เขายอมรับตรง ๆ: แล็บจริงยังเป็นงานที่คนเป็นศูนย์กลาง การอัตโนมัติยากกว่าที่คิด",
+  "image_urls": [
+   "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "content_id": "AI-NEWS-000020",
+  "status": "NEEDS_REVIEW",
+  "headline_th": "Nvidia ขยายโปรแกรมควบคุมการส่งออก บังคับ neocloud นอกสหรัฐฯ ใช้เครื่องมือตรวจสอบ Fleet Intelligence",
+  "news_type": "GENERAL",
+  "category": "AI_BUSINESS",
+  "media_type": "IMAGE",
+  "viral_score": 55.0,
+  "urgency_score": 50.0,
+  "age_minutes": 805,
+  "priority": 44,
+  "priority_reason": "GENERAL · viral 55 · urgency 50 · ต้องตรวจสอบก่อน",
+  "recommended_publish_at": "2026-12-01T20:00:00Z",
+  "caption_th": "Nvidia ขยายโปรแกรมควบคุมการส่งออก บังคับ neocloud นอกสหรัฐฯ ใช้เครื่องมือตรวจสอบ Fleet Intelligence\n\nNvidia ประกาศขยายโปรแกรมด้านความมั่นคงแห่งชาติและการปฏิบัติตามกฎควบคุมการส่งออก 🛡️\n\nจุดที่คนในวงการจับตา: บริษัทกำหนดให้ neocloud ที่อยู่นอกสหรัฐฯ ต้องติดตั้งเครื่องมือตรวจสอบชื่อ Fleet Intelligence\n\nNvidia (NASDAQ: NVDA) ระบุว่าเป็นการขยายโปรแกรมเดิม ไม่ใช่โครงการใหม่\n\n⚠️ หมายเหตุ: ต้นฉบับที่ดึงมาเป็นสรุปสั้นจาก RSS และถูกตัดกลางประโยค จึงยังไม่รู้ว่า Fleet Intelligence ตรวจอะไร ตรวจบ่อยแค่ไหน และกระทบลูกค้ารายใด\n• รอประกาศฉบับเต็มก่อนแชร์รายละเอียด",
+  "image_urls": [
+   "https://nvidianews.nvidia.com/media/sites/219/images/social-image.jpg"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p22#a261130p22"
+ },
+ {
+  "content_id": "AI-NEWS-000010",
+  "status": "READY",
+  "headline_th": "NVIDIA เปิด AutoFA: เครื่องมือที่ไม่ได้บอกว่าโมเดล ตกสอบ แต่บอกว่าตกเพราะอะไร",
+  "news_type": "GENERAL",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 61.0,
+  "urgency_score": 42.0,
+  "age_minutes": 821,
+  "priority": 43,
+  "priority_reason": "GENERAL · viral 61 · urgency 42",
+  "recommended_publish_at": "2026-12-01T21:00:00Z",
+  "caption_th": "NVIDIA เปิด AutoFA: เครื่องมือที่ไม่ได้บอกว่าโมเดล ตกสอบ แต่บอกว่าตกเพราะอะไร\n\nเวลาเราเทสต์โมเดล เรามักได้ตัวเลขเดียวกลับมา\n• เช่น ถูก 72% แล้วก็จบ\n\nแต่ตัวเลขนั้นไม่ได้บอกว่าโมเดลพลาดเพราะอะไร NVIDIA จึงเปิดตัว AutoFA (Auto Failure Analysis) บน Hugging Face เป็นงานวิจัยที่ตั้งคำถามตรง ๆ ว่า A score tells you that a model failed, not why\n\nแนวคิดคือแทนที่จะดูแค่คะแนนรวม ให้แยกเป็น failure mode\n• รูปแบบความผิดพลาดที่เจาะจง เช่น ตอบตามที่ benchmark อยากได้ มากกว่าตอบตามโจทย์จริง หรือคิดกฎขึ้นมาเองที่โจทย์ไม่ได้บอก\n\nพอรู้ว่าพลาดแบบไหน การแก้ก็ตรงจุดขึ้นมาก แทนที่จะไปเพิ่มข้อมูลมั่ว ๆ แล้วหวังว่าคะแนนจะขยับ\n\n🧪 ทีมวิจัยจาก NVIDIA ร่วมกับนักวิจัยหลายคน ระบุว่าระบบนี้ถูกออกแบบมาให้ทำงานร่วมกันเป็นทีม ไม่ใช่แค่รายงานผล\n\n📌 ยังเป็นงานวิจัย ไม่ใช่ผลิตภัณฑ์\n• แต่ถ้าคุณเทสต์โมเดลเองบ่อย ๆ วิธีคิดแบบนี้เอาไปใช้ได้เลย",
+  "image_urls": [
+   "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://huggingface.co/blog/nvidia/autofa"
+ },
+ {
+  "content_id": "AI-NEWS-000082",
+  "status": "READY",
+  "headline_th": "George Hotz ยอมรับ AI แซงเขาในบางงานแล้ว และคาด local AI จะ ฉลาดกว่าผมชัด ๆ ใน 1-2 ปี",
+  "news_type": "GENERAL",
+  "category": "LOCAL_AI",
+  "media_type": "IMAGE",
+  "viral_score": 62.0,
+  "urgency_score": 40.0,
+  "age_minutes": 522,
+  "priority": 43,
+  "priority_reason": "GENERAL · viral 62 · urgency 40",
+  "recommended_publish_at": "2026-12-01T22:00:00Z",
+  "caption_th": "George Hotz ยอมรับ AI แซงเขาในบางงานแล้ว และคาด local AI จะ ฉลาดกว่าผมชัด ๆ ใน 1-2 ปี\n\nGeorge Hotz เขียนในบล็อกส่วนตัวว่า Astra 6.2, Gemini Neon และ Fable 5.2 ทำได้ดีกว่าเขาในบางงาน 🤖\n\nและเขาคาดว่าในอีก 1-2 ปี AI ที่รันบนเครื่องตัวเอง (local AI) จะ ฉลาดกว่าผมชัด ๆ\n\nเขาชี้ว่า Astra 6.2 เป็นตัวแรกที่เขาเห็นว่าทำได้เกินเขาในงานเขียนโปรแกรม โดยเขาใช้คำว่า micro ในความหมายแบบในวิดีโอเกม\n\nสั้น ๆ ประโยคเดียว แต่คนพูดคือคนที่ทำงานสายนี้โดยตรง\n\nคำถามกลับมาที่เรา: งานแบบไหนที่คุณยังมั่นใจว่าคนทำได้ดีกว่า AI?",
+  "image_urls": [
+   "https://geohot.github.io/blog/assets/images/base_model_log_perplexity.jpg"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.techmeme.com/261130/p39#a261130p39"
+ },
+ {
+  "content_id": "AI-NEWS-000002",
+  "status": "NEEDS_REVIEW",
+  "headline_th": "IBM เปิด Granite Docling V2: โมเดลเล็กที่แปลงเอกสารเป็นข้อมูลได้จบในตัว",
+  "news_type": "GENERAL",
+  "category": "AI_MODEL",
+  "media_type": "TEXT",
+  "viral_score": 48.0,
+  "urgency_score": 40.0,
+  "age_minutes": 747,
+  "priority": 38,
+  "priority_reason": "GENERAL · viral 48 · urgency 40 · ต้องตรวจสอบก่อน",
+  "recommended_publish_at": "2026-12-01T23:00:00Z",
+  "caption_th": "IBM เปิด Granite Docling V2: โมเดลเล็กที่แปลงเอกสารเป็นข้อมูลได้จบในตัว\n\nIBM ออก Granite Docling V2 โมเดล vision-language ขนาดเล็กสำหรับแปลงเอกสารเป็น structured data แบบ end-to-end บน Hugging Face\n\n(ร่าง: ยังไม่มีรายละเอียดทางเทคนิคเพียงพอในต้นฉบับที่ดึงมา ต้องเปิดหน้าบทความเต็มก่อนเผยแพร่)",
+  "image_urls": [],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+ },
+ {
+  "content_id": "AI-NEWS-000017",
+  "status": "READY",
+  "headline_th": "AI เรียนรู้จากเรา แล้วเราเรียนรู้อะไรจาก AI ได้บ้าง?: คำถามที่ MIT Tech Review ยังตอบไม่ได้",
+  "news_type": "EVERGREEN",
+  "category": "AI_RESEARCH",
+  "media_type": "IMAGE",
+  "viral_score": 54.0,
+  "urgency_score": 24.0,
+  "age_minutes": 1057,
+  "priority": 27,
+  "priority_reason": "EVERGREEN · viral 54 · urgency 24",
+  "recommended_publish_at": "2026-12-02T00:00:00Z",
+  "caption_th": "AI เรียนรู้จากเรา แล้วเราเรียนรู้อะไรจาก AI ได้บ้าง?: คำถามที่ MIT Tech Review ยังตอบไม่ได้\n\nคำถามตั้งต้นใน excerpt จากหนังสือ The Prediction Revolution: AI and the Future of Science ของ Grace Huckins คือ Is data failing us?\n\nประเด็นที่คมคือ การรู้ว่า neural network เรียนรู้อะไรเกี่ยวกับระบบทางฟิสิกส์ได้ เป็นปัญหาที่ยากมาก และถ้าแก้ได้ก็เป็นก้าวใหญ่ของวิทยาศาสตร์\n\nแต่มีอีกชั้นที่คนมักข้ามไป\n• ถึงสกัดกฎพื้นฐานออกมาได้ ความรู้นั้นอาจไม่ได้ทำให้เราเข้าใจวิทยาศาสตร์มากขึ้นเลย ถ้าวิธีและคำตอบที่โมเดลเรียนมานั้น ไม่มีความหมาย กับมนุษย์\n\nพูดง่าย ๆ คือ เราได้คำตอบที่ถูก แต่ไม่ได้ความเข้าใจ\n\n📚 หนังสือวางจำหน่าย 3 ธันวาคมนี้ในสหรัฐฯ · excerpt เผยแพร่บน MIT Technology Review\n\n🧠 อ่านแล้วคิดถึงงานวิจัยที่โมเดลทำนายผลได้แม่น แต่ไม่มีใครอธิบายได้ว่าทำไม\n• ถ้าคำตอบอธิบายไม่ได้ ความรู้นั้นเอาไปต่อยอดได้จริงแค่ไหน",
+  "image_urls": [
+   "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600"
+  ],
+  "video_url": null,
+  "first_comment": "🔗 ที่มาและรายละเอียดเพิ่มเติม:\nhttps://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+ }
+];
+
+/* ────────────────────────── state ────────────────────────── */
+const S = {
+  items: [], idx: 0,
+  done: { scheduled:0, published:0, skipped:0, failed:0 },
+  seen: new Set(),              // กันแล้วซ้ำ (§23.13)
+  busy: false
+};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ────────────────────────── boot ────────────────────────── */
+async function boot(){
+  let items = MOCK;
+  if (API){
+    try{
+      const r = await fetch(API + '/contents/queue?status=READY&limit=20', {credentials:'include'});
+      if (r.ok) { const d = await r.json(); items = d.items || []; }
+    }catch(e){ toast('โหลดคิวจาก API ไม่ได้ — ใช้ข้อมูลตัวอย่าง', true); }
+  }
+  // เรียงตาม priority queue (§14)
+  const RANK = { BREAKING:4, TRENDING:3, GENERAL:2, EVERGREEN:1 };
+  S.items = items.filter(i => !i.status || i.status === 'READY')
+    .sort((a,b) => (b.priority-a.priority) || (RANK[b.news_type]-RANK[a.news_type])
+      || (b.urgency_score-a.urgency_score) || (b.viral_score-a.viral_score));
+
+  // resume จากรายการล่าสุด (§23.12)
+  const last = localStorage.getItem('newsroom.last');
+  const at = S.items.findIndex(i => i.content_id === last);
+  if (at >= 0 && at < S.items.length - 1) S.idx = at + 1;
+
+  render();
+}
+
+/* ────────────────────────── render ────────────────────────── */
+function render(){
+  const total = S.items.length;
+  const n = Math.min(S.idx, total);
+  $('progress').innerHTML = `Content <b>${total ? n + 1 : 0}</b> of <b>${total}</b>`;
+  const pct = total ? Math.round((S.idx / total) * 100) : 0;
+  $('bar').style.width = pct + '%';
+  $('barrole').setAttribute('aria-valuenow', pct);
+
+  if (S.idx >= total){ renderDone(total); return; }
+  const c = S.items[S.idx];
+  const t = (c.news_type||'GENERAL').toLowerCase();
+  const tCls = t === 'evergreen' ? 'ever' : t;
+  const when = fmtTime(c.recommended_publish_at);
+
+  $('app').innerHTML = `
+  <article class="card" data-content-id="${esc(c.content_id)}" aria-labelledby="h-${esc(c.content_id)}">
+    <div class="head">
+      <div class="row">
+        <span class="cid" aria-label="Content ID">${esc(c.content_id)}</span>
+        <span class="pill ${tCls}">${esc(c.news_type)}</span>
+        <span class="pill">${esc(c.category)}</span>
+        <span class="pill">${esc(c.media_type)}</span>
+        <span class="score">
+          <span>Viral<b>${c.viral_score ?? '—'}</b></span>
+          <span>Urgency<b>${c.urgency_score ?? '—'}</b></span>
+          <span>อายุ<b>${c.age_minutes ?? '—'} น.</b></span>
+        </span>
+      </div>
+      <h1 id="h-${esc(c.content_id)}">${esc(c.headline_th)}</h1>
+      <p class="why">${esc(c.priority_reason || '')} · แนะนำเผยแพร่ ${esc(when)}</p>
+    </div>
+
+    <div class="body">
+      <div class="media" id="media">
+        ${c.video_url
+          ? `<video src="${esc(c.video_url)}" controls preload="metadata" style="width:100%"></video>`
+          : (c.image_urls && c.image_urls.length
+              ? `<img src="${esc(c.image_urls[0])}" alt="ภาพประกอบ ${esc(c.content_id)}">`
+              : `<div class="ph">ไม่มีสื่อ — โพสต์แบบข้อความ</div>`)}
+      </div>
+
+      <div class="lbl"><span>Caption (ห้ามแก้ไข)</span><span>${String(c.caption_th||'').length} ตัวอักษร</span></div>
+      <pre class="cap" id="caption" tabindex="0">${esc(c.caption_th)}</pre>
+
+      <div class="lbl"><span>First Comment</span><span>วางหลังโพสต์</span></div>
+      <p class="cmt" id="firstcomment" tabindex="0">${esc(c.first_comment).replace(/\n/g,'<br>')}</p>
+    </div>
+
+    <div class="acts">
+      <button class="primary" id="btnCopyImg" ${c.media_type==='TEXT'?'disabled':''}
+        aria-label="คัดลอกรูปภาพเป็นข้อมูลภาพ">📋 Copy Image</button>
+      <button id="btnDlImg" ${(!c.image_urls||!c.image_urls.length)?'disabled':''}
+        aria-label="ดาวน์โหลดรูปภาพ">⬇ Download Image</button>
+      <button id="btnCopyCap" aria-label="คัดลอกแคปชัน">📝 Copy Caption</button>
+      <button id="btnCopyCmt" aria-label="คัดลอกคอมเมนต์แรก">💬 Copy First Comment</button>
+      ${c.video_url ? `<button id="btnDlVid" aria-label="ดาวน์โหลดวิดีโอ">⬇ Download Video</button>`:''}
+      <button class="good" id="btnSched" aria-label="บันทึกว่าตั้งเวลาแล้ว ไปรายการถัดไป">✅ Scheduled &amp; Next</button>
+      <button id="btnPub" aria-label="บันทึกว่าเผยแพร่แล้ว ไปรายการถัดไป">🚀 Published &amp; Next</button>
+      <button class="ghost" id="btnSkip" aria-label="ข้ามรายการนี้">⏭ Skip</button>
+    </div>
+  </article>
+  <p class="skip-note">คีย์ลัด: <kbd>C</kbd> caption · <kbd>I</kbd> image · <kbd>M</kbd> comment · <kbd>S</kbd> scheduled · <kbd>P</kbd> published · <kbd>X</kbd> skip</p>`;
+
+  bind(c);
+}
+
+function renderDone(total){
+  $('app').innerHTML = `
+  <div class="card done">
+    <h2>จบรอบแล้ว 🎉</h2>
+    <p>ดำเนินการครบ ${total} รายการ</p>
+    <div class="stats">
+      <div><b>${S.done.scheduled}</b>ตั้งเวลาแล้ว</div>
+      <div><b>${S.done.published}</b>เผยแพร่แล้ว</div>
+      <div><b>${S.done.skipped}</b>ข้าม</div>
+      <div><b>${S.done.failed}</b>ล้มเหลว</div>
+    </div>
+    <button class="primary" id="btnReset" style="margin:0 auto">เริ่มรอบใหม่</button>
+  </div>`;
+  $('btnReset').onclick = () => {
+    S.idx = 0; S.seen.clear();
+    S.done = {scheduled:0,published:0,skipped:0,failed:0};
+    localStorage.removeItem('newsroom.last');
+    render();
+  };
+}
+
+/* ────────────────────────── actions ────────────────────────── */
+function bind(c){
+  const on = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
+  on('btnCopyCap', () => copyText(c.caption_th, 'คัดลอกแคปชันแล้ว'));
+  on('btnCopyCmt', () => copyText(c.first_comment, 'คัดลอกคอมเมนต์แรกแล้ว'));
+  on('btnCopyImg', () => copyImage(c));
+  on('btnDlImg',  () => download(c.image_urls[0], c.content_id + '.png'));
+  on('btnDlVid',  () => download(c.video_url, c.content_id + '.mp4'));
+  on('btnSched',  () => mark(c, 'scheduled'));
+  on('btnPub',    () => mark(c, 'published'));
+  on('btnSkip',   () => mark(c, 'skipped'));
+}
+
+async function copyText(text, okMsg){
+  try{
+    await navigator.clipboard.writeText(text ?? '');
+    toast(okMsg);
+  }catch(e){
+    // fallback: textarea + execCommand
+    const ta = document.createElement('textarea');
+    ta.value = text ?? ''; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    toast(ok ? okMsg : 'คัดลอกไม่สำเร็จ', !ok);
+  }
+}
+
+/* §21 — คัดลอก "ข้อมูลภาพ" ไม่ใช่ URL
+   ต้องมี: HTTPS (secure context) + user activation + CORS ที่อ่าน blob ได้
+   ภาพจาก Facebook/Twitter CDN ไม่ส่ง CORS header → ต้อง proxy ผ่าน /api/assets/... */
+async function copyImage(c){
+  const url = c.image_urls?.[0];
+  if (!url) return toast('รายการนี้ไม่มีภาพ', true);
+  if (!window.isSecureContext) return toast('ต้องเปิดผ่าน HTTPS เท่านั้น', true);
+  if (!navigator.clipboard || !window.ClipboardItem) return toast('เบราว์เซอร์ไม่รองรับ — ใช้ Download Image แทน', true);
+
+  const src = API ? `${API}/assets/${encodeURIComponent(c.content_id)}/1.png` : url;
+  toast('กำลังเตรียมภาพ…');
+
+  try{
+    const res = await fetch(src, {credentials:'include', mode:'cors'});
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    let blob = await res.blob();
+
+    // JPEG/WebP → PNG (Facebook รับ png ชัวร์กว่า)
+    if (blob.type !== 'image/png') blob = await toPng(blob);
+
+    await navigator.clipboard.write([ new ClipboardItem({ 'image/png': blob }) ]);
+    toast('คัดลอกภาพแล้ว — ไปวางใน Facebook ได้เลย');
+  }catch(err){
+    console.error('[copyImage]', err);
+    const cors = /Failed to fetch|NetworkError|Load failed/i.test(String(err));
+    toast(cors
+      ? 'อ่านภาพไม่ได้ (CORS) — ต้องมี /api/assets proxy · ใช้ Download Image แทน'
+      : 'คัดลอกภาพไม่สำเร็จ: ' + err.message, true);
+  }
+}
+
+function toPng(blob){
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    const objUrl = URL.createObjectURL(blob);
+    img.onload = () => {
+      const cv = document.createElement('canvas');
+      cv.width = img.naturalWidth; cv.height = img.naturalHeight;
+      cv.getContext('2d').drawImage(img, 0, 0);
+      URL.revokeObjectURL(objUrl);
+      cv.toBlob(b => b ? resolve(b) : reject(new Error('แปลง PNG ไม่สำเร็จ')), 'image/png', 0.95);
+    };
+    img.onerror = () => { URL.revokeObjectURL(objUrl); reject(new Error('โหลดภาพไม่สำเร็จ')); };
+    img.src = objUrl;
+  });
+}
+
+function download(url, filename){
+  if (!url) return toast('ไม่มีไฟล์', true);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  toast('เริ่มดาวน์โหลด ' + filename);
+}
+
+/* §28 — เขียนสถานะกลับ (จำลอง; ของจริงยิง API) */
+async function mark(c, kind){
+  if (S.busy || S.seen.has(c.content_id)) { toast('รายการนี้ดำเนินการแล้ว'); return; }
+  S.busy = true;
+  document.querySelectorAll('.acts button').forEach(b => b.disabled = true);
+
+  // claim lock ก่อนทำงาน (ของจริง)
+  if (API){
+    try{
+      const r = await fetch(`${API}/contents/${c.content_id}/claim`, {
+        method:'POST', credentials:'include',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({ owner:'agent:claude-in-chrome', ttl_seconds:300 })
+      });
+      if (r.status === 409){ toast('รายการนี้ถูกจองอยู่โดยผู้ใช้อีกคน', true); S.busy=false; return; }
+    }catch(e){ /* offline → ทำงานต่อ แต่ต้องแจ้ง */ }
+  }
+
+  S.seen.add(c.content_id);
+  S.done[kind]++;
+  localStorage.setItem('newsroom.last', c.content_id);
+
+  if (API){
+    const path = kind === 'scheduled' ? 'schedule-result'
+               : kind === 'published' ? 'publish-result' : 'skip';
+    try{
+      await fetch(`${API}/contents/${c.content_id}/${path}`, {
+        method:'POST', credentials:'include',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({ ok:true, actor:'agent:claude-in-chrome',
+          scheduled: kind==='scheduled', comment_added: null })
+      });
+    }catch(e){ toast('บันทึกสถานะไม่สำเร็จ — จะลองใหม่รอบหน้า', true); }
+  }
+
+  toast(kind === 'skipped' ? 'ข้ามแล้ว'
+      : kind === 'scheduled' ? 'บันทึกว่า SET SCHEDULED'
+      : 'บันทึกว่า PUBLISHED');
+
+  S.idx++;
+  S.busy = false;
+  render();
+}
+
+/* ────────────────────────── utils ────────────────────────── */
+let toastT;
+function toast(msg, isErr){
+  const el = $('toast');
+  el.textContent = msg;
+  el.className = 'toast show' + (isErr ? ' err' : '');
+  clearTimeout(toastT);
+  toastT = setTimeout(() => el.className = 'toast', 3200);
+}
+
+function fmtTime(iso){
+  if (!iso) return '—';
+  try{
+    return new Date(iso).toLocaleTimeString('th-TH',
+      { hour:'2-digit', minute:'2-digit', timeZone:'Asia/Bangkok' }) + ' น.';
+  }catch(e){ return iso; }
+}
+
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,textarea,pre[tabindex]') && e.key !== 'Escape') {
+    if (!e.metaKey && !e.ctrlKey) return;
+  }
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const map = { c:'btnCopyCap', i:'btnCopyImg', m:'btnCopyCmt', s:'btnSched', p:'btnPub', x:'btnSkip' };
+  const id = map[e.key.toLowerCase()];
+  if (id && $(id)){ e.preventDefault(); $(id).click(); }
+});
+
+boot();
+</script>
+</body>
+</html>
