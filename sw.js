@@ -1,4 +1,4 @@
-const CACHE = 'ai-newsroom-v1';
+const CACHE = 'ai-newsroom-v2';
 const FILES = ['./', './index.html', './posts.html', './queue.html', './manifest.json',
                './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
