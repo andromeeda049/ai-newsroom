@@ -66,6 +66,22 @@
       "text": "ทำเกม 3D แบบ isometric แต่ยังอยากได้ลุค pixel art ที่เส้นคมเท่ากันทุกความละเอียดหน้าจอ เป็นเรื่องที่ทำมือแล้วปวดหัว ตัวนี้น่าสนใจ\n\nunity-isometric-pixel-pipeline คือ pipeline สำหรับ Unity 6 URP ที่เรนเดอร์ฉากที่ 640x360 เติม outline แล้วอัปสเกลเป็นภาพ pixel art พร้อม toon shading, GPU-instanced grass, ตัวควบคุม day/night และ demo scene ที่เล่นได้\n\nสิ่งที่น่าสนใจ\n\n• Pixel-scale Rendering เรนเดอร์ที่ 640x360 ก่อนเติม outline แล้วค่อยอัปสเกล\n• Stable Outlines เส้น outline กว้าง 1 pixel เท่าเดิมทุกความละเอียดหน้าจอ พร้อม camera snap compensation ให้แพนภาพตรงพิกเซล\n• Visual Style มี toon shading, GPU-instanced grass และตัวควบคุม day/night\n• Demo Scene มาพร้อมฉากตัวอย่างที่เล่นได้\n• Note ต้องปิด SSAO เพื่อเลี่ยง artifact กับ grass\n\nจุดเด่นคือคุมความกว้างเส้น outline ให้คงที่ทุกความละเอียด ซึ่งเป็นจุดที่ pipeline pixel art ทั่วไปทำได้ยาก\n\nเหมาะสำหรับนักพัฒนาที่ทำเกม isometric บน Unity 6 URP และอยากได้ลุค pixel art ที่คุมภาพได้แน่นอน"
     },
     {
+      "id": "cesium-unreal",
+      "channel": "dextune",
+      "variant": "B",
+      "project": "Cesium for Unreal",
+      "score": 78,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://x.com/dextune/status/2127938300711411949",
+      "source_at": "2 ธ.ค. 2026 08:30",
+      "image": "cesium_cover.jpg",
+      "hook": "ยกโลกจริงเข้า Unreal\nEngine ทั้งภูมิประเทศและอาคาร 3 มิติ",
+      "verdict": "ภาพโลกจริงในเกมเข้าใจทันที เชื่อมกลุ่มทำเกมกับงานจำลองและแผนที่ มีโอกาสแชร์จากภาพผลลัพธ์",
+      "text": "ยกภูมิประเทศและอาคารจากโลกจริงเข้ามาอยู่ใน Unreal Engine\n\nCesium for Unreal เป็น plugin สำหรับสตรีมข้อมูลภูมิประเทศ ภาพถ่าย photogrammetry และอาคาร 3 มิติ จาก Cesium ion และแหล่งข้อมูลอื่น\n\nสิ่งที่น่าสนใจ\n\n• ดูและโต้ตอบกับข้อมูลได้ทั้งใน editor และขณะรัน\n• รวมลูกโลกขนาดจริงกับระบบ physics, collisions และ character interaction ของ Unreal Engine\n• ใช้ร่วมกับเครื่องมือจัดภูมิทัศน์ได้\n• ดึงเนื้อหาและบริการจาก cloud หรือเครือข่ายส่วนตัวได้\n\nจุดเด่นคือเชื่อมข้อมูลเชิงภูมิศาสตร์เข้ากับเครื่องมือสร้างฉากและการโต้ตอบของ Unreal Engine\n\nเหมาะสำหรับคนทำฉากโลกจริง งานจำลอง และประสบการณ์ 3 มิติที่อ้างอิงสถานที่จริง"
+    },
+    {
       "id": "anti-slop",
       "channel": "tom-doerr",
       "variant": "D",
