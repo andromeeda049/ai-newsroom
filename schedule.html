@@ -56,7 +56,7 @@ function render(){
     h+='<div class="item">'+(m.img?'<img src="'+esc(m.img)+'" loading="lazy">':'')+
       '<div style="min-width:0;flex:1"><div class="when'+(past?' past':'')+'">'+fmt(x.scheduled_at)+(past?' · เลยเวลาแล้ว':'')+'</div>'+
       '<div class="t">'+esc(m.head)+'</div><div class="m">'+esc(x.cid)+(m.src?' · '+esc(m.src):'')+'</div>'+
-      '<div class="row"><input type="datetime-local" step="3600" value="'+loc+'" data-cid="'+esc(x.cid)+'">'+
+      '<div class="row"><input type="datetime-local" step="60" value="'+loc+'" data-cid="'+esc(x.cid)+'">'+
       '<button data-a="mv" data-cid="'+esc(x.cid)+'">เปลี่ยนเวลา</button><button class="g" data-a="rm" data-cid="'+esc(x.cid)+'">ยกเลิก</button></div></div></div>';
   }
   el.innerHTML=h;

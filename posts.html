@@ -358,7 +358,7 @@ function build(){
             <a class="a" href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">🔗 เปิดต้นฉบับ</a>
             <div class="a sched" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
               <span>🕒 กำหนดเวลาโพสต์</span>
-              <input type="datetime-local" step="3600" class="schedin" data-cid="${esc(p.cid)}" value="${esc(schedLocal(p.cid))}">
+              <input type="datetime-local" step="60" class="schedin" data-cid="${esc(p.cid)}" value="${esc(schedLocal(p.cid))}">
               <button class="a p schedbtn" data-cid="${esc(p.cid)}">ตั้งเวลา</button>
               <button class="a g schedclr" data-cid="${esc(p.cid)}">ยกเลิก</button>
             </div>
