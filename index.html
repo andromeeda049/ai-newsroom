@@ -263,7 +263,7 @@ function build(){
               <img src="data:image/jpeg;base64,${p.d64}" alt="ภาพตกแต่ง 4:3 ของข่าว ${esc(p.cid)}" loading="lazy">
               <figcaption><b>รูปตกแต่ง 4:3</b><span>ป้าย AI NEWS + hook</span></figcaption>
             </figure>` : ''}
-            ${(p.d64 ? '' : `<div class="noimg">ไม่มีรูปในระบบ<br>ใช้ข้อความจาก RSS แทน</div>` : ''}
+            ${p.d64 ? '' : `<div class="noimg">ไม่มีรูปในระบบ</div>`}
           </div>
           <div class="badges">
             <span class="b t">${esc(p.ntype)}</span>
