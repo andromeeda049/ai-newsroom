@@ -217,6 +217,49 @@ async function sbSet(cids, posted){
   if(!r.ok) throw new Error('HTTP ' + r.status);
 }
 
+
+const SCH_URL = 'https://urxxdvynlrwkfllmhkmt.supabase.co/rest/v1/newsroom_schedule';
+const SCHED = {};
+function schedLocal(cid){
+  const v = SCHED[cid]; if(!v) return '';
+  const d = new Date(new Date(v).getTime() + 7*3600*1000);
+  return d.toISOString().slice(0,16);
+}
+async function schedLoad(){
+  try{
+    const r = await fetch(SCH_URL + '?select=cid,scheduled_at&state=eq.PENDING', {headers: SB_H});
+    if(r.ok) (await r.json()).forEach(x => SCHED[x.cid] = x.scheduled_at);
+  }catch(e){ console.warn('schedule load failed', e); }
+}
+async function schedSet(cid, local){
+  const iso = new Date(local + ':00+07:00').toISOString();
+  const r = await fetch(SCH_URL + '?on_conflict=cid', {method:'POST',
+    headers: {...SB_H, Prefer:'resolution=merge-duplicates,return=minimal'},
+    body: JSON.stringify([{cid, scheduled_at: iso, state:'PENDING', updated_at:new Date().toISOString()}])});
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  SCHED[cid] = iso;
+}
+async function schedClear(cid){
+  const r = await fetch(SCH_URL + '?cid=eq.' + encodeURIComponent(cid), {method:'DELETE', headers: SB_H});
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  delete SCHED[cid];
+}
+document.addEventListener('click', async ev => {
+  const b = ev.target.closest && ev.target.closest('.schedbtn,.schedclr'); if(!b) return;
+  const cid = b.dataset.cid;
+  try{
+    if(b.classList.contains('schedbtn')){
+      const inp = document.querySelector('.schedin[data-cid="' + cid + '"]');
+      if(!inp.value){ toast('เลือกวันและเวลาก่อน', true); return; }
+      await schedSet(cid, inp.value);
+      toast('ตั้งเวลา ' + cid + ' เป็น ' + inp.value.replace('T',' ') + ' น. แล้ว');
+    } else {
+      await schedClear(cid);
+      const inp = document.querySelector('.schedin[data-cid="' + cid + '"]'); if(inp) inp.value = '';
+      toast('ยกเลิกเวลาของ ' + cid + ' แล้ว');
+    }
+  }catch(e){ toast('บันทึกไม่สำเร็จ: ' + e.message, true); }
+});
 function isLocal(){
   return location.hostname === '127.0.0.1' || location.hostname === 'localhost';
 }
@@ -313,6 +356,12 @@ function build(){
             <button class="a g" data-copy="cap" data-i="${i}">📋 คัดลอกแคปชัน</button>
             <button class="a g" data-copy="cmt" data-i="${i}">💬 คัดลอกคอมเมนต์</button>
             <a class="a" href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">🔗 เปิดต้นฉบับ</a>
+            <div class="a sched" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+              <span>🕒 กำหนดเวลาโพสต์</span>
+              <input type="datetime-local" step="3600" class="schedin" data-cid="${esc(p.cid)}" value="${esc(schedLocal(p.cid))}">
+              <button class="a p schedbtn" data-cid="${esc(p.cid)}">ตั้งเวลา</button>
+              <button class="a g schedclr" data-cid="${esc(p.cid)}">ยกเลิก</button>
+            </div>
             <label class="a pub${p.status === "PUBLISHED" ? " on" : ""}" title="ติ๊กเมื่อโพสต์ข่าวนี้แล้ว ข่าวจะหายจากรายการ">
               <input type="checkbox" class="pubchk" data-i="${i}"${p.status === "PUBLISHED" ? " checked" : ""}> โพสต์แล้ว
             </label>
@@ -510,6 +559,7 @@ function publicDead(){
 
 (async () => {
   if(!isLocal()) await sbLoad();
+  await schedLoad();
   build();
   show(0);
   markDots();
