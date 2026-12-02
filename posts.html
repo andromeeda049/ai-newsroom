@@ -309,6 +309,7 @@ function build(){
           <pre class="cmt" id="cmt${i}">${esc(p.fc)}</pre>
           <div class="acts">
             <button class="a p full" data-copy="img" data-i="${i}">🖼️ คัดลอกรูปตกแต่ง 4:3</button>
+            <button class="a g full" data-copy="save" data-i="${i}">💾 บันทึกรูปลงเครื่อง (Android)</button>
             <button class="a g" data-copy="cap" data-i="${i}">📋 คัดลอกแคปชัน</button>
             <button class="a g" data-copy="cmt" data-i="${i}">💬 คัดลอกคอมเมนต์</button>
             <a class="a" href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">🔗 เปิดต้นฉบับ</a>
@@ -364,6 +365,18 @@ async function copyText(txt, label){
 
 function pick(p){
   return p.d64 || '';
+}
+
+function saveImage(i){
+  const p = POSTS[i];
+  if(!p.d64){ toast('ข่าวนี้ยังไม่มีรูปตกแต่ง', true); return; }
+  const blob = b64blob(p.d64);
+  const name = p.cid + '.jpg';
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast('บันทึกรูป ' + name + ' แล้ว (โฟลเดอร์ ดาวน์โหลด) เลือกจากแกลเลอรีใน Facebook ได้เลย');
 }
 
 async function copyImage(i, btn){
@@ -435,6 +448,7 @@ document.addEventListener('click', ev => {
     if(kind === 'cap') copyText(p.cap, 'แคปชัน');
     else if(kind === 'cmt') copyText(p.fc, 'คอมเมนต์');
     else if(kind === 'img') copyImage(i, btn);
+    else if(kind === 'save') saveImage(i);
   }
 });
 
