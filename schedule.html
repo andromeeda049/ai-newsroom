@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>โพสต์ที่ตั้งเวลาไว้แล้ว</title>
+<meta name="theme-color" content="#0d0f13">
+<style>
+:root{--bg:#0d0f13;--card:#171a21;--line:#2a313d;--tx:#e9edf4;--tx2:#8d97a6;--acc:#ff602c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;padding:calc(18px + env(safe-area-inset-top)) 16px 90px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--tx2);font-size:13px;margin-bottom:16px}
+h3{font-size:14px;color:var(--tx2);margin:22px 0 8px;font-weight:600}
+.item{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px}
+.item img{width:112px;height:84px;object-fit:cover;border-radius:9px;flex:none;background:#0a0c10}
+.t{font-weight:600;font-size:15px;line-height:1.35}
+.when{color:var(--acc);font-weight:700;font-size:14px}
+.when.past{color:#e5a93c}
+.m{color:var(--tx2);font-size:12px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;align-items:center}
+input{background:#11141a;color:var(--tx);border:1px solid var(--line);border-radius:9px;padding:5px 7px;font:inherit;font-size:13px}
+button{background:#25150e;color:var(--tx);border:1px solid var(--acc);border-radius:9px;padding:5px 10px;font:inherit;font-size:13px}
+button.g{border-color:var(--line);background:none;color:var(--tx2)}
+.empty{color:var(--tx2);text-align:center;padding:40px 0}
+</style></head><body><div class="wrap">
+<h1>🕒 คิวที่ตั้งเวลาโพสต์ไว้</h1>
+<div class="sub" id="sub">กำลังโหลด…</div>
+<div id="list"></div>
+</div>
+<script>
+const SCH='https://urxxdvynlrwkfllmhkmt.supabase.co/rest/v1/newsroom_schedule';
+const K='sb_publishable_zPpE7rWOznucJ4ZdOD8TZw_IDvdW4Wc';
+const H={apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json'};
+let META={},ROWS=[];
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TH=['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์'];
+function bkk(iso){return new Date(new Date(iso).getTime()+7*3600e3)}
+function day(iso){return bkk(iso).toISOString().slice(0,10)}
+function fmt(iso){const d=bkk(iso);return d.toISOString().slice(8,10)+'/'+d.toISOString().slice(5,7)+' '+d.toISOString().slice(11,16)+' น.'}
+function dayName(k){const d=new Date(k+'T00:00:00Z');return 'วัน'+TH[d.getUTCDay()]+'ที่ '+k.slice(8,10)+'/'+k.slice(5,7)+'/'+k.slice(0,4)}
+async function load(){
+  try{META=await (await fetch('./queue_meta.json',{cache:'no-cache'})).json()}catch(e){}
+  const r=await fetch(SCH+'?select=cid,scheduled_at&state=eq.PENDING&order=scheduled_at.asc',{headers:H});
+  ROWS=r.ok?await r.json():[];render();
+}
+function render(){
+  const now=Date.now(),el=document.getElementById('list');
+  document.getElementById('sub').textContent=ROWS.length?('ทั้งหมด '+ROWS.length+' โพสต์ เรียงตามเวลา (เวลาไทย)'):'';
+  if(!ROWS.length){el.innerHTML='<div class="empty">ยังไม่มีโพสต์ที่ตั้งเวลาไว้<br>ไปที่หน้า “เนื้อหา” หรือ “DeepRepo” แล้วเลือกวันเวลาในการ์ดข่าว</div>';return}
+  let h='',cur='';
+  for(const x of ROWS){
+    const k=day(x.scheduled_at);
+    if(k!==cur){cur=k;h+='<h3>'+dayName(k)+'</h3>'}
+    const m=META[x.cid]||{head:x.cid,src:'',img:''};
+    const past=new Date(x.scheduled_at).getTime()<now;
+    const loc=bkk(x.scheduled_at).toISOString().slice(0,16);
+    h+='<div class="item">'+(m.img?'<img src="'+esc(m.img)+'" loading="lazy">':'')+
+      '<div style="min-width:0;flex:1"><div class="when'+(past?' past':'')+'">'+fmt(x.scheduled_at)+(past?' · เลยเวลาแล้ว':'')+'</div>'+
+      '<div class="t">'+esc(m.head)+'</div><div class="m">'+esc(x.cid)+(m.src?' · '+esc(m.src):'')+'</div>'+
+      '<div class="row"><input type="datetime-local" step="3600" value="'+loc+'" data-cid="'+esc(x.cid)+'">'+
+      '<button data-a="mv" data-cid="'+esc(x.cid)+'">เปลี่ยนเวลา</button><button class="g" data-a="rm" data-cid="'+esc(x.cid)+'">ยกเลิก</button></div></div></div>';
+  }
+  el.innerHTML=h;
+}
+document.addEventListener('click',async ev=>{
+  const b=ev.target.closest('button[data-a]');if(!b)return;const cid=b.dataset.cid;
+  try{
+    if(b.dataset.a==='rm'){
+      if(!confirm('ยกเลิกเวลาโพสต์ของ '+cid+' ?'))return;
+      const r=await fetch(SCH+'?cid=eq.'+encodeURIComponent(cid),{method:'DELETE',headers:H});if(!r.ok)throw 0;
+    }else{
+      const v=document.querySelector('input[data-cid="'+cid+'"]').value;if(!v)return;
+      const iso=new Date(v+':00+07:00').toISOString();
+      const r=await fetch(SCH+'?on_conflict=cid',{method:'POST',headers:{...H,Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify([{cid,scheduled_at:iso,state:'PENDING',updated_at:new Date().toISOString()}])});if(!r.ok)throw 0;
+    }
+    load();
+  }catch(e){alert('บันทึกไม่สำเร็จ')}
+});
+load();
+</script><div id="schednav" style="position:fixed;left:8px;bottom:8px;z-index:9999;display:flex;gap:6px;font:13px sans-serif"><a href="./index.html" style="background:#222;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">🏠 หน้าแรก</a><a href="./posts.html" style="background:#222;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">โพสต์</a><a href="./schedule.html" style="background:#FF602C;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">🕒 ตั้งเวลาแล้ว</a></div></body></html>

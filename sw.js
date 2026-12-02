@@ -1,5 +1,5 @@
-const CACHE = 'newsroom-sb-20261202h';
-const FILES = ['./', './index.html', './posts.html', './queue_meta.json', './manifest.json',
+const CACHE = 'newsroom-sb-20261202i';
+const FILES = ['./', './index.html', './posts.html', './schedule.html', './queue_meta.json', './manifest.json',
                './icon-192.png', './icon-512.png', './deeprepo.html'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
