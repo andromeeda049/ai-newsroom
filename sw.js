@@ -1,4 +1,4 @@
-const CACHE = 'newsroom-fix-20261202b';
+const CACHE = 'newsroom-sb-20261202d';
 const FILES = ['./', './index.html', './posts.html', './queue.html', './manifest.json',
                './icon-192.png', './icon-512.png', './deeprepo.html'];
 self.addEventListener('install', e => {
