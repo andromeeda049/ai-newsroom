@@ -147,6 +147,24 @@
 <body>
 <div class="wrap">
   <div class="clipnote" id="clipnote"></div>
+<style>#schedpanel{margin:0 0 14px;background:#171a21;border:1px solid #ff602c;border-radius:14px;padding:12px 14px;font-size:14px}
+#schedpanel h3{margin:0 0 8px;font-size:15px}#schedpanel .r{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid #2a313d}
+#schedpanel img{width:56px;height:42px;object-fit:cover;border-radius:6px}#schedpanel .t{color:#ff602c;font-weight:700;white-space:nowrap}
+#schedpanel .h{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#schedpanel .late{color:#f5c542;font-size:12px}
+#schedpanel .e{color:#8d97a6}</style>
+<div id="schedpanel"><h3>🕒 ตั้งเวลาโพสต์ไว้แล้ว</h3><div id="schedlist" class="e">กำลังโหลด…</div></div>
+<script>
+(async()=>{const el=document.getElementById('schedlist');
+try{const [m,r]=await Promise.all([fetch('./queue_meta.json').then(x=>x.json()),
+fetch(SCH_URL+'?select=cid,scheduled_at&state=eq.PENDING&order=scheduled_at.asc',{headers:SB_H}).then(x=>x.json())]);
+if(!r.length){el.textContent='ยังไม่มี · ตั้งเวลาได้ที่ช่อง 🕒 ในแต่ละโพสต์';return}
+const f=new Intl.DateTimeFormat('th-TH',{timeZone:'Asia/Bangkok',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+el.className='';el.innerHTML=r.map(x=>{const i=m[x.cid]||{head:x.cid,src:'',img:''};const late=new Date(x.scheduled_at)<new Date();
+return '<div class="r"><img src="'+esc(i.img)+'" alt=""><div class="h">'+esc(i.head)+'<div class="e" style="font-size:12px">'+esc(i.src)+(late?' <span class="late">เลยเวลาแล้ว</span>':'')+'</div></div><div class="t">'+f.format(new Date(x.scheduled_at))+'</div></div>'}).join('')
+}catch(e){el.textContent='โหลดไม่สำเร็จ'}})();
+</script>
+
   <div class="top">
     <h1>Post Preview</h1>
     <div class="counter"><b id="cNow">1</b> / <span id="cTot">23</span></div>
@@ -587,5 +605,5 @@ if(btnUn){
   });
 }
 </script>
-<div style="position:fixed;left:8px;bottom:8px;z-index:9999;display:flex;gap:6px;font:13px sans-serif"><a href="./index.html" style="background:#222;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">🏠 หน้าแรก</a><a href="./posts.html" style="background:#FF602C;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">เนื้อหา</a><a href="./queue.html" style="background:#FF602C;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">คิว</a></div></body>
+<div style="position:fixed;left:8px;bottom:8px;z-index:9999;display:flex;gap:6px;font:13px sans-serif"><a href="./index.html" style="background:#222;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">🏠 หน้าแรก</a><a href="./posts.html" style="background:#FF602C;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">เนื้อหา</a></div></body>
 </html>
