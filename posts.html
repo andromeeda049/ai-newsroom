@@ -220,6 +220,7 @@ async function sbSet(cids, posted){
 
 const SCH_URL = 'https://urxxdvynlrwkfllmhkmt.supabase.co/rest/v1/newsroom_schedule';
 const SCHED = {};
+const SENT = {};
 function schedLocal(cid){
   const v = SCHED[cid]; if(!v) return '';
   const d = new Date(new Date(v).getTime() + 7*3600*1000);
@@ -227,8 +228,8 @@ function schedLocal(cid){
 }
 async function schedLoad(){
   try{
-    const r = await fetch(SCH_URL + '?select=cid,scheduled_at&state=eq.PENDING', {headers: SB_H});
-    if(r.ok) (await r.json()).forEach(x => SCHED[x.cid] = x.scheduled_at);
+    const r = await fetch(SCH_URL + '?select=cid,scheduled_at,state', {headers: SB_H});
+    if(r.ok) (await r.json()).forEach(x => { if(x.state==='PENDING'){ SCHED[x.cid]=x.scheduled_at; } else if(x.state==='SCHEDULED'||x.state==='POSTED'){ SENT[x.cid]=x.state+'|'+x.scheduled_at; } });
   }catch(e){ console.warn('schedule load failed', e); }
 }
 async function schedSet(cid, local){
