@@ -34,6 +34,22 @@
       "text": "ปล่อยให้ AI agent ทำงานแทนได้แล้ว แต่พอถึงขั้นแก้ข้อมูลจริงหรือสั่งซื้อของ คำถามคือจะคุมไม่ให้มันทำเกินสิทธิ์ได้ยังไง\n\nnano-ontology คือเครื่องมือ Python โอเพนซอร์สสำหรับกำหนดกฎพวกนี้ ในไฟล์ YAML ไฟล์เดียว กำหนดได้ว่า agent อ่านอะไรได้ ทำอะไรได้ และใครต้องเซ็นอนุมัติ เมื่อ agent เรียก action ผ่าน MCP ตัวเครื่องมือจะตรวจกฎด้วย Python อยู่นอกตัวโมเดล ฐานข้อมูลใช้ SQLite เป็นค่าเริ่มต้น และเลือก PostgreSQL หรือ DuckDB ได้\n\nสิ่งที่น่าสนใจ\n\n• YAML Policy File กำหนดสิทธิ์การอ่าน การทำงาน และผู้อนุมัติของ agent ไว้ในไฟล์เดียว\n• MCP Enforcement ตรวจกฎด้วย Python ทุกครั้งที่ agent เรียก action ผ่าน MCP ไม่ฝากกฎไว้ใน prompt ใช้ได้กับ Claude Desktop, Claude Code และ Cursor\n• Approval Workflow ใบสั่งซื้อมูลค่า 60,000 จะถูกสร้างก็ต่อเมื่อผู้จัดการแผนกและ CFO อนุมัติครบ\n• Web Console ดูตัวอย่าง action ก่อนเกิดขึ้นจริง ตรวจคำขอที่รออนุมัติ และอ่าน audit log ได้ในหน้าเดียว\n• Audit Log เก็บทุกความพยายาม รวมถึงครั้งที่เครื่องมือปฏิเสธ\n• MIT License เปิดให้ศึกษาและนำไปต่อยอดได้\n\nจุดเด่นคือกฎถูกบังคับใช้ด้วย Python ที่อยู่นอกตัวโมเดล ไม่ให้ agent จำนโยบายเอง\n\nเหมาะสำหรับทีมที่ให้ AI agent แตะข้อมูลธุรกิจจริงและต้องการขั้นอนุมัติกับ audit log ที่ตรวจย้อนได้"
     },
     {
+      "id": "triposr",
+      "channel": "dextune",
+      "variant": "B",
+      "project": "TripoSR",
+      "score": 85,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://x.com/dextune/status/2128300689873158561",
+      "source_at": "3 ธ.ค. 2026 08:30",
+      "image": "triposr_cover.jpg",
+      "hook": "ใส่รูปภาพเดียว ได้โมเดล 3D\nออกมาทันที ใช้ VRAM แค่ 6GB รันได้บนเครื่องทั่วไป",
+      "verdict": "แปลงรูปภาพเป็นโมเดล 3 มิติได้จากรูปเดียวเป็นเรื่องที่เห็นผลแล้วว้าวทันที ใช้ VRAM แค่ 6GB ทำให้เข้าถึงง่าย กลุ่มเป้าหมายกว้างทั้งสาย 3D และสาย AI",
+      "text": "ปกติการแปลงรูปภาพให้เป็นโมเดล 3 มิติต้องใช้เครื่องมือเฉพาะทางและขั้นตอนซับซ้อน ตัวนี้ทำให้ทำได้ด้วยรูปเดียว\n\nTripoSR พัฒนาโดย Tripo AI และ Stability AI เป็นเครื่องมือที่แปลงภาพให้เป็นโมเดล 3 มิติ โดยตั้งค่าเริ่มต้นใช้ VRAM ประมาณ 6GB ต่อภาพหนึ่งใบ\n\nสิ่งที่น่าสนใจ\n\n• Image-to-3D แปลงภาพหนึ่งใบให้เป็นโมเดล 3 มิติ\n• VRAM Usage ตั้งค่าเริ่มต้นใช้ VRAM ประมาณ 6GB ต่อการประมวลผลหนึ่งภาพ\n• Texture Export เลือกส่งออกเป็น texture แทน vertex colors และกำหนดความละเอียด texture ได้\n• Local Gradio App มี Gradio app รันในเครื่องเป็นหน้าอินเตอร์เฟสให้ใช้งาน\n\nจุดเด่นคือแปลงภาพเป็นโมเดล 3 มิติได้จากรูปเดียว โดยใช้ VRAM แค่ราว 6GB ด้วยค่าเริ่มต้น\n\nเหมาะสำหรับคนที่ต้องการโมเดล 3 มิติเร็ว ๆ จากภาพถ่าย โดยไม่ต้องมี GPU แรงมาก"
+    },
+    {
       "id": "hiraya",
       "channel": "HuggingModels",
       "variant": "C",
@@ -48,6 +64,22 @@
       "hook": "สร้างได้ทั้งภาพและวิดีโอ จาก prompt เดียว",
       "verdict": "โมเดลเดียวทำได้ทั้งภาพและวิดีโอใต้ Apache 2.0 เป็นของที่สายสร้างคอนเทนต์รออยู่ และภาพ/วิดีโอที่ได้แชร์ต่อได้ง่ายกว่าโมเดล text",
       "text": "โมเดล Hiraya สร้างบน DiT backbone ด้วย flow matching สำหรับงาน text-to-image โดยรองรับ text-to-video ด้วย จึงสร้างได้ทั้งภาพและวิดีโอสั้นจาก prompt เดียว\n\nสิ่งที่น่าสนใจ\n\n• Architecture ใช้ Diffusion Transformer (DiT) ร่วมกับ flow matching\n• Use Cases สร้างภาพและวิดีโอสั้นจาก prompt ตั้งแต่ concept art ไปจนถึงคลิปวิดีโอ\n• Pipeline อ้างอิง LTX-2 pipeline\n• Format แจกเป็น safetensors\n• Community มียอดดาวน์โหลด 2,287 ครั้ง\n• License Apache 2.0\n\nใช้ได้กับงาน prototyping เร็ว ๆ การเล่าเรื่อง และการสร้างภาพเคลื่อนไหวจาก prompt"
+    },
+    {
+      "id": "granite-embedding-97m",
+      "channel": "HuggingModels",
+      "variant": "C",
+      "project": "Granite-Embedding-97M-Multilingual-R2",
+      "score": 80,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://x.com/HuggingModels/status/2128258413218107783",
+      "source_at": "3 ธ.ค. 2026 05:42",
+      "image": "granite_cover.jpg",
+      "hook": "โมเดล embedding เล็กแต่รองรับกว่า\n200 ภาษา ดาวน์โหลดแล้วกว่า 234,000 ครั้ง",
+      "verdict": "ตัวเลข 234,000 ดาวน์โหลดกับ 200+ ภาษาในโมเดลเดียวจำง่ายและน่าเชื่อถือ กลุ่มเป้าหมายกว้างเพราะ semantic search ใช้ได้แทบทุกทีม",
+      "text": "โมเดล Granite-Embedding-97M-Multilingual-R2 เปลี่ยนข้อความให้เป็น embedding คุณภาพสูงสำหรับกว่า 200 ภาษา ด้วยขนาดแค่ 97M พารามิเตอร์ สร้างบนอาร์คิเทกเจอร์ ModernBERT ตอนนี้มียอดดาวน์โหลดแล้ว 234,000 ครั้ง\n\nสิ่งที่น่าสนใจ\n\n• Multilingual Embedding รองรับกว่า 200 ภาษาในโมเดลเดียว\n• Architecture สร้างบน ModernBERT ร่วมกับ sentence-transformers ขนาด 97M พารามิเตอร์\n• Deployment Ready พร้อมใช้งานในฟอร์แมต ONNX, OpenVINO และ safetensors ตั้งแต่ cloud ถึง edge\n• Traction มียอดดาวน์โหลดแล้ว 234,000 ครั้ง และกดไลก์ 155 ครั้ง\n\nใช้ได้กับงาน semantic search, การจัดกลุ่มข้อมูล (clustering) และระบบแนะนำข้ามภาษา"
     },
     {
       "id": "unity-isometric-pixel-pipeline",
@@ -82,6 +114,38 @@
       "text": "ยกภูมิประเทศและอาคารจากโลกจริงเข้ามาอยู่ใน Unreal Engine\n\nCesium for Unreal เป็น plugin สำหรับสตรีมข้อมูลภูมิประเทศ ภาพถ่าย photogrammetry และอาคาร 3 มิติ จาก Cesium ion และแหล่งข้อมูลอื่น\n\nสิ่งที่น่าสนใจ\n\n• ดูและโต้ตอบกับข้อมูลได้ทั้งใน editor และขณะรัน\n• รวมลูกโลกขนาดจริงกับระบบ physics, collisions และ character interaction ของ Unreal Engine\n• ใช้ร่วมกับเครื่องมือจัดภูมิทัศน์ได้\n• ดึงเนื้อหาและบริการจาก cloud หรือเครือข่ายส่วนตัวได้\n\nจุดเด่นคือเชื่อมข้อมูลเชิงภูมิศาสตร์เข้ากับเครื่องมือสร้างฉากและการโต้ตอบของ Unreal Engine\n\nเหมาะสำหรับคนทำฉากโลกจริง งานจำลอง และประสบการณ์ 3 มิติที่อ้างอิงสถานที่จริง"
     },
     {
+      "id": "fennara-godot-ai",
+      "channel": "dextune",
+      "variant": "B",
+      "project": "Fennara Godot AI",
+      "score": 78,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://x.com/dextune/status/2128285587379810475",
+      "source_at": "3 ธ.ค. 2026 07:30",
+      "image": "fennara_cover.jpg",
+      "hook": "ให้ AI coding assistant ต่อสายตรงเข้า\nGodot editor เห็นซีน อ่าน error ได้แบบ real-time",
+      "verdict": "กระแส AI agent ที่ทำงานร่วมกับเครื่องมือจริงกำลังมา และ pain point ที่ AI มองไม่เห็นสถานะจริงของ editor เป็นเรื่องที่ dev เกมเข้าใจทันที",
+      "text": "ให้ AI ช่วยเขียนโค้ดเกมได้ แต่ถ้า AI มองไม่เห็นว่าเกิดอะไรขึ้นจริงในตัวเอดิเตอร์ ก็ได้แค่เดาจากคำอธิบาย ตัวนี้แก้ปัญหานั้น\n\nFennara Godot AI คือเครื่องมือที่ให้ AI coding assistant เชื่อมต่อเข้ากับ Godot editor แบบ live ผ่าน MCP เชื่อมได้กับ Codex, Claude, Cursor, Gemini หรือ Antigravity หรือจะใช้ chat dock ที่ติดมาในตัว Godot ก็ได้\n\nสิ่งที่น่าสนใจ\n\n• MCP Connection เชื่อม AI coding assistant อย่าง Codex, Claude, Cursor, Gemini หรือ Antigravity เข้ากับ Godot editor ผ่าน MCP\n• Scene Inspection agent ตรวจดู scene และสคริปต์ ถ่ายภาพหน้าจอ และอ่าน runtime error ได้\n• Live Validation ตรวจสอบการแก้ไขโดยรับ feedback จากตัว editor ที่กำลังรันอยู่จริง\n• Project Editing agent แก้ไฟล์โปรเจกต์และรันสคริปต์แก้ไข scene ได้\n• Model Options ใช้ API key ของผู้ให้บริการ cloud เอง หรือเชื่อมกับ Ollama หรือ LM Studio ที่รันในเครื่องก็ได้\n\nจุดเด่นคือ agent เห็นสถานะจริงของ editor แบบ live ไม่ใช่แค่เดาจากโค้ดอย่างเดียว\n\nเหมาะสำหรับนักพัฒนาเกมที่ใช้ Godot และอยากให้ AI coding assistant ช่วยแก้ไขโดยเห็นผลจริงในเอดิเตอร์"
+    },
+    {
+      "id": "diorama",
+      "channel": "dextune",
+      "variant": "B",
+      "project": "Diorama",
+      "score": 75,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://x.com/dextune/status/2128308240945455573",
+      "source_at": "3 ธ.ค. 2026 09:00",
+      "image": "diorama_cover.jpg",
+      "hook": "เปลี่ยนแผนที่ Minecraft\nให้เหมือนโมเดลกระดานโต๊ะ ซูม ลาก ปักหมุดจุดสำคัญได้เลย",
+      "verdict": "ภาพแผนที่สไตล์โมเดลกระดานสวยและแชร์ต่อได้ทันที กลุ่มผู้เล่น Minecraft กว้างมากทำให้มีโอกาสไวรัลสูง",
+      "text": "เกม Minecraft ปกติมี minimap วงกลมเล็ก ๆ มุมจอ แต่ถ้าอยากเห็นแผนที่ทั้งโลกแบบโมเดลกระดานโต๊ะ ตัวนี้ทำให้ได้\n\nDiorama คือ mod สำหรับ Minecraft ที่เพิ่มมินิแมปแบบเอียงมุมและแผนที่โลกแบบเต็มจอ ลากและซูมดูได้ พื้นที่ที่เคยสำรวจจะถูกจำไว้แยกตามแต่ละโลกและมิติ ส่วนพื้นที่ที่ยังไม่สำรวจจะถูกคลุมด้วยหมอกลอย\n\nสิ่งที่น่าสนใจ\n\n• Angled Minimap & World Map มินิแมปมุมเอียงบนจอเล่น และแผนที่โลกแบบเต็มจอที่ลากและซูมได้\n• Explored Memory จำพื้นที่ที่สำรวจแล้วแยกตามแต่ละโลกและมิติ ส่วนที่ยังไม่สำรวจอยู่ใต้หมอกลอย\n• Waypoints ปักหมุดตำแหน่งสถานที่ เตียง และจุดที่เคยตาย\n• Drawing Tools วาดเส้น พื้นที่ และโน้ตบนแผนที่ รวมถึงวัดระยะทางได้\n• Client-side Only รันที่ฝั่งผู้เล่นเอง ไม่ต้องติดตั้งบนเซิร์ฟเวอร์\n• Remote View โหมดเล่นคนเดียวเปิดดูแผนที่ผ่านเบราว์เซอร์บนจอ แท็บเล็ต หรือมือถืออีกเครื่องได้\n\nจุดเด่นคือแผนที่จำพื้นที่สำรวจแยกตามโลกและมิติ และดูผ่านอุปกรณ์อื่นได้โดยไม่ต้องติดตั้งฝั่งเซิร์ฟเวอร์\n\nเหมาะสำหรับคนเล่น Minecraft ที่สำรวจแผนที่กว้าง ๆ และอยากมีแผนที่แบบโมเดลกระดานไว้ดูภาพรวม"
+    },
+    {
       "id": "anti-slop",
       "channel": "tom-doerr",
       "variant": "D",
@@ -96,6 +160,22 @@
       "hook": "ตัวกรองที่คัด UI กับโค้ดที่ AI สร้างแบบซ้ำ ๆ ออก",
       "verdict": "กระแสต่อต้านงาน AI slop กำลังโต ชื่อโปรเจกต์สั้นและตรงประเด็น แชร์ต่อได้โดยไม่ต้องอธิบายเยอะ",
       "text": "🧹 anti-slop คือกรอง UI ข้อความ และโค้ดที่ AI สร้างแบบทั่วไปออกไป\n\nEN: Filters out generic AI-generated UI, text, and code\n\n#Github #Chai_AI #Anti_Slop"
+    },
+    {
+      "id": "caveling-2-mini-gguf",
+      "channel": "HuggingModels",
+      "variant": "C",
+      "project": "caveling-2-mini-GGUF",
+      "score": 68,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://x.com/HuggingModels/status/2128235763523612703",
+      "source_at": "3 ธ.ค. 2026 04:12",
+      "image": "caveling_cover.jpg",
+      "hook": "โมเดลเดียว เข้าใจได้ทั้งภาพและข้อความ\nรันแบบโลคัลด้วย llama.cpp บนเครื่องทั่วไป",
+      "verdict": "โมเดล multimodal ที่รันโลคัลด้วย llama.cpp ตรงกระแส local AI ที่กำลังมา กลุ่มเป้าหมายกว้างพอสมควรแต่ไม่ช็อกเท่ารายการอื่น",
+      "text": "โมเดล caveling-2-mini-GGUF เป็นโมเดล multimodal แบบ image-text-to-text ที่รันบน llama.cpp ได้ ใช้อาร์คิเทกเจอร์ Mixture of Experts (MoE) ที่เน้นความคุ้มค่าด้าน reasoning ควอนไทซ์แบบ NVFP4 และ Q4_K_M เพื่อความเร็วและประสิทธิภาพ\n\nสิ่งที่น่าสนใจ\n\n• Multimodal รับภาพและข้อความ ใช้งาน image-text-to-text ได้ในตัวเดียว\n• MoE Architecture ใช้ Mixture of Experts ที่เน้นความคุ้มค่าด้าน reasoning\n• Quantization ควอนไทซ์แบบ NVFP4 และ Q4_K_M ให้รันเร็วบนฮาร์ดแวร์ทั่วไป\n• Traction มียอดดาวน์โหลดแล้วกว่า 11,000 ครั้ง และกดไลก์ 98 ครั้ง\n\nใช้ได้กับงาน visual question answering, การบรรยายภาพ (image captioning) และแชทบอตที่ต้องเข้าใจทั้งภาพและข้อความแบบรันในเครื่อง"
     },
     {
       "id": "godotgame",
