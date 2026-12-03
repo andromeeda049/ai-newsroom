@@ -362,6 +362,7 @@ function build(){
               <input type="datetime-local" step="60" class="schedin" data-cid="${esc(p.cid)}" value="${esc(schedLocal(p.cid))}">
               <button class="a p schedbtn" data-cid="${esc(p.cid)}">ตั้งเวลา</button>
               <button class="a g schedclr" data-cid="${esc(p.cid)}">ยกเลิก</button>
+              ${SENT[p.cid] ? '<span style="font-size:12px;opacity:.85">' + (SENT[p.cid].split('|')[0]==='POSTED' ? '✅ ลงแล้ว ' : '🕒 ส่งขึ้น FB แล้ว ') + SENT[p.cid].split('|')[1].slice(0,16).replace('T',' ') + '</span>' : ''}
             </div>
             <label class="a pub${p.status === "PUBLISHED" ? " on" : ""}" title="ติ๊กเมื่อโพสต์ข่าวนี้แล้ว ข่าวจะหายจากรายการ">
               <input type="checkbox" class="pubchk" data-i="${i}"${p.status === "PUBLISHED" ? " checked" : ""}> โพสต์แล้ว
