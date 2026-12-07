@@ -12,7 +12,7 @@ main{width:min(1160px,calc(100% - 32px));margin:auto;padding:30px 0 66px}.home{f
 nav{display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);padding:16px 0 25px}nav a{border-radius:999px;padding:6px 12px;background:var(--pale);font-size:.9rem;font-weight:700;text-decoration:none}nav span{margin-left:3px;color:var(--sub)}section{scroll-margin-top:12px}section+section{margin-top:40px}h2{font-size:1.45rem;margin-bottom:12px}
 .book{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--paper);align-items:start}.book+.book{margin-top:14px}.art,.info,.panel{min-width:0}.art img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}.art-actions,.ebook-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}.art-actions button,.ebook-actions button{min-height:44px}.download{display:inline-flex;align-items:center;min-height:44px;padding:4px 6px;font-weight:700}.action-status{font-size:.82rem;color:var(--sub);flex-basis:100%}.doi{font-size:.84rem;overflow-wrap:anywhere}.info h3{font-size:clamp(1.1rem,2.4vw,1.45rem);line-height:1.3;margin:0 0 5px}.panel{margin-top:16px;padding:12px 14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow-wrap:anywhere}.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.panel p{margin-top:9px}.panel p:first-child{margin-top:8px}button{font:inherit;font-weight:700;font-size:.82rem;color:var(--accent);border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:6px 10px;cursor:pointer}button:hover{background:var(--pale)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 [hidden]{display:none!important}
-.posted-tools{margin:14px 0 18px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.posted-tools form,.posted-account{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.posted-tools form+form{margin-top:8px}.posted-tools input:not([type=checkbox]){font:inherit;min-width:0;width:min(250px,100%);padding:5px 8px;border:1px solid var(--line);border-radius:8px}.posted-check{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--accent);font-size:.9rem;font-weight:700;cursor:pointer}.posted-check:has(input:disabled){cursor:default}.posted-check input{width:1.2em;height:1.2em;accent-color:var(--accent)}.posted-tools [role=status]:not(:empty){margin-top:4px;color:var(--sub);font-size:.88rem}
+.posted-tools{margin:14px 0 18px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.posted-check{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--accent);font-size:.9rem;font-weight:700;cursor:pointer}.posted-check:has(input:disabled){cursor:default}.posted-check input{width:1.2em;height:1.2em;accent-color:var(--accent)}.posted-tools [role=status]:not(:empty){margin-top:4px;color:var(--sub);font-size:.88rem}
 @media(max-width:750px){.book{grid-template-columns:1fr;gap:16px;padding:14px}main{padding-top:20px}header{padding-top:24px}}
 </style>
 </head>
@@ -20,22 +20,9 @@ nav{display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);paddin
 <a class="home" href="../">← AI Newsroom</a>
 <header><p class="eyebrow">BOOK REVIEW ARCHIVE</p><h1>คลังหนังสือ / อีบุ๊ก</h1><p class="sub">รีวิวแยกตามหัวข้อ พร้อมภาพ แคปชัน และคอมเมนต์แรก · <span id="book-visible-count">28</span> รายการ</p></header>
 <div class="posted-tools" id="posted-tools" aria-label="จัดการสถานะโพสต์หนังสือ">
-  <p id="posted-help">ลงชื่อเข้าใช้เพื่อเปิดช่องติ๊ก “โพสต์แล้ว” และบันทึกสถานะของคุณ</p>
-  <div id="posted-sign-in" hidden>
-    <form id="posted-email-form">
-      <label for="posted-email">อีเมลบัญชีเดิม</label><input id="posted-email" type="email" autocomplete="email" maxlength="254" required>
-      <button type="submit">ขอลิงก์ลงชื่อเข้าใช้</button>
-    </form>
-    <form id="posted-code-form" hidden>
-      <label for="posted-code">รหัสจากอีเมล (ถ้าได้รับ)</label><input id="posted-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="12" required>
-      <button type="submit">ยืนยันรหัส</button>
-    </form>
-  </div>
-  <div class="posted-account" id="posted-account" hidden>
-    <label class="posted-check"><input id="posted-show" type="checkbox" disabled> แสดงรายการที่โพสต์แล้ว</label>
-    <button type="button" id="posted-retry" hidden>โหลดสถานะใหม่</button>
-    <button type="button" id="posted-logout">ออกจากบัญชี</button>
-  </div>
+  <p id="posted-help">ติ๊ก “โพสต์แล้ว” เพื่อซ่อนหนังสือ สถานะบันทึกแยกตามเบราว์เซอร์ ไม่ต้องลงชื่อเข้าใช้</p>
+  <label class="posted-check"><input id="posted-show" type="checkbox" disabled> แสดงรายการที่โพสต์แล้ว</label>
+  <button type="button" id="posted-retry" hidden>โหลดสถานะใหม่</button>
   <p id="posted-status" role="status"></p>
 </div>
 <nav aria-label="หมวดย่อย"><a href="#ai-machine-learning">AI &amp; Machine Learning <span data-book-group-count="ai-machine-learning">5</span></a><a href="#data-science-big-data">Data Science &amp; Big Data <span data-book-group-count="data-science-big-data">3</span></a><a href="#cybersecurity-cryptography">Cybersecurity &amp; การเข้ารหัส <span data-book-group-count="cybersecurity-cryptography">2</span></a><a href="#network-cloud-devops">Network, Cloud &amp; DevOps <span data-book-group-count="network-cloud-devops">5</span></a><a href="#systems-os-embedded-iot">Systems, OS &amp; Embedded/IoT <span data-book-group-count="systems-os-embedded-iot">5</span></a><a href="#algorithms-data-structures">Algorithms &amp; Data Structures <span data-book-group-count="algorithms-data-structures">3</span></a><a href="#blockchain-web3">Blockchain &amp; Web3 <span data-book-group-count="blockchain-web3">4</span></a><a href="#programming-software-engineering">Programming &amp; Software Engineering <span data-book-group-count="programming-software-engineering">1</span></a></nav>
@@ -431,21 +418,15 @@ document.addEventListener('click', async event => {
 });
 </script>
 <script src="../newsroom-public-config.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.js" integrity="sha384-sddcMIX7Ar6auuLM3TihDPYO6uOeMYsjtmZKfi8V83eeqdFWdnpAtk90odEwbXjhor" crossorigin="anonymous"></script>
 <script>
 (() => {
   'use strict';
   const config = window.NEWSROOM_PUBLIC_CONFIG;
   const get = id => document.getElementById(id);
   const help = get('posted-help');
-  const signedIn = get('posted-account');
-  const signIn = get('posted-sign-in');
-  const form = get('posted-email-form');
-  const otpForm = get('posted-code-form');
   const showPosted = get('posted-show');
   const status = get('posted-status');
   const retry = get('posted-retry');
-  const logout = get('posted-logout');
   const count = get('book-visible-count');
   const cards = Array.from(document.querySelectorAll('article.book'));
   const entries = cards.map(card => ({card, checkbox: card.querySelector('[data-book-posted]')}));
@@ -455,29 +436,34 @@ document.addEventListener('click', async event => {
   });
   const message = text => { status.textContent = text; };
   const liveUrl = 'https://andromeeda049.github.io/ai-newsroom/books/';
-  const isLive = new URL('.', location.href).href === liveUrl;
-  if (!isLive) { // Local previews must not sign in to or change production.
-    help.textContent = 'ตัวอย่างเท่านั้น · บันทึกสถานะได้บนเว็บไซต์จริงหลังลงชื่อเข้าใช้';
+  if (new URL('.', location.href).href !== liveUrl) {
+    help.textContent = 'ตัวอย่างเท่านั้น · บันทึกสถานะได้บนเว็บไซต์จริง';
     return;
   }
-  if (!config?.url || !config.anonKey || !window.supabase?.createClient) {
+  if (!config?.url || !config.anonKey) {
     message('ระบบบันทึกสถานะไม่พร้อมใช้งาน ลองโหลดหน้าใหม่');
     return;
   }
-  const db = window.supabase.createClient(config.url, config.anonKey, {
-    auth: { storageKey: 'book-preview-auth-v1', flowType: 'pkce' }
-  });
-  const table = 'book_preview_posted';
+  const endpoint = new URL('/rest/v1/book_preview_browser_posted', config.url);
   const posted = new Set();
   const pending = new Set();
-  let userId = null;
-  let epoch = 0;
+  const storageKey = 'book-preview-device-v1';
   let ready = false;
-  let otpEmail = '';
+  let device;
+  let deviceHash;
+  const hex = bytes => Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
   const visible = card => !ready || showPosted.checked || !posted.has(card.id);
 
+  function getOrCreateDevice() {
+    let value = localStorage.getItem(storageKey);
+    if (!/^[0-9a-f]{64}$/.test(value ?? '')) {
+      value = hex(crypto.getRandomValues(new Uint8Array(32)));
+      localStorage.setItem(storageKey, value);
+    }
+    return value;
+  }
+
   function render() {
-    help.hidden = Boolean(userId);
     for (const {card, checkbox} of entries) {
       checkbox.checked = ready && posted.has(card.id);
       checkbox.disabled = !ready || pending.has(card.id);
@@ -488,47 +474,55 @@ document.addEventListener('click', async event => {
       group.badge.textContent = n;
       group.section.hidden = group.link.hidden = n === 0;
     }
-    const visibleCount = cards.filter(visible).length;
-    count.textContent = visibleCount;
-    get('posted-empty').hidden = !(ready && cards.length && !visibleCount);
+    const n = cards.filter(visible).length;
+    count.textContent = n;
+    get('posted-empty').hidden = !(ready && cards.length && !n);
     showPosted.disabled = !ready;
   }
 
-  async function loadUser(nextUser, force = false) {
-    const id = nextUser?.id ?? null;
-    if (!force && id === userId) return;
-    const current = ++epoch;
-    if (id !== userId) showPosted.checked = false;
-    userId = id;
-    pending.clear();
-    posted.clear();
+  async function request(params, row) {
+    const url = new URL(endpoint);
+    url.search = new URLSearchParams(params);
+    const headers = {apikey: config.anonKey, 'x-client-info': `bp-browser/${device}`};
+    const options = {method: 'GET', headers, cache: 'no-store', credentials: 'omit',
+      redirect: 'error', signal: AbortSignal.timeout(12000)};
+    if (row) {
+      options.method = 'POST';
+      options.body = JSON.stringify(row);
+      headers['Content-Type'] = 'application/json';
+      headers.Prefer = 'resolution=merge-duplicates,return=minimal';
+    }
+    const response = await fetch(url, options);
+    if (!response.ok) throw new Error('Database request failed');
+    if (!row) return response.json();
+  }
+
+  async function load() {
     ready = false;
     retry.hidden = true;
-    signIn.hidden = Boolean(id);
-    signedIn.hidden = !id;
     render();
-    if (!id) return;
-    otpEmail = '';
-    form.reset();
-    otpForm.reset();
-    otpForm.hidden = true;
     message('กำลังโหลดสถานะจากฐานข้อมูล…');
+    try {
+      device = navigator.locks ? await navigator.locks.request(storageKey, getOrCreateDevice) : getOrCreateDevice();
+      deviceHash = hex(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(device))));
+    } catch {
+      retry.hidden = false;
+      message('เบราว์เซอร์ไม่อนุญาตให้เก็บข้อมูลเว็บไซต์ จึงบันทึกสถานะไม่ได้');
+      return;
+    }
     try {
       const ids = cards.map(card => card.id);
       const marked = new Set();
-      for (let i = 0; i < ids.length; i += 100) {
-        const {data, error} = await db.from(table).select('book_id')
-          .eq('user_id', id).eq('posted', true).in('book_id', ids.slice(i, i + 100));
-        if (current !== epoch) return;
-        if (error) throw error;
+      for (let i = 0; i < ids.length; i += 30) {
+        const data = await request({select: 'book_id', posted: 'eq.true', book_id: `in.(${ids.slice(i, i + 30).join(',')})`});
         for (const row of data) marked.add(row.book_id);
       }
+      posted.clear();
       for (const id of marked) posted.add(id);
       ready = true;
-      message('สถานะนี้แสดงเฉพาะบัญชีของคุณ');
+      message('');
       render();
     } catch {
-      if (current !== epoch) return;
       retry.hidden = false;
       message('โหลดสถานะไม่ได้ ยังไม่ได้ซ่อนหนังสือ');
     }
@@ -536,74 +530,28 @@ document.addEventListener('click', async event => {
 
   for (const {card, checkbox} of entries) {
     checkbox.addEventListener('change', async () => {
-      if (!ready || !userId || pending.has(card.id)) { render(); return; }
-      const current = epoch;
+      if (!ready || pending.has(card.id)) { render(); return; }
       const desired = checkbox.checked;
       pending.add(card.id);
       checkbox.disabled = true;
       message('กำลังบันทึกสถานะ…');
       try {
-        const {error} = await db.from(table).upsert({user_id: userId, book_id: card.id, posted: desired}, {onConflict: 'user_id,book_id'});
-        if (error) throw error;
-        if (current !== epoch) return;
+        await request({on_conflict: 'device_hash,book_id'}, {device_hash: deviceHash, book_id: card.id, posted: desired});
         if (desired) posted.add(card.id);
         else posted.delete(card.id);
         message(desired ? 'บันทึกว่าโพสต์แล้ว' : 'คืนรายการแล้ว');
         if (desired && !showPosted.checked) showPosted.focus({preventScroll: true});
       } catch {
-        if (current === epoch) message('บันทึกไม่ได้ สถานะไม่เปลี่ยน ลองอีกครั้งได้ครับ');
+        message('บันทึกไม่ได้ สถานะไม่เปลี่ยน ลองอีกครั้งได้ครับ');
       } finally {
-        if (current === epoch) { pending.delete(card.id); render(); }
+        pending.delete(card.id);
+        render();
       }
     });
   }
   showPosted.addEventListener('change', render);
-  retry.addEventListener('click', () => { if (userId) void loadUser({id: userId}, true); });
-
-  async function authenticate(event, action) {
-    event.preventDefault();
-    const submit = event.currentTarget.querySelector('button[type="submit"]');
-    if (submit.disabled || userId) return;
-    submit.disabled = true;
-    try { await action(); }
-    catch { if (!userId) message('ลงชื่อเข้าใช้ไม่ได้ ตรวจอีเมลหรือรหัส แล้วลองอีกครั้ง'); }
-    finally { submit.disabled = false; }
-  }
-  form.addEventListener('submit', event => authenticate(event, async () => {
-    const email = get('posted-email').value.trim();
-    const {error} = await db.auth.signInWithOtp({email, options: {shouldCreateUser: false, emailRedirectTo: liveUrl}});
-    if (error) throw error;
-    if (userId) return;
-    otpEmail = email;
-    otpForm.hidden = false;
-    message('เปิดลิงก์ในอีเมลจากเบราว์เซอร์ที่ขอ หรือกรอกรหัสหากได้รับรหัส');
-  }));
-  otpForm.addEventListener('submit', event => authenticate(event, async () => {
-    if (!otpEmail || get('posted-email').value.trim() !== otpEmail) throw new Error();
-    const {error} = await db.auth.verifyOtp({email: otpEmail, token: get('posted-code').value.trim(), type: 'email'});
-    get('posted-code').value = '';
-    if (error) throw error;
-  }));
-  logout.addEventListener('click', async () => {
-    logout.disabled = true;
-    try {
-      const {error} = await db.auth.signOut({scope: 'local'});
-      if (error) throw error;
-      await loadUser(null);
-      message('ออกจากบัญชีแล้ว');
-    } catch { message('ออกจากบัญชีไม่ได้ ลองอีกครั้งครับ'); }
-    finally { logout.disabled = false; }
-  });
-  signIn.hidden = false;
-  const callback = new URL(location.href);
-  const hasCallback = callback.searchParams.has('code') || callback.searchParams.has('error');
-  db.auth.onAuthStateChange((event, session) => {
-    // Supabase Auth callbacks run inside a lock; defer calls back into the client.
-    setTimeout(() => {
-      if (event === 'INITIAL_SESSION' && hasCallback && !session) message('ลิงก์ลงชื่อเข้าใช้ไม่สำเร็จ ลองขอลิงก์ใหม่จากเบราว์เซอร์นี้');
-      void loadUser(session?.user);
-    }, 0);
-  });
+  retry.addEventListener('click', load);
+  void load();
 })();
 
 </script>
