@@ -1,5 +1,115 @@
 [
   {
+    "id": "oreilly-9781098166298",
+    "doi": "",
+    "title": "AI Engineering",
+    "subcategory": "AI & Machine Learning",
+    "subcategoryId": "ai-machine-learning",
+    "hook": "ก่อนเลือกโมเดล\nรู้ก่อนว่าจะวัดผลอย่างไร",
+    "image": "images/oreilly-9781098166298.png",
+    "caption": "เหมาะกับนักพัฒนาที่กำลังเปลี่ยนต้นแบบ GenAI ให้เป็นแอปจริง หนังสือเล่มนี้วางการประเมินไว้คู่กับการออกแบบระบบ ตั้งแต่วิธีประเมินคำตอบไปจนถึงการประเมินแอปทั้งระบบ แล้วค่อยเชื่อมไปยัง Prompt Engineering, RAG, Fine-tuning และการปรับประสิทธิภาพตอนให้บริการ เหมาะกับคนที่ไม่ได้อยากได้แค่คำตอบว่าใช้โมเดลตัวไหนดี แต่อยากรู้ว่าจะตัดสินจากอะไร",
+    "firstComment": "https://www.amazon.com/s?k=AI+Engineering+Chip+Huyen\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098150952",
+    "doi": "",
+    "title": "Hands-On Large Language Models",
+    "subcategory": "AI & Machine Learning",
+    "subcategoryId": "ai-machine-learning",
+    "hook": "ข้อความเป็นเวกเตอร์\nแล้วเอาไปค้นหาอย่างไร",
+    "image": "images/oreilly-9781098150952.png",
+    "caption": "เหมาะกับคนที่ใช้ LLM ผ่านแชตมาบ้างแล้วและอยากเข้าใจว่าระบบทำอะไรกับข้อความ หนังสือพาไล่จากโทเคนและ Embedding ไปสู่การจัดหมวดหมู่ข้อความ การค้นหาตามความหมาย และ RAG ก่อนต่อยอดไปที่การปรับโมเดล จุดที่น่าอ่านคือการได้เห็นว่า Embedding ไม่ได้มีไว้แค่ค้นหาเอกสาร แต่ยังช่วยจัดกลุ่มข้อความตามหัวข้อได้ด้วย",
+    "firstComment": "https://www.amazon.com/s?k=Hands-On+Large+Language+Models+Jay+Alammar\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098167271",
+    "doi": "",
+    "title": "Learning LangChain",
+    "subcategory": "AI & Machine Learning",
+    "subcategoryId": "ai-machine-learning",
+    "hook": "แชตกับเอกสารทีม\nเริ่มจากจัดดัชนีข้อมูล",
+    "image": "images/oreilly-9781098167271.png",
+    "caption": "เหมาะกับนักพัฒนาที่อยากลองทำแชตบอตตอบจากเอกสารของตัวเอง เล่มนี้แยกให้เห็นขั้นตอนตั้งแต่จัดดัชนีข้อมูลด้วย RAG ไปจนถึงการสนทนากับข้อมูล แล้วค่อยเพิ่มหน่วยความจำด้วย LangGraph ช่วงท้ายยังมีการดีพลอย การทดสอบ และการติดตามผล เหมาะกับคนที่อยากเห็นงานหลังเดโม ไม่ใช่แค่ตอนที่แชตบอตตอบครั้งแรกได้",
+    "firstComment": "https://www.amazon.com/s?k=Learning+LangChain+Mayo+Oshin\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098154196",
+    "doi": "",
+    "title": "LLMOps",
+    "subcategory": "AI & Machine Learning",
+    "subcategoryId": "ai-machine-learning",
+    "hook": "หลังเปิดใช้แอป LLM\nต้องวัดและเฝ้าดูอะไร",
+    "image": "images/oreilly-9781098154196.png",
+    "caption": "เหมาะกับทีมที่กำลังรับช่วงจากคนทำต้นแบบมาดูแลแอป LLM ในงานจริง สารบัญครอบคลุมตั้งแต่การจัดการข้อมูลและการดีพลอยผ่าน API ไปจนถึงการประเมิน การเฝ้าระวัง ความเป็นส่วนตัว และการวางทรัพยากรเมื่อมีผู้ใช้มากขึ้น เหมาะกับการอ่านเพื่อวางแผนว่าใครในทีมต้องรับผิดชอบงานอะไรหลังเปิดบริการ",
+    "firstComment": "https://www.amazon.com/s?k=LLMOps+Abi+Aryan\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098134174",
+    "doi": "",
+    "title": "Generative Deep Learning, 2nd Edition",
+    "subcategory": "AI & Machine Learning",
+    "subcategoryId": "ai-machine-learning",
+    "hook": "Diffusion ต่างจาก GAN?\nมองผ่านโครงสร้างโมเดล",
+    "image": "images/oreilly-9781098134174.png",
+    "caption": "เหมาะกับคนที่รู้พื้นฐาน Deep Learning แล้วและอยากเข้าใจโมเดลสร้างข้อมูล ไม่ใช่แค่เรียกใช้เครื่องมือสร้างภาพ หนังสือจัดบทให้เทียบแนวทางอย่าง VAE, GAN, โมเดลแบบ Autoregressive และ Diffusion ได้เป็นเรื่อง ๆ และยังยกงานสร้างดนตรีกับโมเดลหลายสื่อเป็นทิศทางต่อยอด",
+    "firstComment": "https://www.amazon.com/s?k=Generative+Deep+Learning%2C+2nd+Edition+David+Foster\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098107956",
+    "doi": "",
+    "title": "Designing Machine Learning Systems",
+    "subcategory": "AI & Machine Learning",
+    "subcategoryId": "ai-machine-learning",
+    "hook": "โมเดลแม่นตอนทดลอง\nแล้วจะรู้ได้อย่างไรว่าเริ่มเสื่อม",
+    "image": "images/oreilly-9781098107956.png",
+    "caption": "เหมาะกับ Data Scientist และ ML Engineer ที่กำลังนำโมเดลออกจากโน้ตบุ๊กไปให้บริการจริง เล่มนี้วางเรื่องข้อมูลฝึก การประเมินออฟไลน์ และการเสิร์ฟโมเดลไว้ในภาพเดียวกัน จากนั้นจึงพาไปดูการเปลี่ยนแปลงของข้อมูล การเฝ้าระวัง และการเรียนรู้ต่อเนื่องหลังดีพลอย",
+    "firstComment": "https://www.amazon.com/s?k=Designing+Machine+Learning+Systems+Chip+Huyen\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098108298",
+    "doi": "",
+    "title": "Fundamentals of Data Engineering",
+    "subcategory": "Data Science & Big Data",
+    "subcategoryId": "data-science-big-data",
+    "hook": "ก่อนเลือกเครื่องมือ\nลองไล่เส้นทางของข้อมูล",
+    "image": "images/oreilly-9781098108298.png",
+    "caption": "เหมาะกับคนที่ย้ายจากงานวิเคราะห์ข้อมูลหรือพัฒนาซอฟต์แวร์มาทำ Data Engineering หนังสือเล่มนี้ชวนดูวงจรข้อมูลตั้งแต่ระบบต้นทาง การรับเข้า การจัดเก็บ และการแปลง ไปจนถึงการส่งต่อให้ทีมวิเคราะห์หรือทำ ML อ่านแล้วจะเห็นว่าแต่ละช่วงของระบบต้องตัดสินใจเรื่องอะไร ก่อนจะเริ่มเปรียบเทียบชื่อเครื่องมือ",
+    "firstComment": "https://www.amazon.com/s?k=Fundamentals+of+Data+Engineering+Joe+Reis\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098119058",
+    "doi": "",
+    "title": "Designing Data-Intensive Applications, 2nd Edition",
+    "subcategory": "Data Science & Big Data",
+    "subcategoryId": "data-science-big-data",
+    "hook": "เครื่องเดียวไม่พอ\nข้อมูลโตขึ้นต้องแลกอะไร",
+    "image": "images/oreilly-9781098119058.png",
+    "caption": "เหมาะกับ Backend Engineer และคนออกแบบระบบที่ต้องเลือกระหว่างความเร็ว ความพร้อมใช้งาน และความสอดคล้องของข้อมูล เล่มนี้ช่วยจัดกรอบการตัดสินใจ โดยไล่ตั้งแต่โจทย์ด้านความน่าเชื่อถือไปถึง Replication, Sharding และ Transactions จุดเด่นคือชวนมองผลของทางเลือกแต่ละแบบ ไม่ได้เริ่มจากคำตอบว่าต้องใช้ฐานข้อมูลตัวไหน",
+    "firstComment": "https://www.amazon.com/s?k=Designing+Data-Intensive+Applications%2C+2nd+Edition+Martin+Kleppmann\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781492086888",
+    "doi": "",
+    "title": "Software Architecture: The Hard Parts",
+    "subcategory": "Programming & Software Engineering",
+    "subcategoryId": "programming-software-engineering",
+    "hook": "แยกบริการแล้ว\nใครควรเป็นเจ้าของข้อมูล",
+    "image": "images/oreilly-9781492086888.png",
+    "caption": "เหมาะกับทีมที่กำลังตัดสินใจว่าจะแยกระบบเดิมออกเป็นบริการย่อยแค่ไหน หนังสือไม่ได้หยุดที่การแยกโค้ด แต่ลงถึงการแยกข้อมูล ขอบเขตของแต่ละบริการ และธุรกรรมที่ข้ามบริการ เหมาะกับการอ่านก่อนคุยกันว่าจะให้บริการไหนถือข้อมูลชุดใด และจะรับมือกับขั้นตอนที่ต้องทำร่วมกันอย่างไร",
+    "firstComment": "https://www.amazon.com/s?k=Software+Architecture%3A+The+Hard+Parts+Neal+Ford\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
+    "id": "oreilly-9781098110321",
+    "doi": "",
+    "title": "Learning TypeScript",
+    "subcategory": "Programming & Software Engineering",
+    "subcategoryId": "programming-software-engineering",
+    "hook": "เริ่มใช้ TypeScript\nจากชนิดข้อมูลที่ใช้จริง",
+    "image": "images/oreilly-9781098110321.png",
+    "caption": "เหมาะกับนักพัฒนา JavaScript ที่อยากเริ่ม TypeScript แบบไม่กระโดดไปหัวข้อขั้นสูงทันที เล่มนี้เริ่มจากระบบชนิดข้อมูล แล้วค่อยใช้กับค่าที่เป็นไปได้หลายแบบ ออบเจ็กต์ ฟังก์ชัน และอินเทอร์เฟซ ก่อนเก็บเรื่อง Generics กับการตั้งค่าโปรเจกต์ เหมาะกับคนที่อยากอ่านโค้ด TypeScript ของทีมให้เข้าใจก่อนเริ่มแก้เอง",
+    "firstComment": "https://www.amazon.com/s?k=Learning+TypeScript+Josh+Goldberg\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow"
+  },
+  {
     "id": "ai-machine-learning-f4fff4c91d06e9",
     "doi": "",
     "title": "2D Computer Vision: Principles, Algorithms and Applications",
