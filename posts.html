@@ -53,6 +53,11 @@
   .imgs figure.deco figcaption b{color:#ff8f5f}
   .imgs figure.deco .imgcredit{display:block;line-height:1.5;color:#efddd2;overflow-wrap:anywhere}
   .imgs figure.deco .imgcredit a{color:#ffbf99;text-underline-offset:2px}
+  .tc-source{text-align:center;padding:14px;color:var(--tx2);background:var(--card2);font-size:13px}
+  .tc-source p{margin:0 0 8px}
+  .tc-source a{color:#9ec4ff}
+  .tc-source button{padding:9px 12px;background:#273b58;color:#fff;border:1px solid #5d83b9;border-radius:7px;cursor:pointer;font:inherit}
+  .tc-source iframe{display:block;width:100%;max-width:550px;border:0;margin:10px auto 0;min-height:95px}
   .noimg{color:var(--tx3);font-size:13px;text-align:center;padding:24px}
   .post-controls{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 12px;background:#0a0c10}
   .sel{white-space:nowrap;background:rgba(13,15,19,.86);border:1px solid var(--line);
@@ -304,6 +309,42 @@ async function markPosted(el, i){
   setTimeout(() => location.reload(), 700);
 }
 
+const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164":["2130364055021883784","เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"],"AI-NEWS-007165":["2130362678866538771","วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"],"AI-NEWS-007166":["2130331848635031768","ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"],"AI-NEWS-007167":["2130320297647603967","ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"],"AI-NEWS-007168":["2130317762203410540","เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"],"AI-NEWS-006953":["2130271218787860617","ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"]});
+function tcSourceMedia(p){
+  const media = TC_SOURCE_MEDIA[p.cid];
+  if(!media || p.surl !== 'https://x.com/testingcatalog/status/' + media[0]) return '';
+  return `<div class="tc-source"><p>${esc(media[1])} · <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">TestingCatalog บน X</a></p>
+    <button type="button" data-tc-media="${media[0]}">แสดงภาพหรือวิดีโอจาก X</button><p style="margin:8px 0 0">สื่อฝังจากโพสต์ต้นฉบับ · ยังไม่ใช่ภาพปกตกแต่ง</p></div>`;
+}
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('button[data-tc-media]');
+  if(!b || !/^\d{19}$/.test(b.dataset.tcMedia)) return;
+  if(b.nextElementSibling?.classList.contains('tc-frame')) return;
+  const frame = document.createElement('iframe');
+  frame.className = 'tc-frame';
+  frame.title = 'ภาพหรือวิดีโอจากโพสต์ TestingCatalog บน X';
+  frame.referrerPolicy = 'no-referrer';
+  frame.setAttribute('allow','fullscreen');
+  frame.style.height = '780px';
+  frame.src = 'https://platform.twitter.com/embed/Tweet.html?theme=dark&dnt=true&conversation=none&id=' + encodeURIComponent(b.dataset.tcMedia);
+  b.after(frame);
+  b.hidden = true;
+});
+window.addEventListener('message', ev => {
+  if(ev.origin !== 'https://platform.twitter.com') return;
+  const frame = Array.from(document.querySelectorAll('iframe.tc-frame')).find(f => f.contentWindow === ev.source);
+  if(!frame) return;
+  let msg = ev.data;
+  if(typeof msg === 'string') { if(msg.length > 4096) return; try { msg = JSON.parse(msg); } catch { return; } }
+  const rpc = msg?.['twttr.embed'];
+  if(rpc?.method !== 'twttr.private.resize') return;
+  const size = rpc.params?.[0];
+  const id = new URL(frame.src).searchParams.get('id');
+  if(size?.data?.tweet_id !== id) return;
+  const height = size.height;
+  if(typeof height === 'number' && Number.isFinite(height)) frame.style.height = Math.ceil(Math.max(110, Math.min(1900, height + 2))) + 'px';
+});
+
 function build(){
   if(hidden.size){
     POSTS = POSTS.filter(p => !hidden.has(p.cid));
@@ -338,7 +379,7 @@ function build(){
               <img src="data:image/jpeg;base64,${p.d64}" alt="ภาพตกแต่ง 4:3 ของข่าว ${esc(p.cid)}" loading="lazy">
               ${p.cover_credit ? `<figcaption class="imgcredit"><b>เครดิตภาพ:</b> <a href="${esc(p.cover_credit.url)}" target="_blank" rel="noopener noreferrer">${esc(p.cover_credit.name)}</a>${p.cover_credit.context ? ' · ' + esc(p.cover_credit.context) : ''}${p.cover_credit.terms ? ` · <a href="${esc(p.cover_credit.terms)}" target="_blank" rel="noopener noreferrer">สิทธิ์และการดัดแปลง</a>` : ''}</figcaption>` : `<figcaption><b>รูปตกแต่ง 4:3</b><span>ป้าย AI NEWS + hook</span></figcaption>`}
             </figure>` : ''}
-            ${p.d64 ? '' : `<div class="noimg">${p.image_wait ? 'รอภาพจากแหล่งข่าว' : 'ไม่มีรูปในระบบ'}</div>`}
+            ${p.d64 ? '' : (tcSourceMedia(p) || `<div class="noimg">${p.image_wait ? 'รอภาพจากแหล่งข่าว' : 'ไม่มีรูปในระบบ'}</div>`)}
           </div>
           <div class="badges">
             <span class="b t">${esc(p.ntype)}</span>
