@@ -1,0 +1,5 @@
+Artwork excerpt: Taylor Finley / LLM UI Smells & How to Avoid Them
+Source: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+Permissions: ผู้เขียนอนุญาตให้นำต้นฉบับไปใช้ได้
+Evidence / licence: https://news.ycombinator.com/item?id=50789851
+Changes: Typeset an excerpt of the original headings and table as a static print capture; added Thai cover lines, colour gradient and source credit. This is source documentation, not an app screenshot.

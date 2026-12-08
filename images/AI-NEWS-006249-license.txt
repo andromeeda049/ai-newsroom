@@ -1,0 +1,7 @@
+Artwork excerpt: GitHub Docs / About GitHub Copilot Fusion
+Source: https://docs.github.com/en/copilot/concepts/models/copilot-fusion
+Permissions: CC BY 4.0
+Evidence / licence: https://creativecommons.org/licenses/by/4.0/
+Changes: Typeset an excerpt of the original headings and table as a static print capture; added Thai cover lines, colour gradient and source credit. This is source documentation, not an app screenshot.
+GitHub Docs source file: https://raw.githubusercontent.com/github/docs/main/content/copilot/concepts/models/copilot-fusion.md
+Repository license: https://raw.githubusercontent.com/github/docs/main/LICENSE
