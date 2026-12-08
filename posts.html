@@ -52,7 +52,8 @@
   .imgs figure.deco figcaption{background:#1c120c;color:#ffb08f}
   .imgs figure.deco figcaption b{color:#ff8f5f}
   .noimg{color:var(--tx3);font-size:13px;text-align:center;padding:24px}
-  .sel{position:absolute;top:10px;right:10px;background:rgba(13,15,19,.86);border:1px solid var(--line);
+  .post-controls{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 12px;background:#0a0c10}
+  .sel{white-space:nowrap;background:rgba(13,15,19,.86);border:1px solid var(--line);
     border-radius:10px;padding:7px 11px;display:flex;align-items:center;gap:7px;cursor:pointer;
     font-size:13px;font-weight:600;backdrop-filter:blur(8px);user-select:none}
   .sel input{width:17px;height:17px;accent-color:var(--ok);cursor:pointer;margin:0}
@@ -134,12 +135,7 @@
   @media(max-width:560px){
     h2{font-size:16.5px}
     .nav{top:calc(50% - 150px);width:40px;height:40px;font-size:21px}
-    .pub{display:inline-flex;align-items:center;gap:7px;cursor:pointer;user-select:none;
-    background:#12251a;border-color:#2c6b45;color:#8ef0b8}
-  .pub input{width:16px;height:16px;accent-color:#2fbf71;cursor:pointer;margin:0}
-  .pub.on{background:#1d3a28;border-color:#48c07f;color:#c6ffdd}
-  .pub.ro{background:#15181d;border-color:#2a2f38;color:#6b7480;cursor:not-allowed}
-  .acts{grid-template-columns:1fr}
+    .acts{grid-template-columns:1fr}
     .cap{max-height:260px}
   }
 </style>
@@ -325,6 +321,15 @@ function build(){
   host.innerHTML = POSTS.map((p, i) => `
     <section class="slide${i === 0 ? ' on' : ''}" data-i="${i}">
       <article data-content-id="${esc(p.cid)}" aria-label="โพสต์ ${i+1} จาก ${POSTS.length}: ${esc(p.head)}">
+        <div class="post-controls">
+          <label class="sel" title="เลือกข่าวนี้เพื่อโพสต์">
+            <input type="checkbox" class="pick" data-i="${i}" ${p.image_wait ? 'disabled' : ''} ${picked.has(i) ? 'checked' : ''}
+                   aria-label="เลือกข่าว ${esc(p.cid)}"> เลือก
+          </label>
+          <label class="sel pub${p.status === "PUBLISHED" ? " on" : ""}" title="ติ๊กเมื่อโพสต์ข่าวนี้แล้ว ข่าวจะหายจากรายการ">
+            <input type="checkbox" class="pubchk" data-i="${i}"${p.status === "PUBLISHED" ? " checked" : ""}> โพสต์แล้ว
+          </label>
+        </div>
         <div class="imgbox">
           <div class="imgs">
             ${p.d64 ? `<figure class="deco">
@@ -339,10 +344,6 @@ function build(){
             ${p.vs ? `<span class="b v">Viral ${esc(p.vs)}</span>` : ''}
             ${p.status === 'NEEDS_REVIEW' ? `<span class="b rv">ต้องตรวจ</span>` : ''}
           </div>
-          <label class="sel" title="เลือกข่าวนี้เพื่อโพสต์">
-            <input type="checkbox" class="pick" data-i="${i}" ${p.image_wait ? 'disabled' : ''} ${picked.has(i) ? 'checked' : ''}
-                   aria-label="เลือกข่าว ${esc(p.cid)}"> เลือก
-          </label>
         </div>
         <div class="body">
           <div class="cid"><span>${esc(p.cid)}</span><span>${esc(p.acc)} · ${esc(p.kb)} KB</span></div>
@@ -364,9 +365,6 @@ function build(){
               <button class="a g schedclr" data-cid="${esc(p.cid)}">ยกเลิก</button>
               ${p.sent ? '<span style="font-size:12px;opacity:.85">🕒 ' + esc(p.sent) + '</span>' : ''}
             </div>
-            <label class="a pub${p.status === "PUBLISHED" ? " on" : ""}" title="ติ๊กเมื่อโพสต์ข่าวนี้แล้ว ข่าวจะหายจากรายการ">
-              <input type="checkbox" class="pubchk" data-i="${i}"${p.status === "PUBLISHED" ? " checked" : ""}> โพสต์แล้ว
-            </label>
           </div>
         </div>
       </article>
