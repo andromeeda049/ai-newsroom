@@ -1,0 +1,9 @@
+AI-NEWS-007312 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://9to5mac.com/wp-content/uploads/sites/6/2026/12/AfterParty_Screenshot_Module_Captions.png
+หน้าเรื่อง: https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/
+เครดิต: ภาพหน้าจอ: AfterParty โดย LumaTouch ผ่าน 9to5Mac
+บริบทภาพ: ภาพหน้าจอแอป AfterParty โมดูล Captions จากบทความ 9to5Mac
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: e4eadc54292ab26b189769f7d1265a61b79bd0b41afddafd9aa52abbc8098867

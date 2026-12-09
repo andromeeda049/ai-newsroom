@@ -1,0 +1,9 @@
+AI-NEWS-007428 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://9to5mac.com/wp-content/uploads/sites/6/2026/11/ios-27-3-siri-recap-music-example.jpg?quality=82&strip=all
+หน้าเรื่อง: https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new/
+เครดิต: ภาพหน้าจอ: 9to5Mac
+บริบทภาพ: ภาพหน้าจอ Siri ระหว่างทดสอบ iOS 27.3 จากบทความ 9to5Mac
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 7965ac13c2c568ce835e521986ef7542d5db5f2e411c4f45d2b41d6f2b6371fe

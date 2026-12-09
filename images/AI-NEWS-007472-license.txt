@@ -1,0 +1,9 @@
+AI-NEWS-007472 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Nothing-Ear-Note-Press-Image.jpg?quality=90&strip=all
+หน้าเรื่อง: https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones
+เครดิต: ภาพ: Nothing ผ่าน The Verge
+บริบทภาพ: ภาพประชาสัมพันธ์ Nothing Ear (note) จากบทความ The Verge แสดงเคสอัดเสียงคู่กับแอป Essential
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 1dea69c99dc8aa12b29cc8b9dace769b090a93e8f74f029764765dbdf671274a

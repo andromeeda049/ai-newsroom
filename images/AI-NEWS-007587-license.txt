@@ -1,0 +1,9 @@
+AI-NEWS-007587 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://cdn.sanity.io/images/599r6htc/regionalized/94a257614468eb378d2a2dacc4e0c12da8bf4b0b-2560x1440.png?rect=0,172,2560,1097&w=1600
+หน้าเรื่อง: https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/
+เครดิต: ภาพประกอบ: Figma
+บริบทภาพ: ภาพประกอบจากบทความ Figma Blog เรื่อง PM OS ไม่ใช่ภาพหน้าจอของเครื่องมือ
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 6822b8699d37bf5fe9db53988e14ae4930d1c977144b3d7903c5bc0c5a8e07e5
