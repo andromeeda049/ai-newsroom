@@ -1,0 +1,8 @@
+AI-NEWS-005855 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Screenshot-2026-12-07-at-00.13.28.webp
+หน้าเรื่อง: https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/
+เครดิต: TestingCatalog
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 5ce808b95eca378070f0fa69ad4c5c1248abccfb34cac133586946ac588f00d8

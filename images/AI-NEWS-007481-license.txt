@@ -1,0 +1,8 @@
+AI-NEWS-007481 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9XS4cEMmEYve3q5-D_cmxvx-eaARiVuA2ASAxUGZdIMYSt9FdWxI34og0XlYGNJlDjiJ-i3fGPzAinhPESppm7qKyp5h_ejn-5VYvAGQvu4bGwofQIn_dVUn4p4zYu61YKw9-y8uas7iZGnV5huIa3LQIQ1jkwfgPWXgWPNCVKWw2XnVv3XL4mJwnvNU/s1600/Google%20Pics%20upgrades%20to%20Nano%20Banana%203%20with%20layer%20editing,%20one-click%20image%20tools,%20and%20visual%20inspiration%20-%207122.gif
+หน้าเรื่อง: http://workspaceupdates.googleblog.com/feeds/1126775149073708228/comments/default
+เครดิต: Google Workspace Updates
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 601cba8918073ecaf1900271d2c0905dd232f6d4d09afef5a9a9c1551f14cf88

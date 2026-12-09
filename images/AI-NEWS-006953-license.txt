@@ -1,0 +1,8 @@
+AI-NEWS-006953 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://pbs.twimg.com/media/HZA-KyAXYAA_cq4.jpg?name=large
+หน้าเรื่อง: https://x.com/testingcatalog/status/2130271218787860617
+เครดิต: TestingCatalog
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 32ca2b9e94f27ac04f009027b04ecdd301c70721c80521fe2ba6fa72c6ec1061

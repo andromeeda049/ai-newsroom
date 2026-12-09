@@ -1,0 +1,8 @@
+AI-NEWS-007238 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://opengraph.githubassets.com/1/anthropics/claude-code/releases/tag/v2.1.340
+หน้าเรื่อง: https://github.com/anthropics/claude-code/releases/tag/v2.1.340
+เครดิต: Claude Code Releases
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 92b87d4d19dc51bd9cc0d7ee1ad869a25443a44c396f38ae2cda17cbd53030a5

@@ -1,0 +1,8 @@
+AI-NEWS-007452 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=100&w=1200
+หน้าเรื่อง: https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
+เครดิต: The Verge AI
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 731afa4316b85144da0edbe233f624d5cd7e9d67e8be0cba4ff42025103559d0

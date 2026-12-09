@@ -1,0 +1,8 @@
+AI-NEWS-007464 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://eleven-public-cdn.elevenlabs.io/payloadcms/9raakpg3bod-memory-routines-blog-cover-landscape.webp
+หน้าเรื่อง: https://elevenlabs.io/blog/memory-and-routines
+เครดิต: ElevenLabs Blog
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: e785ece95261ba87c8f1173f76163230e2e2c09207aa845efe6378fca4a28b0e

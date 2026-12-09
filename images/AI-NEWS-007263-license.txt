@@ -1,0 +1,8 @@
+AI-NEWS-007263 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Google-Gemini-12-08-2026_09_58_PM.jpg
+หน้าเรื่อง: https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/
+เครดิต: TestingCatalog
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 84d20880487afa03d4bdecf3e0d1418842000dc6e8b68c3ca20c09c06cc83338

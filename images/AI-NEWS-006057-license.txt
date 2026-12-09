@@ -1,0 +1,8 @@
+AI-NEWS-006057 — ภาพปกประกอบข่าว AI Newsroom
+ภาพต้นฉบับ: https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/og-image.jpg
+หน้าเรื่อง: https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/
+เครดิต: TestingCatalog
+วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
+เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
+sha256: 7d4ba1471f9225610c11f27b46d1815145d15ee4062500f4d4176c46b45d3e7a
