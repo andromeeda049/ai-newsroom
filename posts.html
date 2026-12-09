@@ -395,8 +395,7 @@ function build(){
           <p class="lbl">แคปชันพร้อมโพสต์ (ก๊อปครั้งเดียวได้ทั้งพาดหัวและเนื้อหา)</p>
           <pre class="cap" id="cap${i}">${esc(p.cap)}</pre>
           ${p.notes ? `<div class="nt"><b>หมายเหตุภายใน</b> (ไม่ถูกคัดลอก) · ${esc(p.notes).replace(/\n/g, " · ")}</div>` : ""}
-          <p class="lbl">First comment</p>
-          <pre class="cmt" id="cmt${i}">${esc(p.fc)}</pre>
+          <pre class="cmt" id="cmt${i}" hidden>${esc(p.fc)}</pre>
           <div class="acts">
             <button class="a p full" data-copy="img" data-i="${i}">🖼️ คัดลอกรูปตกแต่ง 4:3</button>
             <button class="a g full" data-copy="save" data-i="${i}">💾 บันทึกรูปลงเครื่อง (Android)</button>
