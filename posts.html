@@ -57,7 +57,6 @@
   .tc-source p{margin:0 0 8px}
   .tc-source .tc-hook{white-space:pre-line;color:var(--tx);font-size:20px;line-height:1.4;font-weight:720;text-wrap:balance}
   .tc-source a{color:#9ec4ff}
-  .tc-source button{padding:9px 12px;background:#273b58;color:#fff;border:1px solid #5d83b9;border-radius:7px;cursor:pointer;font:inherit}
   .tc-source iframe{display:block;width:100%;max-width:550px;border:0;margin:10px auto 0;min-height:95px}
   .noimg{color:var(--tx3);font-size:13px;text-align:center;padding:24px}
   .post-controls{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 12px;background:#0a0c10}
@@ -315,22 +314,20 @@ function tcSourceMedia(p){
   const media = TC_SOURCE_MEDIA[p.cid];
   if(!media || p.surl !== 'https://x.com/testingcatalog/status/' + media[0]) return '';
   return `<div class="tc-source">${p.hook ? `<p class="tc-hook">${esc(p.hook)}</p>` : ''}<p>${esc(media[1])} · <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">TestingCatalog บน X</a></p>
-    <button type="button" data-tc-media="${media[0]}">แสดงภาพหรือวิดีโอจาก X</button><p style="margin:8px 0 0">สื่อฝังจากโพสต์ต้นฉบับ · ยังไม่ใช่ภาพปกตกแต่ง</p></div>`;
+    <div data-tc-media="${media[0]}"></div><p style="margin:8px 0 0">สื่อฝังจากโพสต์ต้นฉบับ · หากสื่อไม่แสดง <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">เปิดดูบน X</a></p></div>`;
 }
-document.addEventListener('click', ev => {
-  const b = ev.target.closest('button[data-tc-media]');
-  if(!b || !/^\d{19}$/.test(b.dataset.tcMedia)) return;
-  if(b.nextElementSibling?.classList.contains('tc-frame')) return;
+function mountVisibleTcMedia(){
+  const slot = document.querySelector('.slide.on [data-tc-media]');
+  if(!slot || !/^\d{19}$/.test(slot.dataset.tcMedia) || slot.firstChild) return;
   const frame = document.createElement('iframe');
   frame.className = 'tc-frame';
   frame.title = 'ภาพหรือวิดีโอจากโพสต์ TestingCatalog บน X';
   frame.referrerPolicy = 'no-referrer';
   frame.setAttribute('allow','fullscreen');
   frame.style.height = '780px';
-  frame.src = 'https://platform.twitter.com/embed/Tweet.html?theme=dark&dnt=true&conversation=none&id=' + encodeURIComponent(b.dataset.tcMedia);
-  b.after(frame);
-  b.hidden = true;
-});
+  frame.src = 'https://platform.twitter.com/embed/Tweet.html?theme=dark&dnt=true&conversation=none&id=' + encodeURIComponent(slot.dataset.tcMedia);
+  slot.appendChild(frame);
+}
 window.addEventListener('message', ev => {
   if(ev.origin !== 'https://platform.twitter.com') return;
   const frame = Array.from(document.querySelectorAll('iframe.tc-frame')).find(f => f.contentWindow === ev.source);
@@ -430,6 +427,7 @@ document.addEventListener('change', ev => {
 function show(i){
   idx = Math.max(0, Math.min(POSTS.length - 1, i));
   document.querySelectorAll('.slide').forEach(el => el.classList.toggle('on', +el.dataset.i === idx));
+  mountVisibleTcMedia();
   document.querySelectorAll('.dot').forEach(el => el.classList.toggle('on', +el.dataset.i === idx));
   $('cNow').textContent = idx + 1;
   $('bPrev').disabled = idx === 0;
