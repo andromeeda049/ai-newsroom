@@ -181,7 +181,7 @@
 <script>
 (async function(){
 let POSTS = [];
-try{ POSTS = await (await fetch("posts.json?v=9edd27db", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
+try{ POSTS = await (await fetch("posts.json?v=82834c48", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
 const HIDE_KEY = 'nr_posted_hidden';
 let hidden = new Set();
 hidden = new Set();
