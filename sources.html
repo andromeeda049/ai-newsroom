@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>แหล่งข่าว</title>
+<meta name="theme-color" content="#0d0f13">
+<style>
+:root{--bg:#0d0f13;--card:#171a21;--line:#2a313d;--tx:#e9edf4;--tx2:#8d97a6;--acc:#ff602c;--ok:#3ecf8e;--bad:#ef5b5b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;padding:18px 14px 80px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--tx2);font-size:13px;margin-bottom:14px}
+.add{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:16px;display:grid;gap:8px}
+input,select{background:#11141a;color:var(--tx);border:1px solid var(--line);border-radius:9px;padding:8px;font:inherit;font-size:14px;width:100%}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button{background:#25150e;color:var(--tx);border:1px solid var(--acc);border-radius:9px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer}
+button.g{border-color:var(--line);background:none;color:var(--tx2)}
+.item{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin-bottom:8px}
+.item.off{opacity:.5}
+.mid{flex:1;min-width:0}.nm{font-weight:600;font-size:15px}
+.u{color:var(--tx2);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st{font-size:11px}.st.ok{color:var(--ok)}.st.bad{color:var(--bad)}.st.w{color:#e5a93c}
+.tag{font-size:10px;border:1px solid var(--line);border-radius:6px;padding:1px 5px;color:var(--tx2);margin-left:6px}
+.sw{position:relative;width:44px;height:26px;flex:none}.sw input{opacity:0;width:100%;height:100%;position:absolute;margin:0;cursor:pointer;z-index:2}
+.sw i{position:absolute;inset:0;background:#333a46;border-radius:13px;transition:.15s}.sw i:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.15s}
+.sw input:checked+i{background:var(--acc)}.sw input:checked+i:after{left:21px}
+.toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);background:#222;padding:8px 14px;border-radius:12px;font-size:13px;display:none}
+nav{position:fixed;left:8px;bottom:8px;display:flex;gap:6px;font:13px sans-serif}
+nav a{background:#222;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none}
+</style></head><body><div class="wrap">
+<h1>📡 แหล่งข่าว</h1>
+<div class="sub" id="sub">กำลังโหลด…</div>
+<div class="add">
+  <b style="font-size:14px">เพิ่มแหล่งข่าว</b>
+  <input id="fUrl" placeholder="ลิงก์ RSS/Atom หรือบล็อก (https://...)  หรือ @บัญชี X">
+  <div class="r2"><input id="fName" placeholder="ชื่อแหล่ง (ไม่ใส่ก็ได้)">
+  <select id="fTier"><option value="1">ระดับ 1 (หลัก)</option><option value="2" selected>ระดับ 2</option><option value="3">ระดับ 3</option></select></div>
+  <button id="bAdd">+ เพิ่ม</button>
+  <div class="u" style="white-space:normal">ระบบจะตรวจว่าลิงก์ใช้ได้ตอนหาข่าวรอบถัดไป แล้วแสดงสถานะที่นี่</div>
+</div>
+<input id="q" placeholder="ค้นหา…" style="margin-bottom:10px">
+<div id="list"></div>
+</div>
+<nav><a href="./index.html">🏠 หน้าแรก</a><a href="./posts.html">โพสต์</a></nav>
+<div class="toast" id="toast"></div>
+<script>
+const API='https://urxxdvynlrwkfllmhkmt.supabase.co/rest/v1/newsroom_sources';
+const KEY='sb_publishable_zPpE7rWOznucJ4ZdOD8TZw_IDvdW4Wc';
+const H={apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let rows=[];
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
+async function load(){
+  const r=await fetch(API+'?select=*&deleted=eq.false&order=tier.asc,name.asc',{headers:H,cache:'no-store'});
+  rows=await r.json();render();
+}
+function stClass(s){if(!s)return'';return /^(ok|พบ)/i.test(s)?'ok':/ไม่|fail|error|ใช้ไม่ได้/i.test(s)?'bad':'w'}
+function render(){
+  const q=$('q').value.toLowerCase();
+  const on=rows.filter(x=>x.active).length;
+  $('sub').textContent=`ทั้งหมด ${rows.length} แหล่ง · เปิดอยู่ ${on} · ปิด ${rows.length-on}`;
+  $('list').innerHTML=rows.filter(x=>!q||(x.name+x.url+x.kind).toLowerCase().includes(q)).map(x=>`
+   <div class="item ${x.active?'':'off'}">
+    <label class="sw"><input type="checkbox" data-t="${esc(x.slug)}" ${x.active?'checked':''}><i></i></label>
+    <div class="mid"><div class="nm">${esc(x.name)}<span class="tag">${esc(x.kind)}</span><span class="tag">T${x.tier}</span></div>
+     <div class="u">${esc(x.url)}</div>
+     ${x.status?`<div class="st ${stClass(x.status)}">${esc(x.status)}</div>`:''}</div>
+    <button class="g" data-d="${esc(x.slug)}">ลบ</button>
+   </div>`).join('')||'<div class="sub">ไม่พบ</div>';
+}
+async function patch(slug,body){
+  const r=await fetch(API+'?slug=eq.'+encodeURIComponent(slug),{method:'PATCH',headers:H,body:JSON.stringify({...body,updated_at:new Date().toISOString()})});
+  if(!r.ok)throw new Error(await r.text());
+}
+$('list').addEventListener('change',async e=>{
+  const s=e.target.dataset.t;if(!s)return;
+  try{await patch(s,{active:e.target.checked});rows.find(x=>x.slug===s).active=e.target.checked;render();toast(e.target.checked?'เปิดแล้ว':'ปิดแล้ว')}
+  catch(err){toast('บันทึกไม่สำเร็จ');load()}
+});
+$('list').addEventListener('click',async e=>{
+  const s=e.target.dataset.d;if(!s)return;
+  const x=rows.find(r=>r.slug===s);if(!confirm('ลบ '+x.name+' ?'))return;
+  try{await patch(s,{deleted:true,active:false});rows=rows.filter(r=>r.slug!==s);render();toast('ลบแล้ว')}catch(err){toast('ลบไม่สำเร็จ')}
+});
+$('q').addEventListener('input',render);
+$('bAdd').addEventListener('click',async()=>{
+  let u=$('fUrl').value.trim();if(!u)return toast('ใส่ลิงก์ก่อน');
+  let kind='rss',name=$('fName').value.trim();
+  if(/^@?[A-Za-z0-9_]{1,15}$/.test(u)){u='https://x.com/'+u.replace('@','');kind='x_account'}
+  else if(/^https?:\/\/(x|twitter)\.com\//i.test(u))kind='x_account';
+  else if(!/^https?:\/\//i.test(u))return toast('ลิงก์ไม่ถูกต้อง');
+  if(!name){try{name=new URL(u).hostname.replace(/^www\./,'')+(kind==='x_account'?u.replace(/.*\.com/,''):'')}catch(e){name=u}}
+  const slug=name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+Math.random().toString(36).slice(2,5);
+  const r=await fetch(API,{method:'POST',headers:{...H,Prefer:'return=minimal'},body:JSON.stringify({slug,name,kind,url:u,tier:+$('fTier').value,status:'รอตรวจรอบหน้า'})});
+  if(!r.ok)return toast('เพิ่มไม่สำเร็จ');
+  $('fUrl').value='';$('fName').value='';toast('เพิ่มแล้ว');load();
+});
+load().catch(()=>$('sub').textContent='โหลดไม่สำเร็จ ลองรีเฟรช');
+</script></body></html>
