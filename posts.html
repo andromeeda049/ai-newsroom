@@ -55,6 +55,7 @@
   .imgs figure.deco .imgcredit a{color:#ffbf99;text-underline-offset:2px}
   .tc-source{text-align:center;padding:14px;color:var(--tx2);background:var(--card2);font-size:13px}
   .tc-source p{margin:0 0 8px}
+  .tc-source .tc-hook{white-space:pre-line;color:var(--tx);font-size:20px;line-height:1.4;font-weight:720;text-wrap:balance}
   .tc-source a{color:#9ec4ff}
   .tc-source button{padding:9px 12px;background:#273b58;color:#fff;border:1px solid #5d83b9;border-radius:7px;cursor:pointer;font:inherit}
   .tc-source iframe{display:block;width:100%;max-width:550px;border:0;margin:10px auto 0;min-height:95px}
@@ -309,11 +310,11 @@ async function markPosted(el, i){
   setTimeout(() => location.reload(), 700);
 }
 
-const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164":["2130364055021883784","เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"],"AI-NEWS-007165":["2130362678866538771","วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"],"AI-NEWS-007166":["2130331848635031768","ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"],"AI-NEWS-007167":["2130320297647603967","ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"],"AI-NEWS-007168":["2130317762203410540","เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"],"AI-NEWS-006953":["2130271218787860617","ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"]});
+const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164": ["2130364055021883784", "เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"], "AI-NEWS-007165": ["2130362678866538771", "วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"], "AI-NEWS-007166": ["2130331848635031768", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"], "AI-NEWS-007167": ["2130320297647603967", "ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"], "AI-NEWS-007168": ["2130317762203410540", "เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"], "AI-NEWS-006953": ["2130271218787860617", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"]});
 function tcSourceMedia(p){
   const media = TC_SOURCE_MEDIA[p.cid];
   if(!media || p.surl !== 'https://x.com/testingcatalog/status/' + media[0]) return '';
-  return `<div class="tc-source"><p>${esc(media[1])} · <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">TestingCatalog บน X</a></p>
+  return `<div class="tc-source">${p.hook ? `<p class="tc-hook">${esc(p.hook)}</p>` : ''}<p>${esc(media[1])} · <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">TestingCatalog บน X</a></p>
     <button type="button" data-tc-media="${media[0]}">แสดงภาพหรือวิดีโอจาก X</button><p style="margin:8px 0 0">สื่อฝังจากโพสต์ต้นฉบับ · ยังไม่ใช่ภาพปกตกแต่ง</p></div>`;
 }
 document.addEventListener('click', ev => {
@@ -630,5 +631,5 @@ if(btnUn){
   });
 }
 </script>
-<div style="position:fixed;left:8px;bottom:8px;z-index:9999;display:flex;gap:6px;font:13px sans-serif"><a href="./index.html" style="background:#222;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">🏠 หน้าแรก</a><a href="./posts.html" style="background:#FF602C;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">เนื้อหา</a><a href="./published.html" style="background:#1f7a46;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">โพสต์แล้ว</a><a href="./schedule.html" style="background:#FF602C;color:#fff;padding:6px 10px;border-radius:14px;text-decoration:none">🕒 ตั้งเวลาแล้ว</a></div></body>
+</body>
 </html>
