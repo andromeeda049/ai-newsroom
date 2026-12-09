@@ -1,0 +1,5 @@
+AI-NEWS-001580 — ภาพปกประกอบข่าว AI Newsroom
+หน้าเรื่อง: https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/
+เครดิต: GitHub Changelog
+วิธีใช้: ตกแต่งกราเดียนต์และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บอนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569

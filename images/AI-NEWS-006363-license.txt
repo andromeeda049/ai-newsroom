@@ -1,0 +1,5 @@
+AI-NEWS-006363 — ภาพปกประกอบข่าว AI Newsroom
+หน้าเรื่อง: https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html
+เครดิต: Google Workspace Updates
+วิธีใช้: ตกแต่งกราเดียนต์และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
+การอนุญาต: เจ้าของเว็บอนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
