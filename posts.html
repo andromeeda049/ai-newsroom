@@ -79,6 +79,9 @@
   .nt{background:#241a06;border:1px solid #5a4410;border-left:3px solid #d8a533;border-radius:9px;
       padding:9px 12px;margin:8px 0 2px;font-size:12.8px;line-height:1.6;color:#e8c97a}
   .nt b{color:#ffd97a}
+  .capHead{font-weight:700;font-size:15.5px;line-height:1.5;color:#eef2f8;margin:0 0 6px}
+  details.capFull{margin:0 0 12px}
+  details.capFull summary{font-size:12.5px;color:var(--tx3);cursor:pointer;margin-bottom:8px}
   .cap{white-space:pre-wrap;font-size:14.5px;line-height:1.72;color:#dbe2ec;
     background:#11141a;border:1px solid var(--line);border-radius:11px;padding:13px 14px;
     max-height:340px;overflow:auto;margin:0 0 12px}
@@ -393,7 +396,9 @@ function build(){
         <div class="body">
           <div class="cid"><span>${esc(p.cid)}</span><span>${esc(p.acc)} · ${esc(p.kb)} KB</span></div>
           <p class="lbl">แคปชันพร้อมโพสต์ (ก๊อปครั้งเดียวได้ทั้งพาดหัวและเนื้อหา)</p>
-          <pre class="cap" id="cap${i}">${esc(p.cap)}</pre>
+          <div class="capHead">${esc((p.cap || "").split("\n")[0])}</div>
+          <details class="capFull"><summary>ดูข้อความเต็ม</summary>
+          <pre class="cap" id="cap${i}">${esc(p.cap)}</pre></details>
           ${p.notes ? `<div class="nt"><b>หมายเหตุภายใน</b> (ไม่ถูกคัดลอก) · ${esc(p.notes).replace(/\n/g, " · ")}</div>` : ""}
           <pre class="cmt" id="cmt${i}" hidden>${esc(p.fc)}</pre>
           <div class="acts">
