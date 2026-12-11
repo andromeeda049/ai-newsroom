@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post Preview — 100 ข่าว</title>
+<title>Post Preview — 109 ข่าว</title>
 <style>
   :root{
     --bg:#0d0f13; --card:#171a21; --card2:#1d222b; --line:#2a313d;
@@ -155,7 +155,7 @@
   <div class="clipnote" id="clipnote"></div>
   <div class="top">
     <h1>Post Preview</h1>
-    <div class="counter"><b id="cNow">1</b> / <span id="cTot">100</span></div>
+    <div class="counter"><b id="cNow">1</b> / <span id="cTot">109</span></div>
   </div>
 
   <div class="stage">
@@ -184,7 +184,7 @@
 <script>
 (async function(){
 let POSTS = [];
-try{ POSTS = await (await fetch("posts.json?v=88ea9160", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
+try{ POSTS = await (await fetch("posts.json?v=5973019f", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
 const HIDE_KEY = 'nr_posted_hidden';
 let hidden = new Set();
 hidden = new Set();
