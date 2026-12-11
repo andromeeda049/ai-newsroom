@@ -146,6 +146,22 @@
       "text": "โมเดล Granite-Embedding-97M-Multilingual-R2 เปลี่ยนข้อความให้เป็น embedding คุณภาพสูงสำหรับกว่า 200 ภาษา ด้วยขนาดแค่ 97M พารามิเตอร์ สร้างบนอาร์คิเทกเจอร์ ModernBERT ตอนนี้มียอดดาวน์โหลดแล้ว 234,000 ครั้ง\n\nสิ่งที่น่าสนใจ\n\n• Multilingual Embedding รองรับกว่า 200 ภาษาในโมเดลเดียว\n• Architecture สร้างบน ModernBERT ร่วมกับ sentence-transformers ขนาด 97M พารามิเตอร์\n• Deployment Ready พร้อมใช้งานในฟอร์แมต ONNX, OpenVINO และ safetensors ตั้งแต่ cloud ถึง edge\n• Traction มียอดดาวน์โหลดแล้ว 234,000 ครั้ง และกดไลก์ 155 ครั้ง\n\nใช้ได้กับงาน semantic search, การจัดกลุ่มข้อมูล (clustering) และระบบแนะนำข้ามภาษา"
     },
     {
+      "id": "kiri",
+      "channel": "tom-doerr",
+      "variant": "D",
+      "project": "kiri",
+      "score": 80,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://github.com/libracoder/kiri",
+      "source_at": "11 Dec 2026 07:03",
+      "image": "kiri_cover.jpg",
+      "hook": "Docker Desktop หนัก\nลองตัวเบาเขียนด้วย Rust",
+      "verdict": "repo ดาวพุ่งและตรงสายเครื่องมือ/โอเพนซอร์ส",
+      "text": "Kiri คือตัวรัน container เบาๆ สำหรับ macOS, Windows และ Linux เขียนด้วย Rust\n\n• รัน Docker image เดิมได้ และใช้ได้กับ docker CLI, Compose และ buildx ที่ใช้อยู่\n• ทีมผู้พัฒนาบอกว่าเริ่มต้นเร็วและกินเครื่องน้อยตอนว่าง เป็นคำอ้างของทีมเอง ผมยังไม่ได้ลองรัน\n• มีหน้าต่างจัดการ container และลิงก์สาธารณะฟรีไว้แชร์สิ่งที่รันอยู่\n\nใครใช้ Docker Desktop แล้วรู้สึกเครื่องอืด ลองดูเป็นทางเลือกได้ ไลเซนส์ Apache-2.0\n\nที่มา : github.com/libracoder/kiri\n\n#Github #Chai_AI #kiri"
+    },
+    {
       "id": "unity-isometric-pixel-pipeline",
       "channel": "dextune",
       "variant": "B",
@@ -208,6 +224,22 @@
       "hook": "เปลี่ยนแผนที่ Minecraft\nให้เหมือนโมเดลกระดานโต๊ะ ซูม ลาก ปักหมุดจุดสำคัญได้เลย",
       "verdict": "ภาพแผนที่สไตล์โมเดลกระดานสวยและแชร์ต่อได้ทันที กลุ่มผู้เล่น Minecraft กว้างมากทำให้มีโอกาสไวรัลสูง",
       "text": "เกม Minecraft ปกติมี minimap วงกลมเล็ก ๆ มุมจอ แต่ถ้าอยากเห็นแผนที่ทั้งโลกแบบโมเดลกระดานโต๊ะ ตัวนี้ทำให้ได้\n\nDiorama คือ mod สำหรับ Minecraft ที่เพิ่มมินิแมปแบบเอียงมุมและแผนที่โลกแบบเต็มจอ ลากและซูมดูได้ พื้นที่ที่เคยสำรวจจะถูกจำไว้แยกตามแต่ละโลกและมิติ ส่วนพื้นที่ที่ยังไม่สำรวจจะถูกคลุมด้วยหมอกลอย\n\nสิ่งที่น่าสนใจ\n\n• Angled Minimap & World Map มินิแมปมุมเอียงบนจอเล่น และแผนที่โลกแบบเต็มจอที่ลากและซูมได้\n• Explored Memory จำพื้นที่ที่สำรวจแล้วแยกตามแต่ละโลกและมิติ ส่วนที่ยังไม่สำรวจอยู่ใต้หมอกลอย\n• Waypoints ปักหมุดตำแหน่งสถานที่ เตียง และจุดที่เคยตาย\n• Drawing Tools วาดเส้น พื้นที่ และโน้ตบนแผนที่ รวมถึงวัดระยะทางได้\n• Client-side Only รันที่ฝั่งผู้เล่นเอง ไม่ต้องติดตั้งบนเซิร์ฟเวอร์\n• Remote View โหมดเล่นคนเดียวเปิดดูแผนที่ผ่านเบราว์เซอร์บนจอ แท็บเล็ต หรือมือถืออีกเครื่องได้\n\nจุดเด่นคือแผนที่จำพื้นที่สำรวจแยกตามโลกและมิติ และดูผ่านอุปกรณ์อื่นได้โดยไม่ต้องติดตั้งฝั่งเซิร์ฟเวอร์\n\nเหมาะสำหรับคนเล่น Minecraft ที่สำรวจแผนที่กว้าง ๆ และอยากมีแผนที่แบบโมเดลกระดานไว้ดูภาพรวม"
+    },
+    {
+      "id": "minimax-code",
+      "channel": "tom-doerr",
+      "variant": "D",
+      "project": "minimax-code",
+      "score": 75,
+      "status": "draft",
+      "fb_url": "",
+      "posted_at": "",
+      "x_url": "https://github.com/MiniMax-AI/minimax-code",
+      "source_at": "11 Dec 2026 07:03",
+      "image": "minimax-code_cover.jpg",
+      "hook": "MiniMax ปล่อย agent เขียนโค้ด\nโอเพนซอร์ส มีทั้ง CLI และเดสก์ท็อป",
+      "verdict": "repo ดาวพุ่งและตรงสายเครื่องมือ/โอเพนซอร์ส",
+      "text": "MiniMax Code คือ agentic coding harness แบบโอเพนซอร์สจาก MiniMax ใช้เป็นเทอร์มินัล TUI, CLI แบบ headless หรือเรียกผ่าน SDK TypeScript และ Python ได้\n\n• มีเซิร์ฟเวอร์ ACP และตัวประสานงานหลายสายงานชื่อ Bunny (ยังเป็นพรีวิว)\n• ภาพที่ใช้เป็นหน้าแอปเดสก์ท็อปจากเอกสารของโปรเจกต์\n• เน้นลดต้นทุนโทเคนและลดภาระความสนใจของคน ตามที่ทีมผู้พัฒนาระบุเอง ผมยังไม่ได้ลองรัน\n\nเหมาะกับคนที่อยากได้ทางเลือกนอก Claude Code หรือ Codex ไลเซนส์ MIT\n\nที่มา : github.com/MiniMax-AI/minimax-code\n\n#Github #Chai_AI #minimax_code"
     },
     {
       "id": "anti-slop",
