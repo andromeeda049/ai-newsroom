@@ -184,7 +184,7 @@
 <script>
 (async function(){
 let POSTS = [];
-try{ POSTS = await (await fetch("posts.json?v=d5874962", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
+try{ POSTS = await (await fetch("posts.json?v=df4d8c4c", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
 const HIDE_KEY = 'nr_posted_hidden';
 let hidden = new Set();
 hidden = new Set();
@@ -384,6 +384,7 @@ function build(){
               <img src="./${p.img}" alt="ภาพตกแต่ง 4:3 ของข่าว ${esc(p.cid)}" loading="lazy">
               ${p.cover_credit ? `<figcaption class="imgcredit"><b>เครดิตภาพ:</b> <a href="${esc(p.cover_credit.url)}" target="_blank" rel="noopener noreferrer">${esc(p.cover_credit.name)}</a>${p.cover_credit.context ? ' · ' + esc(p.cover_credit.context) : ''}${p.cover_credit.terms ? ` · <a href="${esc(p.cover_credit.terms)}" target="_blank" rel="noopener noreferrer">สิทธิ์และการดัดแปลง</a>` : ''}</figcaption>` : `<figcaption><b>รูปตกแต่ง 4:3</b><span>ป้าย AI NEWS + hook</span></figcaption>`}
             </figure>` : ''}
+            ${p.img2 ? `<figure class="deco"><img src="./${p.img2}" alt="ตารางเทียบของข่าว ${esc(p.cid)}" loading="lazy"><figcaption class="imgcredit"><b>ภาพที่ 2:</b> ตารางเทียบรุ่นจาก Google ผ่าน Android Authority</figcaption></figure>` : ''}
             ${p.img ? tcSourceMedia(p, true) : (tcSourceMedia(p) || `<div class="noimg">${p.image_wait ? 'รอภาพจากแหล่งข่าว' : 'ไม่มีรูปในระบบ'}</div>`)}
           </div>
           <div class="badges">
