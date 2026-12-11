@@ -7,7 +7,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "ธุรกิจควรวัดอะไร\nเลือกตัวชี้วัดให้ตรงช่วง",
     "image": "images/data-science-big-data-3f2aecc6ce86c9.png",
-    "caption": "แดชบอร์ดมีหลายตัวเลข แต่ทีมอาจยังไม่รู้ว่าควรปรับอะไรเป็นอย่างแรก Lean Analytics เหมาะกับผู้ก่อตั้งและทีมผลิตภัณฑ์ที่อยากเลือกตัวชี้วัดให้ตรงกับโจทย์ตอนนี้ สารบัญชวนแยกกรอบการวัดผลตามโมเดลธุรกิจและช่วงเติบโต แล้วโฟกัสที่ตัวเลขหลักหนึ่งตัวแทนการตามทุกตัวพร้อมกัน",
+    "caption": "แดชบอร์ดเต็มไปด้วยตัวเลข แต่พอถามว่าทีมควรแก้อะไรก่อน กลับไม่มีใครตอบตรงกัน? Lean Analytics ชวนเริ่มจากคำถามทางธุรกิจ แล้วค่อยเลือกตัวเลขที่จะช่วยตัดสินใจ ไม่ใช่เริ่มจากตัวเลขที่หามาได้ง่ายที่สุด\n\n3 ประเด็นจากสารบัญ\n• เลือกตัวชี้วัดหลักหนึ่งตัวที่สำคัญกับโจทย์ตรงหน้า\n• แยกวิธีวัดผลตามโมเดลธุรกิจ เช่น ร้านค้าออนไลน์ SaaS และตลาดสองฝั่ง\n• ปรับสิ่งที่วัดตามช่วงเติบโต จากการเข้าใจลูกค้าไปจนถึงการสร้างรายได้และขยายธุรกิจ\n\nเหมาะกับผู้ก่อตั้งและทีมผลิตภัณฑ์ที่อยากตกลงกันให้ได้ว่า รอบนี้ควรวัดอะไรเพื่อใช้ตัดสินใจเรื่องไหน",
     "firstComment": "https://www.amazon.com/dp/1098168186?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1ydC91E5VKs_lZqEfc_dSMmu-FJBVg6cL/view"
@@ -21,7 +21,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "เจอข้อมูลไม่สะอาด\nเริ่มตรวจจากตรงไหน",
     "image": "images/data-science-big-data-f12b0803f2a34e.png",
-    "caption": "ก่อนเชื่อผลวิเคราะห์ ลองตรวจว่าโครงสร้างและค่าที่ได้รับตรงกับสิ่งที่คิดไว้หรือไม่ เล่มนี้เหมาะกับนักวิเคราะห์และคนดูแลข้อมูลที่เจอไฟล์หลายรูปแบบ สารบัญครอบคลุมการตรวจฟิลด์และค่า ตลอดจนการอ่านข้อมูลที่กระจายอยู่หลายไฟล์หรือจัดรูปแบบไว้ให้คนอ่านมากกว่าให้โปรแกรมอ่าน",
+    "caption": "เปิดไฟล์จะทำรายงาน แต่ข้อมูลกระจายอยู่หลายไฟล์ บางคอลัมน์ใช้ค่าคนละแบบ แถมภาษาไทยยังเพี้ยน จะเริ่มแก้ตรงไหนก่อน? Bad Data Handbook พาย้อนกลับมาดูสภาพข้อมูลจริง ก่อนปล่อยให้ผลวิเคราะห์ดูน่าเชื่อกว่าข้อมูลต้นทาง\n\n3 ประเด็นจากสารบัญ\n• ทำความเข้าใจโครงสร้างข้อมูล แล้วตรวจทั้งฟิลด์และค่าที่อยู่ในแต่ละฟิลด์\n• อ่านข้อมูลที่จัดไว้ให้คนดูหรือแยกกระจายอยู่หลายไฟล์\n• ตรวจการเข้ารหัสอักขระและปรับข้อความให้อยู่ในรูปแบบที่สม่ำเสมอ\n\nเหมาะกับนักวิเคราะห์และคนทำงานข้อมูลที่เสียเวลาไปกับการเตรียมไฟล์ และอยากไล่ตรวจอย่างเป็นลำดับก่อนคำนวณหรือทำกราฟ",
     "firstComment": "https://www.amazon.com/dp/1449321887?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1saE2kYmcnkgGS2EuaRqvar0mZ7ljPDf_/view"
@@ -35,7 +35,7 @@
     "subcategoryId": "cybersecurity-cryptography",
     "hook": "เขียนนโยบายเป็นโค้ด\nให้ระบบช่วยตรวจเงื่อนไข",
     "image": "images/cybersecurity-cryptography-994d4f4edc4799.png",
-    "caption": "เมื่อกติกาของทีมมีหลายข้อ การเก็บไว้ในเอกสารอย่างเดียวทำให้ตรวจทุกครั้งได้ยาก เล่มนี้เหมาะกับทีมแพลตฟอร์มและ DevOps ที่อยากรู้ว่า Policy as Code ต่างจากเอกสารนโยบายอย่างไร สารบัญพาไปรู้จักบทบาทของ JSON และ YAML รวมถึงการแยกกติกาป้องกันกับแผนรับมือเมื่อเกิดเหตุไม่คาดคิด",
+    "caption": "ถ้ากฎความปลอดภัยอยู่ในเอกสารอย่างเดียว ทีมจะรู้ได้อย่างไรว่าการตั้งค่าครั้งล่าสุดยังทำตามกฎ? Policy as Code อธิบายวิธีเปลี่ยนข้อกำหนดที่อ่านได้อย่างเดียวให้เป็นกติกาที่ระบบตรวจได้\n\n3 ประเด็นจากสารบัญ\n• แยกกฎที่ใช้ป้องกันสิ่งไม่พึงประสงค์ออกจากแผนรับมือเหตุไม่คาดคิด\n• พิจารณาเกณฑ์เลือกเครื่องมือและภาษาสำหรับเขียนนโยบาย\n• รู้จัก Open Policy Agent และบทบาทของภาษา Rego ในการกำหนดกฎ\n\nเหมาะกับทีม Platform, DevOps และ Security ที่อยากกำหนดจุดตรวจนโยบายให้ชัดและใช้เกณฑ์เดียวกันในงานคลาวด์",
     "firstComment": "https://www.amazon.com/dp/1098139186?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1keqoLSa8T7WeQKq9G50sV7oR2lIFY1r3/view"
@@ -49,7 +49,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "ดูแลแอปที่มีสถานะ\nด้วย Kubernetes Operator",
     "image": "images/network-cloud-devops-cd5f26348ce594.png",
-    "caption": "การรันแอปที่มีสถานะบน Kubernetes ไม่จบแค่สั่ง deploy เล่มนี้เหมาะกับ SRE และนักพัฒนาที่เข้าใจคลัสเตอร์เบื้องต้นแล้วและอยากรู้ว่า Operator ช่วยจัดการงานซ้ำได้อย่างไร สารบัญอธิบายทรัพยากรแบบกำหนดเองและใช้ etcd เป็นตัวอย่างให้เห็นบทบาทของ Operator ในการดูแลแอป",
+    "caption": "เว็บแบบไม่เก็บสถานะเริ่มใหม่ได้ไม่ยาก แต่เมื่อฐานข้อมูลเสียสมาชิกไปหนึ่งตัว ใครจะรู้ว่าควรทำอะไรต่อ? Kubernetes Operators ใช้โจทย์แบบนี้อธิบายว่าทำไมงานดูแลแอปที่มีสถานะจึงต้องอาศัยความรู้เฉพาะของแอป\n\n3 ประเด็นจากสารบัญ\n• เทียบงานแบบ stateless กับความยุ่งยากของงานแบบ stateful\n• ทำความเข้าใจว่า Operator ใช้ Custom Resources แสดงสถานะที่ต้องการอย่างไร\n• ดูกรณี etcd Operator ตั้งแต่ประกาศคลัสเตอร์ไปจนถึงการเพิ่มจำนวนสมาชิก\n\nเหมาะกับ SRE และทีม Platform ที่ใช้ Kubernetes อยู่แล้วและกำลังตัดสินใจว่างานดูแลระบบแบบไหนควรให้ Operator ช่วยทำ",
     "firstComment": "https://www.amazon.com/dp/1492048046?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1kQHnvVQ2hJ7X_rwGE0mK3i7Vd-1giVy6/view"
@@ -63,7 +63,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "ต่อคำสั่งให้เป็นงาน\nใช้ Pipe เชื่อมผลลัพธ์",
     "image": "images/systems-os-embedded-iot-08c35c212e6b7f.png",
-    "caption": "รู้จักคำสั่ง Linux ทีละตัวแล้ว แต่ยังไม่แน่ใจว่าจะต่อกันอย่างไร? เล่มนี้เหมาะกับคนที่เปิดเทอร์มินัลอยู่บ้างและอยากทำงานกับข้อความให้คล่องขึ้น สารบัญอธิบายอินพุต เอาต์พุต และ Pipe แล้วใช้คำสั่งอย่าง cut, grep, sort และ uniq ให้เห็นวิธีประกอบงานจากเครื่องมือเล็ก ๆ",
+    "caption": "เคยคัดผลจากเทอร์มินัลไปลงตาราง แค่เพื่อกรองบรรทัดหรือนับรายการซ้ำไหม? Efficient Linux at the Command Line ชวนมองคำสั่งสั้น ๆ เป็นงานย่อยที่ต่อกันได้ แทนการหาคำสั่งเดียวที่ทำทุกอย่าง\n\n3 ประเด็นจากสารบัญ\n• ต่อผลลัพธ์ของคำสั่งหนึ่งเข้ากับอีกคำสั่งผ่าน pipe\n• เลือกใช้ cut, grep, sort และ uniq ให้ตรงกับงานตัด กรอง เรียง และจัดการรายการซ้ำ\n• ใช้รูปแบบชื่อไฟล์และตัวแปรของ shell เพื่อลดการพิมพ์ซ้ำ\n\nเหมาะกับนักพัฒนาและคนดูแลระบบที่พอใช้ Linux ได้แล้ว และอยากจัดการข้อความหรือไฟล์จากเทอร์มินัลให้คล่องขึ้น",
     "firstComment": "https://www.amazon.com/dp/1098113403?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/13t4dR7hzP4_rCNrN5pkdVsV_SekLOKV8/view"
@@ -77,7 +77,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "เปิดหาคำสั่ง Linux\nให้ตรงกับงานตรงหน้า",
     "image": "images/systems-os-embedded-iot-6dc89187f3a911.png",
-    "caption": "Linux Pocket Guide ฉบับที่ 4 เหมาะกับผู้เริ่มใช้ Linux และคนที่อยากมีคู่มือเปิดดูระหว่างทำงาน สารบัญจัดคำสั่งตามงาน เช่น ดูคุณสมบัติไฟล์ ค้นหาไฟล์ และจัดการข้อความ จึงหยิบหัวข้อที่ต้องใช้ได้โดยไม่ต้องอ่านเรียงทั้งเล่ม",
+    "caption": "เข้าเครื่อง Linux แล้วต้องหาไฟล์หรือดูว่าโปรแกรมไหนกำลังรัน แต่จำไม่ได้ว่าควรเริ่มด้วยคำสั่งอะไร? Linux Pocket Guide ฉบับที่ 4 จัดคำสั่งตามงานที่ต้องทำ จึงหยิบเปิดได้แม้ไม่ได้อ่านจากหน้าแรก\n\n3 ประเด็นจากสารบัญ\n• เข้าใจโครงสร้างคำสั่ง ระบบไฟล์ และความต่างระหว่างผู้ใช้ทั่วไปกับ superuser\n• ค้นหา เปิดดู และเปรียบเทียบไฟล์จากบรรทัดคำสั่ง\n• ดูและควบคุมโปรเซส รวมถึงรู้จักการตั้งเวลาให้ระบบรันงาน\n\nเหมาะกับผู้เริ่มใช้ Linux และคนที่ใช้เป็นครั้งคราว แต่อยากมีคู่มือไว้เปิดหาให้ตรงกับงานตรงหน้า",
     "firstComment": "https://www.amazon.com/dp/1098157966?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1VjD88RPU-v_b6zyWxTjNg-OwjCTviDNG/view"
@@ -91,7 +91,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "แก้ข้อความทีละสตรีม\nเลือกใช้ sed หรือ awk",
     "image": "images/systems-os-embedded-iot-540cfc4dccec2a.png",
-    "caption": "ถ้าต้องจัดการข้อความซ้ำ ๆ ในไฟล์หลายชุด เล่มนี้เหมาะกับคนที่คุ้นคำสั่ง Unix และอยากเข้าใจว่า sed กับ awk ทำงานต่างกันอย่างไร สารบัญเริ่มจากตัวแก้ไขแบบสตรีมและภาษาประมวลผลข้อความ ก่อนลงรายละเอียดของแต่ละเครื่องมือ",
+    "caption": "ถ้าต้องแก้ข้อความรูปแบบเดิมทีละบรรทัดทุกครั้งที่มีไฟล์ใหม่ งานเล็กก็กลายเป็นงานประจำได้ sed & awk ฉบับที่ 2 พาแยกสองเครื่องมือที่คนมักจำสลับกัน: ตัวหนึ่งแก้ข้อความที่ไหลเข้ามา อีกตัวใช้รูปแบบเพื่อเลือกข้อมูลแล้วสั่งให้ทำงานได้\n\n3 ประเด็นจากสารบัญ\n• ใช้ sed กับคำสั่งแก้ข้อความง่าย ๆ และเก็บชุดคำสั่งไว้เป็นสคริปต์\n• ทำความเข้าใจวิธีเรียก awk และการใช้ awk ร่วมกับ sed\n• อ่านไวยากรณ์ regular expression เพื่อระบุว่าข้อความแบบใดเข้าข่าย\n\nเหมาะกับคนที่ใช้ Unix หรือ Linux และอยากเปลี่ยนงานจัดข้อความซ้ำ ๆ ให้เป็นคำสั่งที่นำกลับมาใช้ได้",
     "firstComment": "https://www.amazon.com/dp/1565922255?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/14FAfG0MFjB7JQZeBU9ZcJnAiMAS9drKd/view"
@@ -105,7 +105,7 @@
     "subcategoryId": "programming-software-engineering",
     "hook": "เริ่มเขียน Python\nจากตัวแปรสู่ฟังก์ชัน",
     "image": "images/programming-software-engineering-a9311162573352.png",
-    "caption": "Think Python ฉบับที่ 3 เหมาะกับคนเริ่มเขียนโค้ดที่อยากเข้าใจว่าบรรทัดหนึ่งทำงานอย่างไร ไม่ใช่แค่รันตามตัวอย่าง สารบัญไล่จากนิพจน์ ชนิดข้อมูล และตัวแปร ไปถึงการนิยามฟังก์ชัน ส่งพารามิเตอร์ และตรวจข้อผิดพลาด",
+    "caption": "ทำตามตัวอย่าง Python แล้วรันได้ แต่พอเจอข้อความผิดพลาดกลับไม่รู้จะเริ่มไล่จากตรงไหน? Think Python ฉบับที่ 3 ค่อย ๆ พาจากการอ่านนิพจน์สั้น ๆ ไปสู่การตามรอยว่าโปรแกรมเรียกฟังก์ชันอะไรและใช้ค่าไหนอยู่\n\n3 ประเด็นจากสารบัญ\n• แยกนิพจน์ ค่า และชนิดข้อมูล เพื่ออ่านโค้ดทีละส่วนได้\n• ใช้ตัวแปร พารามิเตอร์ และอาร์กิวเมนต์ โดยเข้าใจว่าตัวแปรในฟังก์ชันอยู่ตรงไหน\n• ใช้แผนภาพสแตกและข้อความ traceback ช่วยตามหาจุดที่ผิด\n\nเหมาะกับมือใหม่และคนที่เคยเรียนจากคลิปหรือทำตามโค้ดตัวอย่าง แต่อยากเริ่มเขียนฟังก์ชันและแก้ข้อผิดพลาดด้วยตัวเอง",
     "firstComment": "https://www.amazon.com/dp/1098155432?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Fhkg4qprfBmbZYg-YcnLP9aNMo-9heAq/view"
@@ -119,7 +119,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "ก่อนเทรนโมเดล\nตั้งโจทย์ให้ตอบงานจริง",
     "image": "images/ai-machine-learning-a556f90ed6f37b.png",
-    "caption": "เหมาะกับนักพัฒนาหรือนักวิเคราะห์ที่กำลังเริ่มสร้างผลิตภัณฑ์ด้วย Machine Learning แต่ยังไม่ควรรีบเลือกโมเดล สารบัญเริ่มที่การประเมินความเป็นไปได้และการตั้งโจทย์ ML ให้ชัด เพื่อให้รู้ว่าอะไรควรแก้ด้วยโมเดล และจะคุยกับทีมเรื่องขอบเขตงานอย่างไร",
+    "caption": "โมเดลทำคะแนนดีขึ้น แต่ผู้ใช้ยังไม่ได้ประโยชน์เพิ่ม แบบนี้ควรปรับโมเดลต่อหรือกลับไปดูโจทย์? Building Machine Learning Powered Applications ใช้ตัวอย่างเครื่องมือช่วยแก้ไขข้อความเชื่อมการตัดสินใจเรื่องผลิตภัณฑ์เข้ากับการทำต้นแบบ ML\n\n3 ประเด็นจากสารบัญ\n• ประเมินก่อนว่าส่วนไหนของโจทย์ควรใช้ ML และส่วนไหนวิธีง่ายกว่าก็พอ\n• วัดความสำเร็จทั้งฝั่งธุรกิจและฝั่งโมเดล โดยไม่ลืมความเร็วและการเปลี่ยนแปลงของข้อมูล\n• เริ่มด้วยโมเดลและขั้นตอนประมวลผลที่เรียบง่าย เพื่อทดสอบแนวคิดก่อนเพิ่มความซับซ้อน\n\nเหมาะกับนักพัฒนาและทีมผลิตภัณฑ์ที่กำลังทำแอป ML ตัวแรกและอยากรู้ว่าควรพิสูจน์อะไรเป็นอย่างแรก",
     "firstComment": "https://www.amazon.com/dp/149204511X?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/13ZsuEIL5W6VOtW1ny05GKIFOc5XlV6r6/view"
@@ -133,7 +133,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "เรียนรู้จากข้อมูลชีวภาพ\nผ่านตัวอย่างโมเดลจริง",
     "image": "images/ai-machine-learning-63799fe80b648f.png",
-    "caption": "เหมาะกับคนสายข้อมูลที่อยากเห็นว่า Deep Learning ถูกใช้กับโจทย์วิทยาศาสตร์ชีวภาพอย่างไร สารบัญเชื่อมพื้นฐานการฝึกและตรวจสอบโมเดลเข้ากับตัวอย่างชุดข้อมูล DeepChem และการแทนข้อมูลโมเลกุล โดยไม่ต้องเริ่มจากการอ่านงานวิจัยต้นฉบับเองทั้งหมด",
+    "caption": "สนใจนำ deep learning มาใช้กับข้อมูลวิทยาศาสตร์ แต่ศัพท์เรื่องโครงข่ายประสาทและการประเมินโมเดลมาพร้อมกันจนไม่รู้จะเริ่มตรงไหน? Deep Learning for the Life Sciences วางพื้นฐานให้เห็นทั้งตัวโมเดล วิธีตรวจผล และตัวอย่างที่ตามได้อย่างการจำแนกตัวเลขเขียนมือ\n\n3 ประเด็นจากสารบัญ\n• เริ่มจากโมเดลเชิงเส้นและทำความรู้จักโครงข่ายประสาทหลายชั้น\n• แยกการฝึกโมเดลออกจากการตรวจผล และเข้าใจบทบาทของ regularization\n• ดูการใช้โครงข่ายแบบคอนโวลูชันกับชุดภาพตัวเลขเขียนมือ MNIST\n\nเหมาะกับคนสายวิทยาศาสตร์ข้อมูลหรือวิทยาศาสตร์ชีวภาพที่อยากวางพื้นฐานให้พออ่านงาน deep learning และตั้งคำถามกับผลโมเดลได้ดีขึ้น",
     "firstComment": "https://www.amazon.com/dp/1492039837?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1cz3uiPnmMCx5o9LqcB6qVJUpTNhvtH2q/view"
@@ -147,7 +147,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "ทำซ้ำงาน ML ได้\nเริ่มจากเลือกแพตเทิร์น",
     "image": "images/ai-machine-learning-3f83200a93acd3.png",
-    "caption": "เมื่อทีม ML เจอปัญหาคล้ายเดิมทุกโครงการ การมีชื่อเรียกและทางเลือกที่ใช้ร่วมกันช่วยให้คุยกันง่ายขึ้น เล่มนี้เหมาะกับทีมที่มีพื้นฐาน ML และอยากเปรียบเทียบวิธีรับมือคุณภาพข้อมูล การทำซ้ำผล และ Data Drift สารบัญยังยกแพตเทิร์นการแทนข้อมูล เช่น Embedding มาให้พิจารณาข้อแลกเปลี่ยน",
+    "caption": "ย้ายไปทำโปรเจกต์ ML ใหม่ แต่ยังเจอคำถามเดิมว่าจะเข้ารหัสข้อมูลแบบไหนดี หรือทำอย่างไรให้ผลรันซ้ำได้? Machine Learning Design Patterns จัดปัญหาที่เจอบ่อยให้เห็นเป็นรูปแบบ พร้อมบอกว่าแต่ละทางมีข้อแลกเปลี่ยนอะไร\n\n3 ประเด็นจากสารบัญ\n• มองคุณภาพข้อมูล การทำซ้ำ และข้อมูลที่เปลี่ยนไปเป็นโจทย์ออกแบบตั้งแต่ต้น\n• รู้จัก hashed feature และ embeddings เป็นทางเลือกในการแทนข้อมูล\n• ดู feature cross เพื่อเข้าใจว่าการพิจารณาหลายฟีเจอร์ร่วมกันต่างจากการดูทีละตัวอย่างไร\n\nเหมาะกับนักวิทยาศาสตร์ข้อมูลและวิศวกร ML ที่เคยทำโมเดลมาแล้ว และต้องการเหตุผลประกอบเวลาเลือกวิธีแทนข้อมูลหรือออกแบบขั้นตอนทำงาน",
     "firstComment": "https://www.amazon.com/dp/1098115783?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Vk2Lm4awWK9czTDpy8W-RRgK1_06oEzp/view"
@@ -161,7 +161,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "จากคอนเทนเนอร์\nสู่การดูแลแอปบนคลัสเตอร์",
     "image": "images/network-cloud-devops-7b07bd74721250.png",
-    "caption": "เหมาะกับนักพัฒนาและคนดูแลระบบที่รู้จักคอนเทนเนอร์แล้ว แต่อยากเข้าใจว่ามันเชื่อมกับ DevOps และ Kubernetes อย่างไร สารบัญของฉบับที่ 2 ไล่จากวงจรฟีดแบ็กของทีมไปถึงการใส่ซอฟต์แวร์ลงคอนเทนเนอร์และเหตุผลที่ต้องมีระบบจัดการหลายคอนเทนเนอร์",
+    "caption": "แอปอยู่ในคอนเทนเนอร์แล้ว แต่จากเครื่องเราไปถึงระบบที่ทีมดูแลร่วมกันยังมีขั้นตอนอะไรอีก? Cloud Native DevOps with Kubernetes ฉบับที่ 2 เชื่อมเหตุผลที่ทีมทำ DevOps เข้ากับงานจริงอย่างสร้างอิมเมจ เก็บอิมเมจ และเริ่มทำความรู้จัก Kubernetes\n\n3 ประเด็นจากสารบัญ\n• มอง DevOps ผ่านการทำให้ทีมรู้ผลจากการเปลี่ยนแปลงได้เร็วขึ้น\n• อ่าน Dockerfile สร้างอิมเมจ และทำความเข้าใจบทบาทของ registry\n• แยกหน้าที่ของคอนเทนเนอร์ออกจากหน้าที่ของ Kubernetes ในการจัดการคอนเทนเนอร์\n\nเหมาะกับนักพัฒนาและคนดูแลระบบที่เริ่มใช้คอนเทนเนอร์ และอยากเข้าใจว่าแต่ละชิ้นเชื่อมกันอย่างไรก่อนรับผิดชอบงานบนคลัสเตอร์",
     "firstComment": "https://www.amazon.com/dp/1098116828?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1TtrTI4B5rGAkChBMjkZzML53DJmbz7PY/view"
@@ -175,7 +175,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "สร้างระบบซ้ำได้\nเมื่อโครงสร้างอยู่ในโค้ด",
     "image": "images/network-cloud-devops-679494208b4343.png",
-    "caption": "เหมาะกับทีม Cloud และ Platform ที่อยากเลิกพึ่งขั้นตอนปรับระบบด้วยมือ สารบัญของฉบับที่ 2 วางหลักให้กำหนดโครงสร้างพื้นฐานเป็นโค้ด ทดสอบการเปลี่ยนแปลงต่อเนื่อง และออกแบบโดยยอมรับว่าระบบล้มเหลวได้ จุดน่าอ่านคือการมอง IaC เป็นวิธีทำงานของทีม ไม่ใช่ชื่อเครื่องมือ",
+    "caption": "ระบบสองชุดเริ่มจากแบบเดียวกัน แต่ผ่านการแก้ด้วยมือไม่กี่รอบกลับไม่เหมือนเดิมแล้ว จะสร้างระบบเดิมขึ้นใหม่ให้ได้อย่างไร? Infrastructure as Code ฉบับที่ 2 มอง IaC เป็นวิธีจัดการการเปลี่ยนแปลงของทีม ไม่ใช่แค่การเปลี่ยนจากคลิกหน้าจอมาเขียนไฟล์\n\n3 ประเด็นจากสารบัญ\n• กำหนดโครงสร้างพื้นฐานเป็นโค้ดและเก็บไว้ในระบบควบคุมเวอร์ชัน\n• ทดสอบและส่งมอบงานที่เปลี่ยนอย่างต่อเนื่อง\n• ออกแบบให้สร้างซ้ำได้ ลดความต่างระหว่างระบบและการตั้งค่าที่ค่อย ๆ เบี่ยงจากแบบเดิม\n\nเหมาะกับทีม Cloud และ Platform ที่อยากลดการพึ่งพาคนจำขั้นตอน และทำให้การปรับระบบตรวจสอบย้อนหลังและทำซ้ำได้",
     "firstComment": "https://www.amazon.com/dp/1098114671?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/13l_xZUEpUDn1gNnm-EhVwSlxbNx78s8A/view"
@@ -189,7 +189,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "เอาโมเดลไปใช้งาน\nใครต้องรับช่วงต่อ",
     "image": "images/ai-machine-learning-89a7c6d04dbe86.png",
-    "caption": "เหมาะกับหัวหน้าทีมและคนทำงานข้อมูลที่กำลังพาโมเดลจากงานทดลองไปใช้จริง สารบัญของ Introducing MLOps อธิบายว่าแต่ละบทบาท ตั้งแต่นักวิทยาศาสตร์ข้อมูลถึงวิศวกรซอฟต์แวร์กับ DevOps รับผิดชอบอะไร พร้อมหัวข้อประเมินและลดความเสี่ยงเมื่อระบบเริ่มมีผู้ใช้งาน",
+    "caption": "ตอนทดลองทุกคนรู้ว่าใครฝึกโมเดล แต่พอขึ้นระบบจริงแล้วข้อมูลเริ่มเปลี่ยน ใครต้องเห็นสัญญาณก่อนและใครต้องลงมือ? Introducing MLOps ชวนวางทั้งคน กระบวนการ และจุดเฝ้าดูให้ชัด ไม่ใช่แค่หาวิธีส่งโมเดลขึ้นเซิร์ฟเวอร์\n\n3 ประเด็นจากสารบัญ\n• ประเมินและลดความเสี่ยงด้วยแนวคิด MLOps และ Responsible AI\n• แยกบทบาทของนักวิทยาศาสตร์ข้อมูล วิศวกรข้อมูล นักพัฒนาซอฟต์แวร์ และ DevOps\n• วางการเฝ้าดูหลังนำไปใช้จริง โดยพิจารณาทั้งผลลัพธ์อ้างอิงและข้อมูลขาเข้าที่เปลี่ยนไป\n\nเหมาะกับหัวหน้าทีมและทีม ML ที่กำลังพาโมเดลออกจากงานทดลอง และอยากตกลงกันล่วงหน้าว่าใครดูอะไรเมื่อระบบเริ่มใช้งาน",
     "firstComment": "https://www.amazon.com/dp/1492083291?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1clCrg_hvTyOJvYpBM7mcBNh7Av4M7wC_/view"
@@ -203,7 +203,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "งานข้อความเลือกโมเดลยังไง\nเริ่มจากชนิดของโจทย์",
     "image": "images/ai-machine-learning-3cf88b2a2a5f74.png",
-    "caption": "เหมาะกับนักพัฒนาที่มีพื้นฐาน Python และอยากเริ่มทำ NLP ด้วย Transformers ผ่าน Hugging Face สารบัญชวนแยกงาน เช่น จำแนกข้อความ ดึงชื่อเฉพาะ ถามตอบ และสรุปเรื่อง ก่อนลงรายละเอียดของชุดข้อมูลและ Transfer Learning ช่วยให้เริ่มจากโจทย์ที่ต้องแก้ ไม่ใช่จากชื่อโมเดล",
+    "caption": "อยากใช้ Transformers กับข้อความ แต่ยังไม่แน่ใจว่างานของเราคือจัดหมวด ดึงชื่อเฉพาะ หรือสรุปเนื้อหา? Natural Language Processing with Transformers พาเลือกจากชนิดงานก่อน แล้วค่อยตามไปดูว่าโมเดลและเครื่องมือ Hugging Face เข้ามาช่วยตรงไหน\n\n3 ประเด็นจากสารบัญ\n• ทำความรู้จัก attention และ transfer learning ในบริบทของงานภาษา\n• แยกงานจำแนกข้อความ ดึงชื่อเฉพาะ ถามตอบ และสรุปข้อความตามผลที่ต้องการ\n• สำรวจการกระจายคลาสในชุดข้อมูล และดูความต่างของการแบ่งข้อความเป็นโทเคนระดับอักขระ คำ และส่วนย่อยของคำ\n\nเหมาะกับนักพัฒนาที่มีพื้นฐาน Python และอยากเริ่มทำ NLP โดยเลือกโจทย์และเตรียมข้อมูลให้ตรงงานก่อนเลือกโมเดล",
     "firstComment": "https://books.google.com/books?id=7hhyzgEACAAJ\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/15_jGac_FRHWTyjZ86pG47mJ7jKDo6sta/view"
@@ -217,7 +217,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "บริการคุยกันด้วยอีเวนต์\nจะแบ่งขอบเขตตรงไหน",
     "image": "images/data-science-big-data-28b5448657e90d.png",
-    "caption": "เหมาะกับทีมที่กำลังออกแบบระบบหลายบริการและต้องตัดสินใจว่าข้อมูลควรไหลข้ามทีมอย่างไร สารบัญพาไปตั้งแต่ขอบเขตของโดเมนจนถึงโครงสร้างการสื่อสารของธุรกิจและระบบ เพื่อให้พิจารณาว่าการแบ่งบริการและการส่งอีเวนต์ควรสะท้อนโจทย์ธุรกิจอย่างไร",
+    "caption": "แยกระบบเป็นหลายบริการแล้ว แต่พอแก้เรื่องเดียวกลับต้องนัด deploy พร้อมกันทั้งทีม? Building Event-Driven Microservices ชวนทบทวนทั้งเส้นแบ่งบริการและวิธีส่งข้อมูลข้ามทีม\n\n3 ประเด็นจากสารบัญ\n• ใช้ Bounded Context แบ่งขอบเขตของบริการให้สอดคล้องกับงานธุรกิจ\n• แยก event ตามชนิดข้อมูล และกำหนด schema ให้ผู้ส่งกับผู้รับเข้าใจตรงกัน\n• ใช้ event broker ให้บริการอ่านเหตุการณ์ย้อนหลังจากบันทึกที่ไม่แก้ทับ\n\nเหมาะกับทีม backend และสถาปนิกซอฟต์แวร์ที่กำลังออกแบบบริการใหม่ หรืออยากลดการผูกกันของระบบเดิมโดยเริ่มจากเหตุการณ์ทางธุรกิจหนึ่งเรื่อง",
     "firstComment": "https://www.amazon.com/dp/1492057894?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1V14vnEpFQ6xADCbMIoTZ5CxNOASVJZJj/view"
@@ -231,7 +231,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "เห็นความสัมพันธ์ในข้อมูล\nเมื่อมองเป็นกราฟ",
     "image": "images/data-science-big-data-0993f32aebac91.png",
-    "caption": "เหมาะกับคนทำข้อมูลที่อยากวิเคราะห์ความเชื่อมโยงระหว่างคน สินค้า หรือรายการ ไม่ใช่ดูแต่ตารางแยกกัน สารบัญเริ่มที่ชนิดของกราฟและกรณีใช้งาน เช่น ความต่างระหว่างกราฟมีทิศทางกับไม่มีทิศทาง ก่อนพาไปดูตัวอย่างด้วย Apache Spark และ Neo4j",
+    "caption": "มีข้อมูลว่าใครเชื่อมกับใคร แต่ยังตอบไม่ได้ว่าคนไหนเป็นจุดเชื่อมสำคัญ หรือเครือข่ายแบ่งเป็นกี่กลุ่ม? Graph Algorithms ช่วยแยกให้ชัดว่าคำถามแต่ละแบบต้องใช้อัลกอริทึมคนละกลุ่ม\n\n3 ประเด็นจากสารบัญ\n• Pathfinding: หาเส้นทางสั้นที่สุด รวมถึงกรณีที่เส้นเชื่อมมีน้ำหนัก\n• Centrality: วัดว่าโหนดใดสำคัญตามเกณฑ์ที่เลือก\n• Community Detection: ค้นหากลุ่มโหนดจากรูปแบบการเชื่อมโยง\n\nเหมาะกับนักวิเคราะห์และวิศวกรข้อมูลที่ทำงานกับเครือข่ายหรือเส้นทาง และอยากเลือกวิธีวิเคราะห์ให้ตรงคำถามก่อนลงมือทดลองใน Neo4j หรือ Spark",
     "firstComment": "https://www.amazon.com/dp/1492047686?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1vbmJ08Fi9WgKaaCpacoj3Z06QjApxqWD/view"
@@ -245,7 +245,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "ทำงานข้อมูลในเทอร์มินัล\nจากเก็บไฟล์ถึงสำรวจผล",
     "image": "images/data-science-big-data-c57377f247bbb8.png",
-    "caption": "เหมาะกับนักวิเคราะห์ที่อยากเสริมเครื่องมือบรรทัดคำสั่งให้กับงานเดิม ไม่จำเป็นต้องเลิกใช้โน้ตบุ๊ก สารบัญของฉบับที่ 2 เรียงขั้นเก็บ ทำความสะอาด สำรวจ สร้างแบบจำลอง และตีความข้อมูล ให้เห็นว่างานส่วนไหนประกอบจากเครื่องมือ Unix ได้",
+    "caption": "เสียเวลาคลิกแปลงไฟล์และจัดคอลัมน์ทุกครั้งที่ข้อมูลชุดใหม่มา? Data Science at the Command Line ฉบับที่ 2 ชวนย้ายงานเตรียมข้อมูลที่ต้องทำซ้ำมาเป็นชุดคำสั่งที่รันใหม่ได้\n\n3 ประเด็นจากสารบัญ\n• ต่อคำสั่งและส่งผลลัพธ์จากเครื่องมือหนึ่งไปให้อีกเครื่องมือ\n• ดึงข้อมูลจากฐานข้อมูลหรือ Web API และแปลง Excel เป็น CSV\n• จัดกระบวนการด้วย OSEMN ตั้งแต่เก็บและทำความสะอาดข้อมูล ไปจนถึงสร้างโมเดลและตีความ\n\nเหมาะกับนักวิเคราะห์ที่อยากทำให้ขั้นตอนเตรียมข้อมูลตรวจย้อนกลับได้ และทีมที่ต้องส่งต่องานโดยไม่ต้องสอนกันว่าคลิกตรงไหนทีละขั้น",
     "firstComment": "https://www.amazon.com/dp/1492087912?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1QdKcn6l7RQEAR5DXS3wheJy0T5nrJaIX/view"
@@ -259,7 +259,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "ข้อมูลไหลแบบสตรีม\nแล้วใครเป็นเจ้าของ",
     "image": "images/data-science-big-data-56de732a8056b6.png",
-    "caption": "เหมาะกับทีมข้อมูลที่ต้องส่งข้อมูลใกล้เวลาจริงให้หลายฝ่าย โดยแต่ละฝ่ายมีความรับผิดชอบต่างกัน สารบัญโยงแนวคิดเจ้าของข้อมูลและข้อมูลในฐานะผลิตภัณฑ์เข้ากับแพลตฟอร์มแบบบริการตนเองและ Apache Kafka ช่วยแยกโจทย์เรื่องวิธีส่งข้อมูลออกจากเรื่องใครรับผิดชอบ",
+    "caption": "ทีมปลายทางอยากใช้ข้อมูลสด แต่พอข้อมูลผิดกลับไม่รู้ว่าใครต้องแก้? Streaming Data Mesh เริ่มจากการกำหนดเจ้าของและผู้ใช้ข้อมูล ก่อนคุยว่าจะส่งข้อมูลแบบสตรีมอย่างไร\n\n3 ประเด็นจากสารบัญ\n• กำหนดเจ้าของข้อมูลและดูแลข้อมูลเป็นผลิตภัณฑ์ ภายใต้กติกากลางที่หลายทีมใช้ร่วมกัน\n• ใช้ Bounded Context ช่วยขีดเส้นแบ่งโดเมนและแยกบทบาทของคนทำกับคนดูแลผลิตภัณฑ์ข้อมูล\n• ส่งต่อชุดข้อมูลที่ต่อยอดจากโดเมนอื่นด้วย Kafka Connect\n\nเหมาะกับทีม data platform และเจ้าของข้อมูลแต่ละโดเมนที่อยากเริ่มจากข้อมูลสดหนึ่งชุด โดยตกลงให้ชัดว่าใครดูแลและทีมอื่นจะนำไปใช้อย่างไร",
     "firstComment": "https://www.amazon.com/dp/1098130723?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Zqmja_l2CWkyP-3T3ZtTDHSBPLnLsGXF/view"
@@ -273,7 +273,7 @@
     "subcategoryId": "cybersecurity-cryptography",
     "hook": "ดูแลความปลอดภัยคลัสเตอร์\nตั้งแต่ Build ถึง Runtime",
     "image": "images/cybersecurity-cryptography-33cc9dab0fd579.png",
-    "caption": "เหมาะกับทีม Platform และ DevSecOps ที่อยากวางมาตรการป้องกัน Kubernetes ให้ครอบคลุมกว่าเช็กลิสต์ก่อน Deploy สารบัญแยกการดูแลตามช่วงสร้างแอป นำขึ้นระบบ และระหว่างทำงานจริง ให้ทีมไล่ดูได้ว่าช่วงไหนมีมาตรการอยู่แล้วและช่วงไหนยังขาด",
+    "caption": "สแกนอิมเมจผ่านแล้ว แต่รู้ไหมว่าใครยังมีสิทธิ์เปลี่ยนค่าคลัสเตอร์ หรือจะสังเกตความผิดปกติหลัง deploy อย่างไร? Kubernetes Security and Observability มองความปลอดภัยเป็นงานต่อเนื่อง ไม่ใช่แค่ด่านเดียวก่อนปล่อยขึ้นระบบ\n\n3 ประเด็นจากสารบัญ\n• วางจุดตรวจแยกตามช่วง build, deploy และ runtime\n• ทำให้คลัสเตอร์ปลอดภัยขึ้นด้วย RBAC การเข้ารหัส Secrets ขณะจัดเก็บ และบันทึกการตรวจสอบ\n• เลือกจุดสแกนอิมเมจใน CI/CD และใช้ admission controller ตรวจตามนโยบายก่อนรับ workload\n\nเหมาะกับทีม platform, SRE และ DevSecOps ที่อยากไล่ดูว่ามาตรการป้องกันของตัวเองยังขาดตรงไหน ตั้งแต่ก่อนสร้างอิมเมจไปจนถึงระบบที่รันจริง",
     "firstComment": "https://www.amazon.com/dp/1098107101?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1tFfaefvD6odWHseTP7tbRJqL91xnYlJq/view"
@@ -287,7 +287,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "ให้ GitHub ช่วยทดสอบ\nเริ่มจาก Workflow แรก",
     "image": "images/network-cloud-devops-a0760e8c469a79.png",
-    "caption": "เหมาะกับนักพัฒนาที่ใช้ GitHub อยู่แล้วและอยากให้การทดสอบหรือการ build รันอัตโนมัติ สารบัญเริ่มจาก Workflow สำเร็จรูป ก่อนแยก Trigger, Steps และ Runners แล้วพาไปสร้าง Workflow แรกใน repository ของทีม",
+    "caption": "ยังต้องคอยสั่งรันทดสอบเองทุกครั้งที่มีโค้ดใหม่ หรือแค่เปลี่ยน runner ก็ไม่รู้ว่างานจะรันได้เหมือนเดิมไหม? Learning GitHub Actions พาแยกให้ออกว่าอะไรสั่งเริ่มงาน อะไรทำงาน และงานไปรันที่ไหน\n\n3 ประเด็นจากสารบัญ\n• ออกแบบตัวกระตุ้นและขั้นตอนของ workflow แรกใน repository\n• เลือกใช้ action สาธารณะจาก Marketplace หรือสร้าง action ของทีมเอง\n• เปรียบเทียบ GitHub-hosted กับ self-hosted runner รวมถึงข้อจำกัดและความปลอดภัย\n\nเหมาะกับนักพัฒนาและทีม DevOps ที่อยากย้ายงานทดสอบซ้ำ ๆ ไปเป็น workflow และเลือกสภาพแวดล้อมรันให้ตรงกับงานจริง",
     "firstComment": "https://www.amazon.com/dp/109813107X?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1sn75mB9h-jnOxyrgaCdpHNiCskuB9PQh/view"
@@ -301,7 +301,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "ติดตั้งแอปบน Kubernetes\nด้วย Helm Chart",
     "image": "images/network-cloud-devops-2685fd96b5ebe5.png",
-    "caption": "เหมาะกับคนที่ Deploy บน Kubernetes ได้แล้วแต่เริ่มจัดการไฟล์กำหนดค่าหลายชุดไม่ไหว สารบัญอธิบาย Helm ในฐานะเครื่องมือจัดการแพ็กเกจ แยกความหมายของ Chart กับ Release และชวนเริ่มจากการเพิ่ม Chart เพื่อเข้าใจสิ่งที่เกิดขึ้นตอนติดตั้งแอป",
+    "caption": "แอปเดียวกันมีไฟล์ Kubernetes YAML หลายชุด พอจะอัปเกรดก็ไม่แน่ใจว่าค่าจากรอบก่อนยังอยู่ไหม? Learning Helm ช่วยจัดระเบียบตั้งแต่แพ็กเกจที่ใช้ซ้ำ ไปจนถึงการตรวจผลก่อนลงคลัสเตอร์\n\n3 ประเด็นจากสารบัญ\n• แยกให้ออกว่า chart คือแพ็กเกจ ส่วน release คืออินสแตนซ์ที่ติดตั้งแล้ว\n• กำหนด values ตอนติดตั้ง และเข้าใจว่าค่าเหล่านี้เกี่ยวข้องกับการอัปเกรดอย่างไร\n• ใช้ helm template และ dry run ตรวจสิ่งที่จะนำไปติดตั้งก่อน\n\nเหมาะกับนักพัฒนาและทีม platform ที่มีแอปบน Kubernetes แล้ว และอยากให้การติดตั้งหรืออัปเกรดแต่ละครั้งตรวจทานได้ง่ายขึ้น",
     "firstComment": "https://www.amazon.com/dp/1492083658?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1lqkrV6AQVD6K-wHYGaDiHeTQNtmibq5q/view"
@@ -315,7 +315,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "เขียนเฟิร์มแวร์ให้แก้ต่อได้\nแม้ทรัพยากรมีจำกัด",
     "image": "images/systems-os-embedded-iot-17612a31818b8c.png",
-    "caption": "เหมาะกับนักพัฒนาเฟิร์มแวร์ที่เริ่มทำงานกับบอร์ดจริงแล้วและอยากจัดโค้ดให้ทีมดูแลต่อได้ สารบัญของฉบับที่ 2 เริ่มที่ข้อจำกัดของระบบฝังตัวและการทำแผนภาพ ก่อนโยงการแยกโมดูลเข้ากับการประกอบฮาร์ดแวร์และซอฟต์แวร์ รวมถึงการเริ่มทดสอบบอร์ด",
+    "caption": "บอร์ดต้นแบบไม่ตอบสนอง จะเริ่มไล่จากเฟิร์มแวร์ ขาสัญญาณ หรือวงจรตรงไหนดี? Making Embedded Systems ฉบับที่ 2 พาแยกปัญหาให้เล็กลงก่อนเสียเวลาลองแก้แบบสุ่ม\n\n3 ประเด็นจากสารบัญ\n• วาดแผนภาพระบบและแยกโมดูลด้วยอินเทอร์เฟซของไดรเวอร์\n• เริ่มทดสอบบอร์ดใหม่ด้วยการอ่าน datasheet และผังวงจร\n• เลือกเครื่องมือดีบักให้ตรงกับสิ่งที่ต้องวัด ตั้งแต่มัลติมิเตอร์ถึง logic analyzer\n\nเหมาะกับคนเขียนเฟิร์มแวร์และนักพัฒนาที่เพิ่งเริ่มทำงานกับฮาร์ดแวร์จริง อยากไล่หาต้นเหตุอย่างเป็นขั้นตอนโดยไม่แก้โค้ดก่อนรู้ว่าอะไรผิด",
     "firstComment": "https://www.amazon.com/dp/1098151542?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1VfOFI1pL2yoOj8HrCMvSPXG32YP0MYKw/view"
@@ -329,7 +329,7 @@
     "subcategoryId": "programming-software-engineering",
     "hook": "ต่อขั้นตอนประมวลผล\nด้วย Python Generator",
     "image": "images/programming-software-engineering-c0a3bf92080049.png",
-    "caption": "เหมาะกับคนที่เขียน Python พื้นฐานได้และอยากแบ่งงานแปลงข้อมูลให้เป็นชิ้นที่ต่อกันได้ สารบัญเริ่มจาก Generator Functions และตัวอย่างแปลงบรรทัดข้อความเป็นดิกชันนารี แล้วต่อยอดไปถึงการใช้ตัวกรองหลายขั้นและเลือกว่าจะใช้ Comprehension หรือ Generator",
+    "caption": "สคริปต์ Python ใช้ได้ดีตอนข้อมูลน้อย แต่พอเพิ่มเงื่อนไขก็เริ่มอ่านยากและต้องแก้หลายจุด? Powerful Python หยิบเครื่องมือในภาษามาจัดโค้ดให้ประกอบและใช้ซ้ำได้ง่ายขึ้น\n\n3 ประเด็นจากสารบัญ\n• ใช้ iterator และ generator ส่งข้อมูลทีละส่วนและต่อขั้นตอนประมวลผลเข้าด้วยกัน\n• เขียน comprehension ที่มีหลายแหล่งข้อมูลหรือหลายเงื่อนไขโดยไม่เสียความอ่านง่าย\n• ใช้ decorator เพิ่มพฤติกรรมให้ฟังก์ชัน และดูกรณีที่ decorator รับพารามิเตอร์เอง\n\nเหมาะกับคนที่เขียน Python พื้นฐานได้แล้วและอยากกลับไปปรับสคริปต์จริงให้แยกส่วนและดูแลต่อได้ง่ายกว่าเดิม",
     "firstComment": "https://www.amazon.com/dp/1098175700?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1K0heYU3uknhDu9eiFHBKTfE_sFe316qK/view"
@@ -343,7 +343,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "SQL ทำงานอย่างไร\nเมื่อข้อมูลอยู่หลายโหนด",
     "image": "images/data-science-big-data-284e5f18654b4a.png",
-    "caption": "เหมาะกับนักพัฒนาหรือคนดูแลฐานข้อมูลที่ใช้ SQL อยู่แล้วและอยากรู้ว่าฐานข้อมูลแบบกระจายทำงานต่างจากระบบโหนดเดียวอย่างไร สารบัญของ CockroachDB ไล่จากสถาปัตยกรรมคลัสเตอร์ การแบ่งข้อมูลและทำสำเนา ไปจนถึงชั้น SQL และลำดับการทำธุรกรรม",
+    "caption": "พอฐานข้อมูลกระจายไปหลายเครื่อง คำสั่ง SQL ยังหน้าตาเหมือนเดิม แต่เกิดอะไรขึ้นเมื่อสองคำสั่งแตะข้อมูลเดียวกัน? CockroachDB: The Definitive Guide พาลงไปดูเบื้องหลังจากชั้น SQL ถึงการจัดวางข้อมูล\n\n3 ประเด็นจากสารบัญ\n• ดูว่าตารางและดัชนีถูกแทนในที่เก็บแบบ key-value อย่างไร\n• ทำความเข้าใจ MVCC และการจัดการความขัดแย้งระหว่างการอ่านกับการเขียน\n• ตามดูการแบ่ง range การทำสำเนา และการกระจายข้อมูลข้ามภูมิภาค\n\nเหมาะกับวิศวกร backend และทีมแพลตฟอร์มที่กำลังพิจารณา Distributed SQL และอยากตั้งคำถามเรื่องธุรกรรมกับตำแหน่งข้อมูลให้ชัดก่อนเลือกสถาปัตยกรรม",
     "firstComment": "https://www.amazon.com/dp/1098100247?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Fa_F0dItML2WmaJpzvLwGbFNwQeiLHmy/view"
@@ -357,7 +357,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "เรียงข้อมูลหลายเงื่อนไข\nเมื่อข้อมูลใหญ่เกินเครื่องเดียว",
     "image": "images/data-science-big-data-691d07f1df873c.png",
-    "caption": "เหมาะกับวิศวกรข้อมูลที่เคยใช้ Hadoop หรือ Spark แล้วอยากเทียบวิธีแก้โจทย์เรียงข้อมูลมากกว่าหนึ่งเงื่อนไข สารบัญยก Secondary Sort มาอธิบายทั้งแบบ MapReduce และแบบ Spark รวมถึงตัวอย่างข้อมูลอนุกรมเวลาให้เห็นโจทย์เดียวกันจากสองแนวทาง",
+    "caption": "โจทย์อย่างเรียงเหตุการณ์ของลูกค้าแต่ละคนหรือหา 10 รายการยอดนิยมดูง่าย จนข้อมูลใหญ่เกินจะประมวลผลบนเครื่องเดียว? Data Algorithms แกะให้เห็นว่าจะปรับโจทย์เหล่านี้ให้รันบน Hadoop หรือ Spark อย่างไร\n\n3 ประเด็นจากสารบัญ\n• ใช้ secondary sort และ composite key เพื่อเรียงข้อมูลภายในกลุ่มบน MapReduce\n• เทียบการเรียงลำดับภายในกลุ่มแบบเก็บในหน่วยความจำกับแบบใช้กลไกของ Spark\n• เขียนงานหา Top N และ Bottom N ให้ปรับจำนวนผลลัพธ์ได้\n\nเหมาะกับวิศวกรข้อมูลที่ทำงานประมวลผลแบบกระจายและอยากเลือกโครงสร้างงานให้ตรงกับโจทย์จัดอันดับหรือเรียงเหตุการณ์",
     "firstComment": "https://www.amazon.com/dp/1491906189?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/113j1AwR4o1t2-sMbhcEfWh0NPbEBRCWq/view"
@@ -371,7 +371,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "เลือกสถาปัตยกรรมข้อมูล\nเริ่มจากความพร้อมของทีม",
     "image": "images/data-science-big-data-3892efb71eb243.png",
-    "caption": "ถ้าทีมกำลังลังเลระหว่าง Data Warehouse, Lakehouse, Data Fabric หรือ Data Mesh เล่มนี้เหมาะเป็นจุดเริ่มต้นสำหรับคนออกแบบระบบข้อมูล สารบัญให้มองระดับความพร้อมขององค์กรก่อน แล้วค่อยเทียบแนวทางและข้อจำกัด แทนการเลือกจากชื่อที่ได้ยินบ่อยที่สุด",
+    "caption": "ถกกันว่าจะใช้ Warehouse, Lakehouse หรือ Mesh แต่ยังไม่ชัดว่าคนใช้ข้อมูลต้องการอะไร? Deciphering Data Architectures ให้เริ่มจากความพร้อมและโจทย์ขององค์กร แล้วค่อยคุยว่าควรเลือกแบบไหน\n\n3 ประเด็นจากสารบัญ\n• ประเมินความพร้อมด้านข้อมูล ตั้งแต่การตอบสนองเมื่อเกิดปัญหาถึงการใช้ข้อมูลคาดการณ์และปรับเปลี่ยนงาน\n• เปรียบเทียบแนวทางอย่าง Data Warehouse, Data Lake, Lakehouse, Fabric และ Mesh\n• จัดวงคุยเรื่องสถาปัตยกรรม ตั้งแต่เลือกผู้เข้าร่วม เก็บโจทย์ ไปจนถึงวาดแบบร่วมกัน\n\nเหมาะกับสถาปนิกข้อมูลและหัวหน้าทีมที่ต้องพาคนสายธุรกิจกับสายเทคนิคตกลงโจทย์เดียวกันก่อนเลือกแพลตฟอร์ม",
     "firstComment": "https://www.amazon.com/dp/1098150767?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/12QWXjpVSSAhucEQdAkcP1D2DB-EZDWv4/view"
@@ -385,7 +385,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "ต่อยอด Kubernetes\nด้วยตัวควบคุมที่เขียนเอง",
     "image": "images/network-cloud-devops-36c32cf56ecd47.png",
-    "caption": "เหมาะกับนักพัฒนาที่คุ้น Kubernetes แล้วและอยากเข้าใจว่าการเขียนส่วนขยายต่างจากการใช้งานคลัสเตอร์อย่างไร สารบัญเริ่มจาก Controller, Operator และวงจรควบคุม ต่อด้วย Kubernetes API และพื้นฐาน client-go เพื่อให้เห็นภาพว่าตัวควบคุมอ่านและปรับสถานะผ่าน API อย่างไร",
+    "caption": "ต้องคอยรันสคริปต์แก้สถานะบน Kubernetes ซ้ำ ๆ ทั้งที่อยากให้ระบบจัดการเอง? Programming Kubernetes พาจากการสั่งคลัสเตอร์ทีละครั้ง ไปสู่การเขียนโปรแกรมที่คอยตรวจและปรับสถานะให้ตรงกับที่ต้องการ\n\n3 ประเด็นจากสารบัญ\n• ทำความเข้าใจ control loop และบทบาทของ controller กับ operator\n• อ่านวิธีที่ Kubernetes API Server รับคำขอและจัดการสถานะแบบ declarative\n• ใช้ client-go ติดต่อ API จาก Go และแยกสิ่งที่ระบบต้องการใน spec ออกจากสิ่งที่สังเกตได้ใน status\n\nเหมาะกับนักพัฒนา Go และทีม platform ที่ใช้ Kubernetes อยู่แล้วและอยากเริ่มเขียนระบบอัตโนมัติให้ทำงานกับคลัสเตอร์โดยตรง",
     "firstComment": "https://www.amazon.com/dp/1492047104?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1FYCqwPBlXwNHRUXOvepSJLJwZmKdTUtt/view"
@@ -399,7 +399,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "ออกแบบ API ให้เรียกซ้ำ\nโดยไม่เกิดผลซ้ำ",
     "image": "images/network-cloud-devops-0bdbf29c82a680.png",
-    "caption": "ถ้าไคลเอนต์ไม่ได้รับคำตอบแล้วต้องส่งคำสั่งซ้ำ API ควรทำอย่างไร? เล่มนี้เหมาะกับนักพัฒนา Backend ที่อยากออกแบบ API สำหรับหลายบริการ สารบัญยกทั้งการเขียนข้อมูลแบบ Idempotent การออกแบบคำสั่งให้ทำซ้ำได้ และข้อควรคิดเมื่อต้องย้อนการทำงาน",
+    "caption": "เปลี่ยน URL ทีเดียวแล้วลูกค้าหลายรายต้องแก้โค้ด หรือคำขอที่ส่งซ้ำกลายเป็นรายการซ้ำ? RESTful Web API Patterns & Practices Cookbook รวมแนวทางออกแบบให้บริการกับไคลเอนต์ผูกกันน้อยลง\n\n3 ประเด็นจากสารบัญ\n• ใช้ hypermedia controls ใน response ให้ไคลเอนต์รู้ว่าทำอะไรต่อได้ แทนการฝัง URL ทุกเส้นทาง\n• ออกแบบคำสั่งเขียนให้มีผลเหมือนเดิมเมื่อส่งคำขอเดิมซ้ำด้วย idempotency\n• ใช้ schema ตรวจข้อความขาออกและตรวจข้อมูลขาเข้าตามกติกาที่กำหนด\n\nเหมาะกับนักพัฒนา API และคนดูแลไคลเอนต์ที่อยากให้สองฝั่งปรับระบบได้โดยไม่ต้องแก้ตามกันทุกครั้ง",
     "firstComment": "https://www.amazon.com/dp/1098106741?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1i5uK-0ZgxI97tawDJdX71wmPwr43tuOg/view"
@@ -413,7 +413,7 @@
     "subcategoryId": "programming-software-engineering",
     "hook": "API ที่คนอยากใช้\nเริ่มจากโจทย์ของนักพัฒนา",
     "image": "images/programming-software-engineering-871f939429ff92.png",
-    "caption": "เหมาะกับคนออกแบบ Web API ที่ต้องคิดทั้งเรื่องระบบและคนที่จะนำ API ไปใช้ สารบัญเริ่มที่การรู้จักผู้ใช้และออกแบบตามกรณีใช้งานจริง ก่อนพาไปดูการแบ่งผลลัพธ์เป็นหน้า การรักษาความเข้ากันได้ และการแจ้งการเปลี่ยนแปลงให้นักพัฒนาปลายทาง",
+    "caption": "API เปิดใช้แล้วแต่คนเชื่อมต่อยังถามเรื่องเดิม ๆ แถมทีมไม่กล้าแก้เพราะกลัวลูกค้าเก่าพัง? Designing Web APIs ชวนมอง API เป็นผลิตภัณฑ์ที่ต้องออกแบบทั้งวิธีใช้งานและวิธีรับมือเมื่อมีการเปลี่ยนแปลง\n\n3 ประเด็นจากสารบัญ\n• เลือกการสื่อสารแบบ request–response หรือ event-driven ตามงานของผู้ใช้\n• วาง pagination กับ rate limit ให้รองรับการใช้งานเมื่อปริมาณคำขอเพิ่ม\n• รักษาความเข้ากันได้กับไคลเอนต์เดิมและวางแผนสื่อสารก่อนเปลี่ยน API\n\nเหมาะกับทีม backend และเจ้าของผลิตภัณฑ์ที่กำลังเปิด API ให้ทีมอื่นหรือคู่ค้า และอยากคุยกันให้จบทั้งเรื่องการใช้งานวันนี้และการเปลี่ยนแปลงวันหน้า",
     "firstComment": "https://www.amazon.com/dp/1492026921?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1sC2S4QZGdBmi2tSwTyHRHGar-XHBZjO_/view"
@@ -427,7 +427,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "ภาพ 2 มิติเกิดอย่างไร?\nเริ่มจากการรับภาพของกล้อง",
     "image": "images/ai-machine-learning-f4fff4c91d06e9.png",
-    "caption": "ภาพ 2 มิติเกิดอย่างไร? — เริ่มจากการรับภาพของกล้อง\n\n2D Computer Vision: Principles, Algorithms and Applications\n\nเหมาะกับนักศึกษาและคนที่กำลังเริ่มทำงานด้าน Computer Vision เล่มนี้วางพื้นฐานการมองเห็นด้วยคอมพิวเตอร์ก่อนพาไปดูว่าอุปกรณ์รับภาพและแบบจำลองความสว่างกับตำแหน่งในภาพเกี่ยวข้องกันอย่างไร เป็นจุดเริ่มก่อนลงรายละเอียดอัลกอริทึมประมวลผลภาพ",
+    "caption": "ภาพจากกล้องสองตัวดูคล้ายกัน แต่ทำไมพอเอาไปประมวลผลแล้วได้ผลไม่เหมือนกัน? ก่อนปรับอัลกอริทึม ลองย้อนดูว่าภาพกลายเป็นข้อมูลตั้งแต่ตอนไหน\n\n2D Computer Vision พาไล่จากเซนเซอร์ CCD และ CMOS ไปถึงแบบจำลองแสงและเรขาคณิตการฉายภาพ แล้วอธิบายว่าการสุ่มตัวอย่างและการแบ่งระดับค่าสัญญาณกำหนดความละเอียดของภาพอย่างไร ก่อนเข้าสู่การปรับปรุงภาพในโดเมนเชิงพื้นที่\n\nเหมาะกับนักศึกษาและนักพัฒนาที่เริ่มทำงานกับภาพ 2 มิติ แล้วอยากแยกให้ออกว่าควรตรวจกล้อง แสง หรือขั้นตอนประมวลผลเมื่อภาพต้นทางไม่เป็นอย่างที่คาด",
     "firstComment": "https://www.amazon.com/dp/9811245088?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1rRDatpB84YLoV5RL419ub0sR4RVmG9Ja/view?usp=drivesdk"
@@ -441,7 +441,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "ปูพื้นความน่าจะเป็น\nก่อนสร้างแบบจำลองข้อมูล",
     "image": "images/data-science-big-data-3170ec990730df.png",
-    "caption": "ปูพื้นความน่าจะเป็น — ก่อนสร้างแบบจำลองข้อมูล\n\nIntroduction to Probability for Data Science\n\nเหมาะกับนักศึกษา Data Science ที่อยากทบทวนว่าความน่าจะเป็นตั้งอยู่บนแนวคิดอะไร เล่มนี้เริ่มจากเครื่องมือคณิตศาสตร์อย่างพีชคณิตเชิงเส้นและการนับ ก่อนเข้าสู่เซตและปริภูมิความน่าจะเป็น ช่วยจัดลำดับว่าควรทบทวนเรื่องไหนก่อน",
+    "caption": "คำนวณค่าเฉลี่ยได้แล้ว แต่จะบอกได้อย่างไรว่าตัวเลขจากกลุ่มตัวอย่างนี้น่าเชื่อแค่ไหน?\n\nIntroduction to Probability for Data Science เริ่มจากกฎความน่าจะเป็นและตัวแปรสุ่มแบบไม่ต่อเนื่องและแบบต่อเนื่อง แล้วเชื่อมการแจกแจงร่วมเข้ากับสถิติของกลุ่มตัวอย่าง การประมาณค่า ช่วงความเชื่อมั่น และการทดสอบสมมติฐาน\n\nเหมาะกับคนเริ่มสายข้อมูลที่ใช้เครื่องมือวิเคราะห์ได้แล้ว แต่อยากรู้ว่าควรอธิบายความไม่แน่นอนอย่างไร และเมื่อไรที่ผลจากตัวอย่างยังไม่พอให้สรุปถึงประชากรทั้งหมด",
     "firstComment": "https://www.amazon.com/dp/1607857464?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/143tUBhZ-QctkmvXMMX4tJmwrV8IAMJQH/view?usp=drivesdk"
@@ -455,7 +455,7 @@
     "subcategoryId": "cybersecurity-cryptography",
     "hook": "เมื่อ AI ต้องลงเครื่องจริง\nข้อจำกัดของ Edge เปลี่ยนโจทย์",
     "image": "images/cybersecurity-cryptography-c7814f5a8dd263.png",
-    "caption": "เมื่อ AI ต้องลงเครื่องจริง — ข้อจำกัดของ Edge เปลี่ยนโจทย์\n\nMachine Learning for Cyber Physical Systems\n\nเหมาะกับนักวิจัยและวิศวกรที่ทำระบบอุตสาหกรรม เล่มนี้รวมงานวิจัยตั้งแต่ Deep Learning บนอุปกรณ์ปลายทางที่มีทรัพยากรและข้อมูลจำกัด ไปจนถึงการประยุกต์ Machine Learning กับเครื่องจักรการผลิต เหมาะสำหรับสำรวจโจทย์ก่อนเลือกแนวทางพัฒนาระบบ",
+    "caption": "โมเดลทำนายได้ดีบนเครื่องนักพัฒนา แต่จะยังมีประโยชน์ไหมเมื่อต้องวิ่งข้างเครื่องจักรที่มีทรัพยากรจำกัด?\n\nMachine Learning for Cyber Physical Systems รวมงานที่ใช้ ML ทำนายรูปแบบการใช้พลังงานของกระบวนการกัดชิ้นงาน พร้อมบทว่าด้วยสถาปัตยกรรมสำหรับส่งโมเดลไปใช้งานบนสายการผลิต และการใช้ Deep Learning บนอุปกรณ์ Edge ที่มีข้อมูลและทรัพยากรจำกัด\n\nเหมาะกับวิศวกรโรงงานและทีม ML ที่กำลังเปลี่ยนงานทดลองเป็นระบบหน้างาน ช่วยตั้งโจทย์ให้ชัดว่าต้องทำนายอะไร โมเดลควรอยู่ตรงไหน และอุปกรณ์หน้างานรองรับได้แค่ไหน",
     "firstComment": "https://www.amazon.com/dp/3662627450?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1lMphMFJd5IMMEzVqxkBxhIzwLRhLmlPk/view?usp=drivesdk"
@@ -469,7 +469,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "วางคลัสเตอร์ให้เป็น\nก่อนเลือกบริการ Kubernetes",
     "image": "images/network-cloud-devops-d37874ab5bdccf.png",
-    "caption": "วางคลัสเตอร์ให้เป็น — ก่อนเลือกบริการ Kubernetes\n\n50 Kubernetes Concepts Every DevOps Engineer Should Know\n\nเหมาะกับวิศวกร DevOps ที่เริ่มวางแผน Kubernetes บนคลาวด์ เล่มนี้มีทั้งมุมมองการวางแผนก่อนเริ่มและตัวอย่างคลัสเตอร์บนบริการอย่าง EKS กับ AKS รวมถึงประเด็นการปรับขนาดบน EKS ให้เห็นว่าการเลือกบริการไม่ได้จบแค่การสร้างคลัสเตอร์",
+    "caption": "เปิดคลัสเตอร์ Kubernetes ได้แล้ว แต่จะเลือกบริการอย่างไรให้ทีมดูแลไหวหลังวันแรก?\n\n50 Kubernetes Concepts Every DevOps Engineer Should Know เริ่มจากสิ่งที่การซ่อนรายละเอียดของโครงสร้างพื้นฐานช่วยได้และช่วยไม่ได้ แล้วพาไปดูการสร้างและปรับขนาดคลัสเตอร์บน EKS และ AKS รวมถึงทางเลือกอย่าง GKE Autopilot และ OpenShift\n\nเหมาะกับทีม DevOps ที่กำลังเลือกแพลตฟอร์มให้บริการจริง อ่านเพื่อแยกให้ออกว่างานส่วนไหนบริการจัดการให้ และส่วนไหนทีมยังต้องวางแผนและรับผิดชอบเอง",
     "firstComment": "https://www.amazon.com/dp/1804611476?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Wk_y3jgaTJY4PnjM2-if87KqpRH_f_PH/view?usp=drivesdk"
@@ -483,7 +483,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "ทำไมต้องใช้ FreeRTOS?\nเมื่ออุปกรณ์ต้องทำหลายงาน",
     "image": "images/systems-os-embedded-iot-89082e56f26977.png",
-    "caption": "ทำไมต้องใช้ FreeRTOS? — เมื่ออุปกรณ์ต้องทำหลายงาน\n\nMastering the FreeRTOS Real Time Kernel\n\nเหมาะกับผู้เริ่มเขียนเฟิร์มแวร์ที่อยากเข้าใจเหตุผลของการใช้เคอร์เนลแบบเรียลไทม์ คู่มือนี้เริ่มจากมัลติทาสก์ในระบบฝังตัวขนาดเล็ก แล้วพาไปดูโครงสร้างซอฟต์แวร์และการบิลด์ FreeRTOS",
+    "caption": "สัญญาณจากเซนเซอร์มาแล้ว แต่ทำไมงานที่ต้องตอบสนองก่อนถึงยังรอคิว? เมื่อเฟิร์มแวร์มีหลายงาน เรื่องสำคัญไม่ใช่แค่เขียนให้แต่ละงานทำงานได้\n\nMastering the FreeRTOS Real Time Kernel ไล่ตั้งแต่การตั้งโปรเจกต์และเลือกวิธีจัดการหน่วยความจำ heap ไปจนถึงการกำหนดลำดับความสำคัญของ task การส่งข้อมูลผ่าน queue และการจัดการ interrupt\n\nเหมาะกับนักพัฒนาไมโครคอนโทรลเลอร์ที่กำลังย้ายจากลูปหลักมาใช้ RTOS และอยากวางโครงเฟิร์มแวร์ให้ชัดว่างานไหนควรทำก่อน งานไหนต้องรอ และแต่ละงานส่งข้อมูลถึงกันอย่างไร",
     "firstComment": "https://www.freertos.org/Documentation/02-Kernel/07-Books-and-manual/01-RTOS_book\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1hcZpK5ri9D8KQqKAYKvHiiwhOj8jI21b/view?usp=drivesdk"
@@ -497,7 +497,7 @@
     "subcategoryId": "algorithms-data-structures",
     "hook": "ลองคิดแบบคนทำอัลกอริทึม\nผ่านโจทย์สตริงพร้อมเฉลย",
     "image": "images/algorithms-data-structures-0dc37d2b561690.png",
-    "caption": "ลองคิดแบบคนทำอัลกอริทึม — ผ่านโจทย์สตริงพร้อมเฉลย\n\n125 Problems in Text Algorithms: With Solutions\n\nเหมาะกับคนที่มีพื้นฐานอัลกอริทึมแล้วและอยากฝึกคิดผ่านโจทย์ เล่มนี้ใช้ปริศนาเชิงจัดหมู่และตัวอย่างอย่างคำฟีโบนัชชีหรือสตริงที่มีคาบ เพื่อฝึกมองหารูปแบบในข้อมูลข้อความ",
+    "caption": "ถ้าสตริงสองชุดเริ่มคนละตำแหน่ง แต่แค่หมุนตัวอักษรก็ตรงกัน เราควรมองว่ามันเหมือนกันไหม? โจทย์สั้น ๆ แบบนี้เปลี่ยนวิธีคิดเรื่องการเทียบข้อความได้มากกว่าที่เห็น\n\n125 Problems in Text Algorithms พาไปฝึกจากพื้นฐานการศึกษาสตริง ผ่านโจทย์คำที่มีคาบ การหมุนสตริง พาลินโดรม และการหาลำดับสั้นที่ครอบคลุมรูปแบบการเรียงสับเปลี่ยนเป็นลำดับย่อย (short supersequence)\n\nเหมาะกับคนเรียนอัลกอริทึมหรือสายแข่งขันเขียนโปรแกรมที่อยากฝึกมองโครงสร้างในสตริงก่อนลงมือเขียนโค้ด แล้วใช้เฉลยตรวจว่าวิธีคิดของตัวเองตกหล่นกรณีไหน",
     "firstComment": "https://www.amazon.com/dp/1108798853?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/137eLxJiaZLPvjRJ43uC1gasK7xGwvCr5/view?usp=drivesdk"
@@ -511,7 +511,7 @@
     "subcategoryId": "blockchain-web3",
     "hook": "บล็อกเชนพบ AI\nทำไมจึงมีโจทย์เรื่องความเป็นส่วนตัว?",
     "image": "images/blockchain-web3-3d9df196ecfece.png",
-    "caption": "บล็อกเชนพบ AI — ทำไมจึงมีโจทย์เรื่องความเป็นส่วนตัว?\n\nBlockchain and AI: The Intersection of Trust and Intelligence\n\nเหมาะกับคนที่รู้จัก AI หรือบล็อกเชนด้านใดด้านหนึ่งและอยากเห็นจุดที่สองเรื่องมาบรรจบกัน บทที่เกี่ยวกับ Federated Learning ชวนพิจารณาเรื่องความเป็นส่วนตัว และยังมีบทให้สำรวจการประยุกต์ AI ร่วมกับบล็อกเชนในงานสุขภาพ",
+    "caption": "ถ้าหลายองค์กรอยากฝึกโมเดลร่วมกันโดยไม่รวมข้อมูลดิบไว้ที่เดียว แล้วบล็อกเชนเข้ามาช่วยตรงไหน?\n\nBlockchain and AI: The Intersection of Trust and Intelligence เปิดด้วย Federated Learning และการรักษาความเป็นส่วนตัว ก่อนพาไปดูการใช้ AI ร่วมกับบล็อกเชนในงานสุขภาพผ่านกรณีศึกษา รวมถึงข้อดีและข้อจำกัดของการนำไปใช้\n\nเหมาะกับทีมข้อมูลและสถาปนิกระบบที่กำลังคุยเรื่องความร่วมมือข้ามองค์กร เล่มนี้ช่วยแยกสองคำถามที่มักปนกัน: จะฝึกโมเดลร่วมกันอย่างไร และจำเป็นต้องมีบล็อกเชนเพื่อจัดการความไว้วางใจส่วนไหน",
     "firstComment": "https://www.amazon.com/dp/0367753278?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1BaC35GN-41CkwH1evI-EHCfLw_MiiVk8/view?usp=drivesdk"
@@ -525,7 +525,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "เข้าใจภาพสามมิติ\nเริ่มจากเข้าใจกล้อง",
     "image": "images/ai-machine-learning-b352d43c9bbbb7.png",
-    "caption": "เข้าใจภาพสามมิติ — เริ่มจากเข้าใจกล้อง\n\n3D Computer Vision: Foundations and Advanced Methodologies\n\nเหมาะกับนักศึกษา Computer Vision ที่กำลังขยับจากภาพสองมิติไปโจทย์สามมิติ เล่มนี้วางกรอบการมองเห็นด้วยคอมพิวเตอร์ก่อนเข้าสู่การคาลิเบรตกล้องและเรขาคณิตของการฉายภาพ เหมาะอ่านเพื่อจับความเชื่อมโยงระหว่างกล้องกับโลกสามมิติ",
+    "caption": "ภาพสองมิติบอกได้ว่าวัตถุอยู่ตรงไหนในภาพ แต่ถ้าต้องรู้ว่าอยู่ห่างจากกล้องแค่ไหน จะเอาความลึกมาจากไหน?\n\n3D Computer Vision: Foundations and Advanced Methodologies เริ่มจากเรขาคณิตการฉายภาพและการสอบเทียบกล้อง ก่อนเข้าสู่การเก็บภาพความลึกด้วยวิธีอย่าง Time of Flight และ LiDAR\n\nเหมาะกับนักพัฒนา Computer Vision และหุ่นยนต์ที่เริ่มออกแบบระบบรับรู้สามมิติ อ่านเพื่อแยกให้ออกว่าอะไรขึ้นกับแบบจำลองและการตั้งค่ากล้อง และอะไรขึ้นกับวิธีวัดระยะของเซนเซอร์",
     "firstComment": "https://www.amazon.com/dp/9811976058?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Imj3jKIUKZtwy_xDUhrhDBAE27fDq77K/view?usp=drivesdk"
@@ -539,7 +539,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "5G ใช้คลื่นอย่างไร?\nมองต่อถึงเครือข่ายไร้สายยุคถัดไป",
     "image": "images/network-cloud-devops-1607409fa54bbb.png",
-    "caption": "5G ใช้คลื่นอย่างไร? — มองต่อถึงเครือข่ายไร้สายยุคถัดไป\n\n5G and Beyond\n\nเหมาะกับนักศึกษาโทรคมนาคมที่ต้องการมองเครือข่ายมือถือในภาพกว้าง เล่มนี้ชวนสำรวจวิวัฒนาการของเทคโนโลยีสื่อสาร การใช้ทรัพยากรคลื่นใน 5G และโจทย์ของเครือข่ายไร้สาย",
+    "caption": "เปลี่ยนเป็น 5G แล้วทำไมบริการ IoT ยังติดคอขวดได้? คุณภาพสัญญาณที่ปลายทางเป็นเพียงส่วนหนึ่งของโจทย์\n\n5G and Beyond เชื่อมวิวัฒนาการเครือข่ายมือถือเข้ากับ IoT แล้วลงไปดูสถาปัตยกรรมและโปรโตคอลสำหรับใช้คลื่นความถี่ ตลอดจนการปรับปรุงลิงก์ไร้สายที่เชื่อมสถานีฐานกลับสู่เครือข่าย มีกรณีการใช้ 5G กับเกษตร 4.0 ให้เห็นโจทย์นอกห้องทดลองด้วย\n\nเหมาะกับวิศวกรเครือข่ายและทีมวางแผน IoT ที่อยากแยกให้ชัดว่า ก่อนเลือก 5G ควรถามอะไรเกี่ยวกับคลื่น ลิงก์เชื่อมกลับ และความต้องการของงานจริง",
     "firstComment": "https://www.amazon.com/dp/9819936675?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1EDI_KuhGMrSHkhe1OFh2AjVWEvk-NBYA/view?usp=drivesdk"
@@ -553,7 +553,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "เมื่อชิปต้องพึ่งพาได้\nความทนทานเป็นโจทย์ออกแบบ",
     "image": "images/systems-os-embedded-iot-b8463aa9ce4784.png",
-    "caption": "เมื่อชิปต้องพึ่งพาได้ — ความทนทานเป็นโจทย์ออกแบบ\n\nDependable Embedded Systems\n\nเหมาะกับวิศวกรและนักศึกษาระบบฝังตัวที่สนใจความเชื่อถือได้ของระบบ หนังสือชวนทำความรู้จักความทนทานของระบบบนชิปและโจทย์ระบบที่รองรับภารกิจซึ่งมีระดับความวิกฤตต่างกัน",
+    "caption": "ถ้าหน่วยความจำผิดพลาดเป็นครั้งคราว หรือชิปร้อนขึ้นระหว่างทำงาน ควรรับมือที่ฮาร์ดแวร์ ระบบปฏิบัติการ หรือซอฟต์แวร์?\n\nDependable Embedded Systems มองความทนทานข้ามชั้นของระบบ ตั้งแต่การจัดการความร้อนในชิปหลายหน่วยประมวลผล ไปจนถึงการแก้ข้อผิดพลาดของหน่วยความจำด้วยซอฟต์แวร์ และการจัดสรรทรัพยากรเพื่อเพิ่มความเชื่อถือได้\n\nเหมาะกับวิศวกร Embedded และสถาปนิกระบบที่ต้องทบทวนว่าความผิดพลาดชนิดใดควรรับมือที่ชั้นไหน แทนที่จะผลักภาระทั้งหมดให้ส่วนใดส่วนหนึ่งของระบบ",
     "firstComment": "https://www.amazon.com/dp/3030520161?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1K_cOto0MCUwOfdQqyNZtXWa2oMtE4SfF/view?usp=drivesdk"
@@ -567,7 +567,7 @@
     "subcategoryId": "blockchain-web3",
     "hook": "เมื่อ IoT ต้องแชร์ข้อมูล\nความปลอดภัยต้องคิดตั้งแต่โครงข่าย",
     "image": "images/blockchain-web3-bbf480f110f382.png",
-    "caption": "เมื่อ IoT ต้องแชร์ข้อมูล — ความปลอดภัยต้องคิดตั้งแต่โครงข่าย\n\nBlockchain and Digital Twin Enabled IoT Networks: Privacy and Security Perspectives\n\nเหมาะกับคนทำ IoT ที่อยากเห็นทางเลือกด้านสถาปัตยกรรมและการคุ้มครองข้อมูล สารบัญมีทั้งตัวอย่างการแชร์ไฟล์แบบเพียร์ทูเพียร์ผ่านบล็อกเชน เครือข่ายที่กำหนดด้วยซอฟต์แวร์ และประเด็นความเป็นส่วนตัวของระบบ",
+    "caption": "เมื่อ Digital Twin ใช้ข้อมูลจากเซนเซอร์เพื่อสะท้อนสภาพหน้างาน เราจะดูแลข้อมูลโดยไม่สับสนว่าปัญหาอยู่ที่ตัวเซนเซอร์ เครือข่าย หรือระบบแบ่งปันข้อมูลได้อย่างไร?\n\nBlockchain and Digital Twin Enabled IoT Networks มีทั้งกรณีใช้ Digital Twin ติดตามสภาพโครงสร้าง บทสถาปัตยกรรม IoT ร่วมกับ SDN และบทว่าด้วยความปลอดภัยและความเป็นส่วนตัวของระบบ IoT ที่ใช้บล็อกเชน\n\nเหมาะกับทีม IoT และผู้วางระบบ Digital Twin ที่อยากรู้ว่าควรตั้งคำถามเรื่องการไหลของข้อมูลและสิทธิ์เข้าถึงที่จุดไหน ก่อนตัดสินใจนำบล็อกเชนมาเพิ่มในระบบ",
     "firstComment": "https://www.amazon.com/dp/1032517514?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1z38Z5t02UjTz7nj5dOsBbX91qRazhQki/view?usp=drivesdk"
@@ -581,7 +581,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "ข้อมูลสามมิติมีหลายแบบ\nจากกลุ่มจุดไปถึงโมเดลตาข่าย",
     "image": "images/ai-machine-learning-92d65c2bb74bcc.png",
-    "caption": "ข้อมูลสามมิติมีหลายแบบ — จากกลุ่มจุดไปถึงโมเดลตาข่าย\n\n3D Deep Learning with Python\n\nเหมาะกับคนที่ทำ Deep Learning ด้วย Python อยู่แล้วและอยากเริ่มงานสามมิติ เล่มนี้ช่วยให้เห็นว่ากลุ่มจุด ตาข่ายสามมิติ และสนามรังสีเป็นวิธีแทนข้อมูลคนละแบบ และนำไปสู่โจทย์การสร้างแบบจำลองต่างกันอย่างไร",
+    "caption": "ได้กลุ่มจุดจากการสแกนมาแล้ว แต่จะเปลี่ยนจุดกระจัดกระจายให้เป็นพื้นผิว หรือสร้างภาพจากมุมมองใหม่ได้อย่างไร? สองโจทย์นี้ไม่ได้ใช้ข้อมูลสามมิติแบบเดียวกันเสมอไป\n\n3D Deep Learning with Python พาแยกความต่างของ point cloud กับ voxel แล้วไปดูการปรับ mesh ให้เข้ากับกลุ่มจุด ก่อนต่อยอดสู่ differentiable rendering และ NeRF\n\nเหมาะกับคนที่ใช้ Python หรือ PyTorch อยู่แล้วและอยากเริ่มทำงานสามมิติ อ่านเพื่อเลือกจุดเริ่มต้นให้ตรงงานว่าเราต้องการพื้นผิวที่นำไปใช้ต่อ หรือภาพจากมุมที่กล้องไม่ได้ถ่ายไว้",
     "firstComment": "https://www.amazon.com/dp/1803247827?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1Nm6HdJAhMRKNmdkNeUawzYclUS1Krqqv/view?usp=drivesdk"
@@ -595,7 +595,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "5G ไปถึงโรงงานอย่างไร?\nเริ่มจากความต้องการของแต่ละงาน",
     "image": "images/network-cloud-devops-070549b5e459ae.png",
-    "caption": "5G ไปถึงโรงงานอย่างไร? — เริ่มจากความต้องการของแต่ละงาน\n\n5G-Enabled Industrial IoT Networks\n\nเหมาะกับวิศวกรเครือข่ายและทีมวางระบบ IoT อุตสาหกรรม เล่มนี้จัดหัวข้อจากข้อกำหนดของเครือข่ายไปสู่กรณีใช้งาน 5G NR รวมถึงศูนย์ขนส่งและโลจิสติกส์ ช่วยตั้งคำถามว่าก่อนเลือกเครือข่ายต้องรู้ลักษณะงานอะไรบ้าง",
+    "caption": "วิดีโอจากกล้อง หุ่นยนต์ที่ต้องตอบสนองทันที และเซนเซอร์จำนวนมาก ต่างต้องการเครือข่ายแบบเดียวกันจริงหรือ?\n\n5G-Enabled Industrial IoT Networks แยกข้อกำหนด eMBB, URLLC และ mMTC แล้วเชื่อมกับงานวิดีโอไร้สาย การควบคุมเครื่องจักรจากระยะไกล และระบบอัตโนมัติ พร้อมบทว่าด้วยการใช้งาน LTE-M และ NB-IoT ที่มีอยู่แล้ว\n\nเหมาะกับทีมโรงงานและวิศวกรเครือข่ายที่กำลังทำข้อกำหนดโครงการ ใช้ตั้งต้นคุยว่าแต่ละงานต้องการแบนด์วิดท์สูง ความหน่วงต่ำ หรือรองรับอุปกรณ์จำนวนมาก และควรประเมินทางเลือกไหนก่อนลงทุน",
     "firstComment": "https://www.amazon.com/dp/1630818550?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1bor9HSRFNvcsF31x87CVSEtJG6QeIMCb/view?usp=drivesdk"
@@ -609,7 +609,7 @@
     "subcategoryId": "programming-software-engineering",
     "hook": "คอมพิวเตอร์เริ่มจากอะไร?\nก่อนยุคไมโครโปรเซสเซอร์",
     "image": "images/programming-software-engineering-10b00862c2b270.png",
-    "caption": "คอมพิวเตอร์เริ่มจากอะไร? — ก่อนยุคไมโครโปรเซสเซอร์\n\nA Brief History of Computing\n\nเหมาะกับนักศึกษาและนักพัฒนาที่อยากอ่านเบื้องหลังวิวัฒนาการของคอมพิวเตอร์ เล่มนี้เริ่มด้วยคำถามว่าเครื่องแบบไหนนับเป็นคอมพิวเตอร์ แล้วพาเทียบเครื่องแอนะล็อกกับพัฒนาการที่นำมาถึงยุคไมโครโปรเซสเซอร์",
+    "caption": "เครื่องคิดเลขกับคอมพิวเตอร์ต่างกันตรงไหน? ถ้าเริ่มเล่าที่ไมโครโปรเซสเซอร์ เราอาจพลาดแนวคิดสำคัญที่เกิดขึ้นก่อนมันมานาน\n\nA Brief History of Computing ย้อนตั้งแต่การคำนวณในอารยธรรมยุคต้น ผ่านเลขฐานสอง เครื่อง Difference Engine และแนวคิด Analytical Engine แล้วเชื่อมมาถึงคอมพิวเตอร์ดิจิทัลยุคแรก รวมถึงสถาปัตยกรรม von Neumann\n\nเหมาะกับนักเรียน ครู และคนสายซอฟต์แวร์ที่อยากปูพื้นประวัติศาสตร์คอมพิวเตอร์แบบเห็นความเชื่อมโยง ไม่ใช่แค่จำปีหรือชื่อเครื่อง แต่แยกได้ว่าแต่ละยุคเปลี่ยนวิธีแทนข้อมูลหรือสั่งงานเครื่องอย่างไร",
     "firstComment": "https://www.amazon.com/dp/3030665984?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/13t9lCfm-_k5Pom2NxMeUorHhVZ5fVRfe/view?usp=drivesdk"
@@ -623,7 +623,7 @@
     "subcategoryId": "blockchain-web3",
     "hook": "โหนดเห็นพ้องกันอย่างไร?\nปูพื้นจากระบบแบบกระจาย",
     "image": "images/blockchain-web3-1db72ccd8a01f7.png",
-    "caption": "โหนดเห็นพ้องกันอย่างไร? — ปูพื้นจากระบบแบบกระจาย\n\nBlockchain Consensus\n\nเหมาะกับนักพัฒนาที่รู้จักบล็อกเชนแล้วแต่อยากเข้าใจฐานของกลไกฉันทามติ เล่มนี้เริ่มจากการแยกแนวคิดงานขนานและระบบแบบกระจาย ก่อนพิจารณาว่าเวลาและลำดับเหตุการณ์สำคัญอย่างไรเมื่อระบบมีหลายโหนด",
+    "caption": "ถ้าแต่ละเครื่องเห็นข้อมูลไม่พร้อมกัน แล้วเครือข่ายจะตกลงได้อย่างไรว่าสถานะไหนคือสถานะล่าสุด? Blockchain Consensus พาเริ่มจากโจทย์นี้ก่อนลงรายละเอียดเรื่องบล็อกเชน\n\nสารบัญไล่จากข้อแลกเปลี่ยนในระบบกระจายตาม CAP และโจทย์การหาฉันทามติแบบไบแซนไทน์ ไปถึงโปรโตคอลคลาสสิกอย่าง Paxos และ Raft แล้วจึงต่อยอดไปยัง Proof of Stake\n\nเหมาะกับนักพัฒนาและสถาปนิกระบบที่อยากอ่านสเปกโปรโตคอลให้เห็นว่า แต่ละแนวทางแก้ปัญหาการตกลงร่วมกันภายใต้สมมติฐานแบบไหน",
     "firstComment": "https://www.amazon.com/dp/1484281780?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1lhgdL_JgBGuvmN5DCu2SGx1hhLeCzIrl/view?usp=drivesdk"
@@ -637,7 +637,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "AI เคยคิดต่างจากวันนี้\nย้อนจากระบบสัญลักษณ์ถึงหุ่นยนต์",
     "image": "images/ai-machine-learning-c6f7fc67b23a10.png",
-    "caption": "AI เคยคิดต่างจากวันนี้ — ย้อนจากระบบสัญลักษณ์ถึงหุ่นยนต์\n\n50 Years of Artificial Intelligence\n\nเหมาะกับคนที่ใช้ AI อยู่แล้วและอยากเข้าใจความคิดเบื้องหลังหลายยุค รวมบทความว่าด้วยสมมติฐานระบบสัญลักษณ์ แนวคิดที่มองว่าการมีร่างกายสำคัญต่อความฉลาด และวิวัฒนาการของหุ่นยนต์มนุษย์",
+    "caption": "ถ้ารู้จัก AI ผ่านแชตบอตอย่างเดียว เราอาจพลาดคำถามเก่าแต่ยังน่าคิด: ความฉลาดมาจากการจัดการสัญลักษณ์ หรือเกิดจากการลงมือและโต้ตอบกับโลก? 50 Years of Artificial Intelligence ชวนย้อนดูว่าแต่ละสายวิจัยตั้งโจทย์นี้ต่างกันอย่างไร\n\nสารบัญมีทั้งบทสะท้อนประวัติศาสตร์ AI สมมติฐานเรื่องระบบสัญลักษณ์ งานด้านความฉลาดที่ผูกกับร่างกาย และพัฒนาการของหุ่นยนต์ฮิวแมนนอยด์เชิงวิวัฒนาการ\n\nเหมาะกับนักศึกษาและคนทำงาน AI ที่อยากได้แผนที่ความคิดไว้อ่านงานวิจัยต่อ และเห็นว่าแนวคิดเรื่องความฉลาดไม่ได้เริ่มที่โมเดลภาษายุคนี้",
     "firstComment": "https://www.amazon.com/dp/3540772952?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1UshRMsGyvAyvAqfYUtjgvDGDaGWoMbl5/view?usp=drivesdk"
@@ -651,7 +651,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "จัดแอปหลายบริการ\nเริ่มกับ Docker Compose",
     "image": "images/network-cloud-devops-1fd9fe89cc0cda.png",
-    "caption": "จัดแอปหลายบริการ — เริ่มกับ Docker Compose\n\nA Developer’s Essential Guide to Docker Compose\n\nเหมาะกับนักพัฒนาที่รู้จัก Docker และอยากจัดการแอปที่มีหลายบริการ เล่มนี้เริ่มที่โครงสร้าง Compose แล้วใช้ตัวอย่าง REST API ภาษา Go ประกอบการตั้งค่าแอปและสภาพแวดล้อม",
+    "caption": "เปิด API ได้บนเครื่องตัวเอง แต่เพื่อนร่วมทีมต้องไล่ตั้งค่าทีละอย่างถึงจะรันได้เหมือนกัน? A Developer’s Essential Guide to Docker Compose พาเปลี่ยนขั้นตอนที่กระจัดกระจายให้มาอยู่ในคอนฟิกที่ทีมใช้ร่วมกันได้\n\nสารบัญเริ่มจากลองรันแอปด้วย Compose โดยใช้ REST API ที่เขียนด้วย Go และ Gin แล้วแยกให้เห็นบทบาทของค่าตั้งต้นจาก environment, เครือข่าย Docker และ volume ก่อนพาไปดูการเชื่อมไมโครเซอร์วิส\n\nเหมาะกับนักพัฒนาแบ็กเอนด์ที่อยากจัดสภาพแวดล้อมสำหรับพัฒนาบนเครื่อง และเข้าใจว่าคอนเทนเนอร์คุยกันอย่างไรกับข้อมูลควรเก็บไว้ตรงไหน",
     "firstComment": "https://www.amazon.com/dp/1803234369?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1WRU3rJysKu6vnPm9yhdUTolBjOfoleei/view?usp=drivesdk"
@@ -665,7 +665,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "เฟิร์มแวร์ SSD ทำอะไร?\nรู้จักชั้นที่อยู่ระหว่างซอฟต์แวร์กับแฟลช",
     "image": "images/systems-os-embedded-iot-51d24bd5ac721a.png",
-    "caption": "เฟิร์มแวร์ SSD ทำอะไร? — รู้จักชั้นที่อยู่ระหว่างซอฟต์แวร์กับแฟลช\n\nA Beginner’s Guide to SSD Firmware\n\nเหมาะกับวิศวกรซอฟต์แวร์และนักศึกษาที่เพิ่งเริ่มสนใจระบบจัดเก็บข้อมูล เล่มนี้เริ่มจากบทบาทของเฟิร์มแวร์ใน SSD และปูพื้นหน่วยความจำแฟลช ช่วยแยกว่ากำลังพูดถึงสื่อจัดเก็บหรือซอฟต์แวร์ที่ควบคุมมัน",
+    "caption": "สั่งเขียนไฟล์ลง SSD ดูเหมือนเป็นงานง่าย ๆ แต่ในชิป NAND การเขียนกับการลบไม่ได้ทำงานแบบเดียวกัน A Beginner’s Guide to SSD Firmware พาเปิดดูว่าทำไมเราต้องมีเฟิร์มแวร์คั่นกลาง\n\nสารบัญเริ่มจากบทบาทของเฟิร์มแวร์ แล้วลงไปดูความต่างของ NOR กับ NAND การจัดโครงสร้างและการระบุตำแหน่งใน NAND รวมถึงรอบเขียน–ลบ ก่อนต่อด้วยสถาปัตยกรรม 3D NAND\n\nเหมาะกับคนเริ่มสายเฟิร์มแวร์หรือระบบจัดเก็บข้อมูลที่อยากอ่านสเปก NAND แล้วเข้าใจว่า ข้อจำกัดของตัวชิปเกี่ยวข้องกับงานเฟิร์มแวร์ตรงไหน",
     "firstComment": "https://www.amazon.com/dp/148429887X?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1drX9WfKbY4XF5PpBPDLiNAGTdkyOjJG1/view?usp=drivesdk"
@@ -679,7 +679,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "โครงสร้างข้อมูลมีผลแค่ไหน?\nดูจากต้นทุนค้นหาและแทรกข้อมูล",
     "image": "images/data-science-big-data-91c1c7e05fb536.png",
-    "caption": "โครงสร้างข้อมูลมีผลแค่ไหน? — ดูจากต้นทุนค้นหาและแทรกข้อมูล\n\nA Common-Sense Guide to Data Structures and Algorithms\n\nเหมาะกับนักพัฒนาที่เขียนโปรแกรมได้แล้วแต่อยากเปรียบเทียบต้นทุนของวิธีเก็บข้อมูล เล่มนี้ใช้อาร์เรย์และเซตอธิบายว่าการอ่าน ค้นหา เพิ่ม หรือลบข้อมูลไวต่างกันอย่างไร",
+    "caption": "โค้ดผ่านทุกเทสต์ แต่พอข้อมูลโตกลับช้าจนใช้งานไม่ไหว จะเริ่มหาสาเหตุจากตรงไหน? A Common-Sense Guide to Data Structures and Algorithms ชวนดูว่าความช้ามาจากการเลือกวิธีค้น หรือจากวิธีจัดข้อมูลตั้งแต่แรก\n\nสารบัญเริ่มจากต้นทุนการอ่าน ค้น เพิ่ม และลบในอาร์เรย์ จากนั้นเปรียบเทียบการค้นแบบไล่ทีละรายการกับการค้นแบบทวิภาค แล้วใช้ Big O อธิบายว่าจำนวนขั้นตอนโตตามปริมาณข้อมูลอย่างไร\n\nเหมาะกับคนที่เขียนโปรแกรมได้แล้วและอยากใช้โครงสร้างข้อมูลอย่างมีเหตุผล เช่น ตัดสินใจว่าจะยอมจัดข้อมูลให้เรียงเพื่อให้ค้นได้เร็วขึ้นหรือไม่",
     "firstComment": "https://www.amazon.com/dp/1680507222?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1XIKCwPO-Cg4kjvNXSwNnL3OI0KzcLNtA/view?usp=drivesdk"
@@ -693,7 +693,7 @@
     "subcategoryId": "cybersecurity-cryptography",
     "hook": "เข้ารหัสอย่างมีหลักคิด\nปูพื้นจากทฤษฎีจำนวน",
     "image": "images/cybersecurity-cryptography-f0bba436a1d603.png",
-    "caption": "เข้ารหัสอย่างมีหลักคิด — ปูพื้นจากทฤษฎีจำนวน\n\nA Course in Cryptography\n\nเหมาะกับนักศึกษาคอมพิวเตอร์ที่อยากรู้เหตุผลทางคณิตศาสตร์ของการเข้ารหัส เล่มนี้มีทั้งทฤษฎีจำนวนเบื้องต้นและกรอบคิดเกี่ยวกับการแยกข้อความเข้ารหัสไม่ออก เหมาะกับการเรียนแนวคิดมากกว่าการเลือกเครื่องมือสำเร็จรูป",
+    "caption": "คำว่า ‘เข้ารหัสแล้ว’ ยังบอกไม่ครบว่าข้อมูลได้รับการปกป้องในความหมายไหน A Course in Cryptography ชวนเริ่มจากนิยามความปลอดภัยก่อนดูชนิดของการเข้ารหัส\n\nสารบัญปูความน่าจะเป็นแบบไม่ต่อเนื่อง ความซับซ้อนเชิงคำนวณ และทฤษฎีจำนวนพื้นฐาน แล้วพาแยกความลับสมบูรณ์ออกจากความปลอดภัยเชิงคำนวณ ก่อนเข้าสู่การเข้ารหัสแบบบล็อกและแบบสายธาร\n\nเหมาะกับนักศึกษาและนักพัฒนาที่อยากอ่านเอกสารด้านการเข้ารหัสให้เข้าใจว่า คำรับรองด้านความปลอดภัยแต่ละแบบหมายถึงอะไรและตั้งอยู่บนสมมติฐานแบบไหน",
     "firstComment": "https://www.amazon.com/dp/1470450550?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1AA7bFvRpEV9F6nY2I4s8Bb_47eoULZEv/view?usp=drivesdk"
@@ -707,7 +707,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "ระบบหุ่นยนต์เริ่มที่โหนด\nจัดระบบด้วยแนวคิดของ ROS 2",
     "image": "images/systems-os-embedded-iot-cd49e0fac9b416.png",
-    "caption": "ระบบหุ่นยนต์เริ่มที่โหนด — จัดระบบด้วยแนวคิดของ ROS 2\n\nA Very Informal Journey Through ROS 2\n\nเหมาะกับนักพัฒนาหุ่นยนต์ที่เริ่มใช้งาน ROS 2 แล้วอยากออกแบบตัวระบบ เล่มนี้แยกเรื่องโหนด คอมโพเนนต์ และลักษณะการทำงานที่คาดการณ์ได้ให้สำรวจทีละส่วน",
+    "caption": "ส่งข้อมูลจากเซ็นเซอร์ รับคำตอบครั้งเดียว หรือสั่งงานที่ต้องติดตามความคืบหน้า ไม่จำเป็นต้องใช้ช่องทางเดียวกันหมด A Very Informal Journey Through ROS 2 ชวนมองลักษณะงานก่อนเลือกอินเทอร์เฟซ\n\nสารบัญพาเริ่มจาก Node, Components และ Managed Nodes แล้วเปรียบเทียบ Topics, Services และ Actions พร้อมหัวข้อว่าควรใช้แต่ละแบบเมื่อไร\n\nเหมาะกับคนเริ่มทำโปรเจกต์หุ่นยนต์ที่อยากวางขอบเขตแต่ละส่วนของระบบ และเลือกวิธีให้แต่ละส่วนสื่อสารกันตามงานที่ต้องทำ",
     "firstComment": "https://books.google.com/books?id=ldeuEAAAQBAJ\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1YfnWu-gNauYe1ShxlYG0N2wfb-PvGV0T/view?usp=drivesdk"
@@ -721,7 +721,7 @@
     "subcategoryId": "algorithms-data-structures",
     "hook": "อัลกอริทึมเร็วแค่ไหน?\nเทียบทั้งเวลาและหน่วยความจำ",
     "image": "images/algorithms-data-structures-027c45e87158f4.png",
-    "caption": "อัลกอริทึมเร็วแค่ไหน? — เทียบทั้งเวลาและหน่วยความจำ\n\nAlgorithm and Design Complexity\n\nเหมาะกับนักศึกษาที่เริ่มวิเคราะห์ประสิทธิภาพของอัลกอริทึม เล่มนี้วางโจทย์การแลกกันระหว่างเวลาและพื้นที่ อธิบายสัญกรณ์ Big-O และพาเข้าแนวคิดสมการเวียนเกิดที่ใช้วิเคราะห์อัลกอริทึม",
+    "caption": "สองวิธีแก้โจทย์ได้เหมือนกัน แต่พอข้อมูลใหญ่ขึ้น วิธีหนึ่งกินเวลามาก อีกวิธีกินหน่วยความจำ แล้วจะเลือกอย่างไร? Algorithm and Design Complexity ให้เครื่องมือสำหรับชั่งข้อแลกเปลี่ยนก่อนลงมือเขียนโค้ด\n\nสารบัญเริ่มจากการวิเคราะห์เวลาเทียบกับพื้นที่เก็บข้อมูลและการใช้ Big O แล้วพาไปดูการแบ่งปัญหาอย่าง Merge Sort วิธีแบบ greedy และ dynamic programming ผ่านโจทย์อย่างการหาเส้นทางสั้นสุดระหว่างทุกคู่\n\nเหมาะกับนักศึกษาและโปรแกรมเมอร์ที่อยากอธิบายได้ว่า วิธีที่เลือกคุ้มกับเวลาและหน่วยความจำแค่ไหน ไม่ใช่แค่ตอบว่าโค้ดรันผ่าน",
     "firstComment": "https://www.amazon.com/dp/1032409320?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/11C_v0kGBn3IWjvoK3dKr0igR__OqWW0z/view?usp=drivesdk"
@@ -735,7 +735,7 @@
     "subcategoryId": "data-science-big-data",
     "hook": "เริ่ม Data Science ตรงไหน?\nแยกชนิดข้อมูลให้ถูกก่อน",
     "image": "images/data-science-big-data-1c44cbb349ebba.png",
-    "caption": "เริ่ม Data Science ตรงไหน? — แยกชนิดข้อมูลให้ถูกก่อน\n\nA Friendly Guide to Data Science\n\nเหมาะกับผู้เริ่ม Data Science ที่ยังไม่แน่ใจว่าจะจัดการข้อมูลอย่างไร หนังสือเริ่มจากชนิดของข้อมูลเชิงกลุ่มและเชิงตัวเลขก่อนเข้าหัวข้อการแปลงข้อมูล ช่วยวางพื้นฐานก่อนเลือกวิธีวิเคราะห์",
+    "caption": "เปิดไฟล์มาเจอทั้งตัวเลข ชื่อหมวด และข้อมูลที่เก็บมาไม่เหมือนกัน จะเริ่มวิเคราะห์โดยไม่สรุปผิดตั้งแต่ต้นได้อย่างไร? A Friendly Guide to Data Science เริ่มจากการรู้จักสิ่งที่อยู่ในมือก่อนเลือกสถิติหรือกราฟ\n\nสารบัญแยกข้อมูลเชิงหมวดหมู่ออกจากข้อมูลเชิงปริมาณ และข้อมูลดิบออกจากข้อมูลที่คำนวณต่อ พร้อมประเด็นคุณภาพข้อมูล จากนั้นใช้สถิติเชิงพรรณนาและฮิสโตแกรมทำความรู้จักชุดข้อมูล ก่อนปูต่อไปยังความน่าจะเป็นพื้นฐาน\n\nเหมาะกับคนเริ่มวิเคราะห์ข้อมูลและคนทำรายงานที่อยากเลือกวิธีสรุปให้ตรงชนิดข้อมูล แล้วอธิบายให้คนอื่นเข้าใจว่าตัวเลขกำลังบอกอะไร",
     "firstComment": "https://www.amazon.com/dp/B0DJSBBZG9?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1hHEXF4BRL98xsnvSzNzo9mFeYk5j4NG4/view?usp=drivesdk"
@@ -749,7 +749,7 @@
     "subcategoryId": "network-cloud-devops",
     "hook": "วินิจฉัยซอฟต์แวร์บน Linux\nมองผ่าน API และดีบักเกอร์",
     "image": "images/network-cloud-devops-b998bd1cf3bc7f.png",
-    "caption": "วินิจฉัยซอฟต์แวร์บน Linux — มองผ่าน API และดีบักเกอร์\n\nAccelerated Linux API for Software Diagnostics\n\nเหมาะกับวิศวกรที่ต้องตรวจปัญหาของโปรแกรมบน Linux หนังสือจัดพื้นฐาน Linux API คู่กับแบบฝึกหัด GDB และประเด็นด้านสถาปัตยกรรม x64 กับ A64 เพื่อให้มีกรอบสำหรับอ่านผลการวินิจฉัย",
+    "caption": "ตอนโปรแกรมบน Linux ทำงานผิดคาด ข้อความในแอปอย่างเดียวอาจไม่พอจะบอกว่า ควรย้อนดูการเรียกใช้ระบบตรงไหน Accelerated Linux API for Software Diagnostics ใช้ Linux API เป็นจุดตั้งต้นของการวินิจฉัย\n\nสารบัญมีทั้งการจัดหมวด Linux API ความสัมพันธ์ระหว่าง API กับภาษาเขียนโปรแกรม และแบบฝึกด้วย GDB กับ WinDbg โดยมีบริบทสถาปัตยกรรม x64 และ A64\n\nเหมาะกับนักพัฒนาระบบและคนดูแลซอฟต์แวร์ Linux ที่อยากฝึกอ่านเบาะแสจากดีบักเกอร์ แล้วตั้งคำถามให้เจาะจงขึ้นว่าโปรแกรมกำลังคุยกับระบบปฏิบัติการผ่านส่วนไหน",
     "firstComment": "https://www.amazon.com/dp/191263662X?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1qzm--oaQO7x6Plj3SyOcE0ttgDMcVV_C/view?usp=drivesdk"
@@ -763,7 +763,7 @@
     "subcategoryId": "systems-os-embedded-iot",
     "hook": "เมื่อโปรแกรมล้มบน Linux\nทำความรู้จักหลักฐานใน Core Dump",
     "image": "images/systems-os-embedded-iot-51d342a510050d.png",
-    "caption": "เมื่อโปรแกรมล้มบน Linux — ทำความรู้จักหลักฐานใน Core Dump\n\nAccelerated Linux Core Dump Analysis\n\nเหมาะกับนักพัฒนาที่ต้องหาสาเหตุหลังโปรแกรมล้ม หนังสือครอบคลุมการเก็บ Core Dump การอ่านโค้ดระดับคำสั่งบน x64 และ ARM64 และมีแบบฝึกหัดสำหรับฝึกอ่านหลักฐาน",
+    "caption": "โปรแกรมบน Linux ล้มตอนที่ไม่มีใครเฝ้า และลองรันใหม่ก็ไม่เจออาการเดิม จะใช้หลักฐานที่เหลืออยู่ยังไง? Accelerated Linux Core Dump Analysis พาเริ่มจาก core dump ที่บันทึกสถานะโปรแกรมขณะล้ม\n\nสารบัญครอบคลุมการเก็บ core dump การอ่านคำสั่งที่ถอดออกมาบน x64 และ ARM64 และแบบฝึกวิเคราะห์ด้วย GDB และ WinDbg\n\nเหมาะกับนักพัฒนาระบบและทีมดูแลบริการ Linux ที่อยากฝึกย้อนดูสถานะโปรแกรมจากหลักฐานที่เก็บไว้ โดยไม่ต้องรอให้ปัญหาเกิดซ้ำก่อนเริ่มตรวจ",
     "firstComment": "https://www.amazon.com/dp/191263659X?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1NVGSxulqUXz1UvmLgLpn_S-22ZdKIdZb/view?usp=drivesdk"
@@ -777,7 +777,7 @@
     "subcategoryId": "algorithms-data-structures",
     "hook": "ออกแบบอัลกอริทึมให้เป็น\nเริ่มจากหลักพิสูจน์ที่ใช้บ่อย",
     "image": "images/algorithms-data-structures-48b2cd025c8062.png",
-    "caption": "ออกแบบอัลกอริทึมให้เป็น — เริ่มจากหลักพิสูจน์ที่ใช้บ่อย\n\nAlgorithm Design: A Methodological Approach\n\nเหมาะกับนักศึกษาที่อยากเสริมเหตุผลเบื้องหลังการออกแบบอัลกอริทึม เล่มนี้เปิดด้วยเครื่องมืออย่างการพิสูจน์โดยอุปนัยและสมการเวียนเกิด ก่อนนำไปใช้คิดแก้โจทย์อย่างเป็นระบบ",
+    "caption": "มีอัลกอริทึมในใจแล้ว แต่จะรู้ได้อย่างไรว่ามันถูกทุกกรณี หรือแค่บังเอิญผ่านตัวอย่าง? Algorithm Design: A Methodological Approach วางการออกแบบไว้คู่กับการพิสูจน์และการวิเคราะห์ความซับซ้อน\n\nสารบัญเริ่มจากการให้เหตุผลด้วยการพิสูจน์แบบขัดแย้งและแบบอุปนัย แล้วไปดูต้นทุนของอัลกอริทึม ก่อนแยกแนวทางออกแบบอย่าง greedy, divide and conquer และ dynamic programming\n\nเหมาะกับคนที่รู้จักอัลกอริทึมพื้นฐานและอยากขยับจากการจำสูตรไปสู่การออกแบบคำตอบที่อธิบายได้ทั้งความถูกต้องและต้นทุนเมื่อโจทย์โตขึ้น",
     "firstComment": "https://www.amazon.com/dp/1032369396?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1-u1oFnSsZEzZe_QHs79d7kEWxalBaxoa/view?usp=drivesdk"
@@ -791,7 +791,7 @@
     "subcategoryId": "ai-machine-learning",
     "hook": "เริ่ม NLP จากตัวภาษา\nทำความรู้จักเสียงและรูปเขียน",
     "image": "images/ai-machine-learning-d1b25f07f8c9d1.png",
-    "caption": "เริ่ม NLP จากตัวภาษา — ทำความรู้จักเสียงและรูปเขียน\n\nA Course in Natural Language Processing\n\nเหมาะกับผู้เรียน NLP ที่อยากเข้าใจมุมภาษาศาสตร์ ไม่ได้มองแค่ตัวโมเดล สารบัญเริ่มจากหลักของภาษาและระบบเสียง ไปถึงหัวข้อเกี่ยวกับรูปเขียนและการแบ่งคำที่ปลายบรรทัด เหมาะใช้อ่านเพื่อเห็นว่าข้อความมีรายละเอียดอะไรที่ต้องจัดการ",
+    "caption": "คำที่ออกเสียงต่างกันนิดเดียวอาจเปลี่ยนความหมาย แต่หลายครั้งความต่างที่ได้ยินก็ไม่ได้ทำให้กลายเป็นอีกคำ แล้วระบบประมวลผลภาษาควรแยกสองกรณีนี้อย่างไร? A Course in Natural Language Processing ชวนกลับมาที่หลักภาษาศาสตร์ก่อนเลือกเครื่องมือ\n\nสารบัญเริ่มจากหลักเรื่องรูปภาษากับความหมาย แล้วแยกการศึกษาการออกเสียงออกจากการศึกษาหน่วยเสียง มีหัวข้อเฉพาะเรื่องพยางค์ การลงเสียงหนัก และวรรณยุกต์ รวมถึงการวิเคราะห์รูปเขียน\n\nเหมาะกับนักศึกษาและนักพัฒนางานข้อความหรือเสียงพูดที่อยากระบุให้ชัดว่าปัญหาที่เจออยู่ในระดับเสียง ระบบเสียง หรือรูปเขียน ก่อนนิยามว่าจะให้ระบบแยกอะไร",
     "firstComment": "https://www.amazon.com/dp/3031272250?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1aAtLtQSfEPp7o261nrHIFGL0yZ7kW3Wy/view?usp=drivesdk"
@@ -805,7 +805,7 @@
     "subcategoryId": "blockchain-web3",
     "hook": "บล็อกเชนช่วยจัดการข้อมูลคาร์บอนเครดิตได้อย่างไร?",
     "image": "images/blockchain-environmental-sustainability.png",
-    "caption": "บล็อกเชนช่วยจัดการข้อมูลคาร์บอนเครดิตได้อย่างไร?\n\nApplications of Blockchain and Computational Intelligence in Environmental Sustainability ชวนมองบล็อกเชนนอกโลกคริปโต ผ่านโจทย์ด้านสิ่งแวดล้อม ตั้งแต่การจัดการคาร์บอนเครดิตและการรายงานความยั่งยืน ไปจนถึงพลังงานหมุนเวียนและห่วงโซ่อุปทานอาหาร\n\nเหมาะกับนักศึกษาบัณฑิตศึกษาและนักวิจัยสายคอมพิวเตอร์หรือสิ่งแวดล้อมที่กำลังหาโจทย์ข้ามสาขา เล่มนี้ช่วยให้เห็นว่าบล็อกเชนถูกนำไปพิจารณาใช้กับโจทย์แบบไหน และชวนคิดต่อว่า ข้อมูลอะไรควรตรวจสอบย้อนกลับได้ และตรงไหนที่บล็อกเชนอาจช่วยได้\n\n#Blockchain #Sustainability #หนังสือน่าอ่าน",
+    "caption": "ถ้าข้อมูลด้านสิ่งแวดล้อมมาจากหลายองค์กร แล้วใครตรวจสอบที่มาของตัวเลขได้บ้าง? Applications of Blockchain and Computational Intelligence in Environmental Sustainability ชวนมองบล็อกเชนผ่านโจทย์เรื่องการตรวจสอบย้อนกลับและความโปร่งใส\n\nสารบัญยกกรณีพลังงานหมุนเวียน เศรษฐกิจหมุนเวียน การรายงานความยั่งยืน และคาร์บอนเครดิต ให้เห็นว่าประเด็นเรื่องข้อมูลในแต่ละงานต่างกันอย่างไร\n\nเหมาะกับทีมความยั่งยืนและทีมเทคโนโลยีที่กำลังประเมินโครงการร่วมหลายฝ่าย และอยากเริ่มจากการระบุว่าข้อมูลอะไรควรตรวจสอบได้ ใครต้องตรวจ และบล็อกเชนจะช่วยตรงไหน",
     "firstComment": "https://www.amazon.com/dp/1032815132?tag=deepresourcea-20\n\nชอบคอนเทนต์นี้ สนับสนุนกันได้ครับ ❤️\n\nสมัครสมาชิก Chai AI FC พร้อมเข้าถึง E-book, PDF, Prompt และคอนเทนต์ Exclusive ที่อัปเดตเป็นประจำ\n\n👉 https://www.facebook.com/chai.thamtaro/subscribenow",
     "publicEbookLinks": {
       "PDF/EPUB": "https://drive.google.com/file/d/1mJ7Akj6HAI4EpE7c3JlZaLL-pUKSSfQl/view?usp=drivesdk"
