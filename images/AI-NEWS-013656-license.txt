@@ -1,6 +1,0 @@
-Image: vsc-manage-models-option.png by GitHub Docs
-Source page: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/change-the-chat-model
-Original image: https://raw.githubusercontent.com/github/docs/main/assets/images/help/copilot/vsc-manage-models-option.png
-CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
-License scope: https://github.com/github/docs#license
-Changes: resized and composited on a 4:3 gradient cover, with Thai headline and AI News badge added. The documentation screenshot shows an older model list and does not depict GPT-6.3 Astra.
