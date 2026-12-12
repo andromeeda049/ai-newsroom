@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post Preview — 127 ข่าว</title>
+<title>Post Preview — 128 ข่าว</title>
 <style>
   :root{
     --bg:#0d0f13; --card:#171a21; --card2:#1d222b; --line:#2a313d;
@@ -155,7 +155,7 @@
   <div class="clipnote" id="clipnote"></div>
   <div class="top">
     <h1>Post Preview</h1>
-    <div class="counter"><b id="cNow">1</b> / <span id="cTot">127</span></div>
+    <div class="counter"><b id="cNow">1</b> / <span id="cTot">128</span></div>
   </div>
 
   <div class="stage">
@@ -184,7 +184,7 @@
 <script>
 (async function(){
 let POSTS = [];
-try{ POSTS = await (await fetch("posts.json?v=4136af40", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
+try{ POSTS = await (await fetch("posts.json?v=5e9c503a", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
 const HIDE_KEY = 'nr_posted_hidden';
 let hidden = new Set();
 hidden = new Set();
@@ -314,9 +314,16 @@ async function markPosted(el, i){
   setTimeout(() => location.reload(), 700);
 }
 
-const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164": ["2130364055021883784", "เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"], "AI-NEWS-007165": ["2130362678866538771", "วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"], "AI-NEWS-007166": ["2130331848635031768", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"], "AI-NEWS-007167": ["2130320297647603967", "ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"], "AI-NEWS-007168": ["2130317762203410540", "เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"], "AI-NEWS-006953": ["2130271218787860617", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"]});
+const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164": ["2130364055021883784", "เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"], "AI-NEWS-007165": ["2130362678866538771", "วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"], "AI-NEWS-007166": ["2130331848635031768", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"], "AI-NEWS-007167": ["2130320297647603967", "ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"], "AI-NEWS-007168": ["2130317762203410540", "เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"], "AI-NEWS-006953": ["2130271218787860617", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"], "AI-NEWS-013661": {"youtube_id": "3t8vW4eu6eM", "source_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/", "label": "วิดีโอสาธิต Datasette Agent โดย Simon Willison"}});
 function tcSourceMedia(p, compact){
   const media = TC_SOURCE_MEDIA[p.cid];
+  if(media && !Array.isArray(media) && p.surl === media.source_url && /^[A-Za-z0-9_-]{11}$/.test(media.youtube_id)){
+    const id = media.youtube_id;
+    return `<div class="tc-source">${p.hook && !compact ? `<p class="tc-hook">${esc(p.hook)}</p>` : ''}
+      <p>${esc(media.label)} · <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">บทความต้นทาง</a></p>
+      <iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(media.label)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer">เปิดเดโมบน YouTube</a></p></div>`;
+  }
   if(!media || p.surl !== 'https://x.com/testingcatalog/status/' + media[0]) return '';
   if(compact) return `<div class="tc-source"><p style="margin:0 0 6px"><b>ภาพหรือวิดีโอต้นฉบับจากโพสต์</b> · ${esc(media[1])} · <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">TestingCatalog บน X</a></p>
     <div data-tc-media="${media[0]}"></div><p style="margin:8px 0 0">หากสื่อไม่แสดง <a href="${esc(p.surl)}" target="_blank" rel="noopener noreferrer">เปิดดูบน X</a></p></div>`;
