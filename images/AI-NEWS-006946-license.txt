@@ -1,8 +1,3 @@
-AI-NEWS-006946 — ภาพปกประกอบข่าว AI Newsroom
-ภาพต้นฉบับ: https://www.androidauthority.com/wp-content/uploads/2026/12/The-Gemini-app-on-a-smartphone-with-the-Neon-model-selected-scaled.jpg
-หน้าเรื่อง: https://www.androidauthority.com/gemini-4-neon-explained-3743500/
-เครดิต: Android Authority
-วิธีใช้: ย่อ/ขยาย จัดกราเดียนต์ และเพิ่มข้อความภาษาไทย (Hook) เพื่อใช้บนเว็บ ai-newsroom
-การอนุญาต: เจ้าของเว็บ (Thongchai Thampueak) อนุญาตให้ตกแต่งและเผยแพร่พร้อมเครดิต 9 ธันวาคม 2569
-เอกสารนี้ไม่ใช่หลักฐานสิทธิ์จากผู้ถือสิทธิ์ต้นทาง
-sha256: 9d40894b906b12404a46621245a3b74e8d35ce4e405fb1df2d4095d9cd19702a
+Artwork: original data visualization made by AI Newsroom. No third-party images, logos, UI, or video frames were copied.
+Data source: https://deepmind.google/models/model-cards/gemini-4-neon/#evaluation
+กราฟวาดใหม่โดย AI Newsroom จากคะแนน Gemini 4 Neon ใน Model Card เดือนพฤศจิกายน 2569 ไม่ใช่ภาพหน้าจอหรือผลทดสอบของ AI Newsroom

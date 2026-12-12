@@ -1,0 +1,3 @@
+Artwork: original data visualization made by AI Newsroom. No third-party images, logos, UI, or video frames were copied.
+Data source: https://aistudio.google.com/docs/transcribe#parsing-output
+กราฟเวลารายคำวาดใหม่โดย AI Newsroom จากค่า start_offset และ end_offset ในตัวอย่าง REST ของคู่มือ Gemini API ไม่ใช่ภาพหน้าจอหรือผลทดสอบใหม่

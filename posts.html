@@ -184,7 +184,7 @@
 <script>
 (async function(){
 let POSTS = [];
-try{ POSTS = await (await fetch("posts.json?v=1cce01cc", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
+try{ POSTS = await (await fetch("posts.json?v=2172969b", {cache:"no-cache"})).json(); }catch(e){ document.body.insertAdjacentHTML("afterbegin", "<p style=\"color:#f88;padding:16px\">โหลดข่าวไม่สำเร็จ ลองรีเฟรช</p>"); return; }
 const HIDE_KEY = 'nr_posted_hidden';
 let hidden = new Set();
 hidden = new Set();
@@ -314,7 +314,7 @@ async function markPosted(el, i){
   setTimeout(() => location.reload(), 700);
 }
 
-const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164": ["2130364055021883784", "เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"], "AI-NEWS-007165": ["2130362678866538771", "วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"], "AI-NEWS-007166": ["2130331848635031768", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"], "AI-NEWS-007167": ["2130320297647603967", "ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"], "AI-NEWS-007168": ["2130317762203410540", "เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"], "AI-NEWS-006953": ["2130271218787860617", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"], "AI-NEWS-007234": {"source_url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/", "x_url": "https://x.com/ChatGPT/status/2130424188087533570", "x_id": "2130424188087533570", "label": "วิดีโอแนะนำ Dotmail จาก ChatGPT"}, "AI-NEWS-010782": {"source_url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/", "x_url": "https://x.com/GoogleDeepMind/status/2131074195765227562", "x_id": "2131074195765227562", "label": "สื่อเปิดตัว Gemini Transcribe จาก Google DeepMind"}, "AI-NEWS-013660": {"source_url": "https://x.com/testingcatalog/status/2131540360912347574", "x_url": "https://x.com/guanlan/status/2131063914477842642", "x_id": "2131063914477842642", "label": "เดโม Fennec จากโพสต์เปิดตัวของทีม"}});
+const TC_SOURCE_MEDIA = Object.freeze({"AI-NEWS-007164": ["2130364055021883784", "เดโมจาก Google: แยกเลเยอร์และแก้ภาพด้วย Nano Banana 3"], "AI-NEWS-007165": ["2130362678866538771", "วิดีโอต้นทาง: สร้างเกม 3D ด้วย Aura"], "AI-NEWS-007166": ["2130331848635031768", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: เลือกรุ่น Muse Ember 1.1"], "AI-NEWS-007167": ["2130320297647603967", "ภาพแจ้งเตือนใน Gemini ช่วงเริ่มทยอยเปิด Nano Banana 3"], "AI-NEWS-007168": ["2130317762203410540", "เดโมจาก Claude: ตัวเชื่อมต่อ Intuit QuickBooks"], "AI-NEWS-006953": ["2130271218787860617", "ภาพหน้าจอที่ TestingCatalog เผยแพร่: คำสั่งทดลองใน Antigravity"], "AI-NEWS-007234": {"source_url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/", "x_url": "https://x.com/ChatGPT/status/2130424188087533570", "x_id": "2130424188087533570", "label": "วิดีโอแนะนำ Dotmail จาก ChatGPT"}, "AI-NEWS-013660": {"source_url": "https://x.com/testingcatalog/status/2131540360912347574", "x_url": "https://x.com/guanlan/status/2131063914477842642", "x_id": "2131063914477842642", "label": "เดโม Fennec จากโพสต์เปิดตัวของทีม"}});
 function tcSourceMedia(p, compact){
   const media = TC_SOURCE_MEDIA[p.cid];
   if(media && !Array.isArray(media) && p.surl === media.source_url && /^[A-Za-z0-9_-]{11}$/.test(media.youtube_id)){
