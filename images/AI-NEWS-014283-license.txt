@@ -1,0 +1,7 @@
+Source: Microsoft Visual Studio Code, Visual Studio Code 1.150, Multi-root workspace support
+Release notes: https://code.visualstudio.com/updates/v1_150#_multiroot-workspace-support-experimental
+Original demo: https://code.visualstudio.com/assets/updates/1_150/multi-root-workspace-2026120801.mp4
+Frame at 00:32
+Documentation license: https://github.com/microsoft/vscode-docs/blob/main/LICENSE.md
+CC BY 3.0 US: https://creativecommons.org/licenses/by/3.0/us/
+Changes: crop, resize, gradient, Thai hook, AI News badge.
