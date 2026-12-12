@@ -1,0 +1,6 @@
+Image by GitHub Docs
+Source page: https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-changes-with-github-copilot-in-github-desktop
+Original image: https://raw.githubusercontent.com/github/docs/main/assets/images/help/desktop/copilot-assisted-commit-button.png
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Applies to the assets directory: https://github.com/github/docs#license
+Changes: crop, resize, gradient, Thai headline and AI News badge.
